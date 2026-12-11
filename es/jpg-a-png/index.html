@@ -72,7 +72,7 @@
 "name": "¿Convertir JPG a PNG reduce el tamaño del archivo?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "No: casi siempre ocurre lo contrario. Una foto de 1920 × 1080 que pesa 1.098 KB como JPG se convierte en unos 4,91 MB como PNG, aproximadamente 4,6 veces más grande. El PNG guarda cada píxel tal cual, incluidos los artefactos de compresión del JPEG, así que el PNG tiene que ser más grande. Convierte a PNG porque necesitas el formato PNG, nunca para ahorrar espacio."
+"text": "No: casi siempre ocurre lo contrario. Una foto de 1920 × 1080 que pesa 199,3 KB como JPG se convierte aquí en un PNG de 3,55 MB, unas 18 veces más grande. El PNG guarda cada píxel tal cual, incluidos los artefactos de compresión del JPEG, así que el PNG tiene que ser más grande. Convierte a PNG porque necesitas el formato PNG, nunca para ahorrar espacio."
 }
 },
 {
@@ -154,25 +154,26 @@
 <li>Cada JPG se decodifica y se dibuja en un lienzo, y luego se vuelve a codificar como PNG. No hay control de calidad porque el PNG no tiene pérdida: lo que sale es exactamente lo que entró, píxel a píxel.</li>
 <li>Descarga cada PNG desde su fila, o pulsa «Descargar todos los PNG» para guardarlos todos a la vez. Cada archivo conserva su nombre original, con la extensión cambiada a .png.</li>
 </ol>
-<p>Una advertencia honesta, que se muestra en cada fila: el PNG será más grande que el JPG, a menudo varias veces más grande. No es un error: es lo que significa «sin pérdida». Convierte solo cuando necesites de verdad un PNG.</p>
+<p>Una advertencia honesta, que se muestra en cada fila: el PNG será más grande que el JPG, a menudo más de diez veces más grande. No es un error: es lo que significa «sin pérdida». Convierte solo cuando necesites de verdad un PNG.</p>
     <h2>Un ejemplo resuelto</h2>
-    <div class="example"><p>Tomaste una foto de 1920 × 1080 y la guardaste como JPG con calidad 90: <strong>1.098 KB</strong>. Una herramienta de diseño que necesitas usar solo acepta subidas en PNG, así que el JPG no entra.</p>
-<p>Abre esta página, sube el JPG y descarga el PNG. El resultado: <strong>un PNG de unos 4,91 MB</strong>, aproximadamente 4,6 veces el tamaño del JPG. Se ve idéntico al JPG, porque <em>es</em> los píxeles del JPG guardados tal cual. Ahora puedes editar ese PNG — recortarlo, añadir texto, guardarlo diez veces — y cada guardado es perfecto, porque el PNG nunca desecha nada. Cuando termines la edición, exporta un JPG nuevo para la web y el archivo vuelve a ser pequeño. El PNG fue el paso intermedio seguro, no el destino final.</p></div>
+    <div class="example"><p>Tienes una foto de 1920 × 1080 guardada como JPG con calidad 90: <strong>199,3 KB</strong>. Una herramienta de diseño que necesitas usar solo acepta subidas en PNG, así que el JPG no entra.</p>
+<p>Abre esta página, sube el JPG y descarga el PNG. El resultado: <strong>un PNG de 3,55 MB</strong>, unas 18 veces el tamaño del JPG (medido con esta herramienta en el navegador). Se ve idéntico al JPG, porque <em>es</em> los píxeles del JPG guardados tal cual. Ahora puedes editar ese PNG — recortarlo, añadir texto, guardarlo diez veces — y cada guardado es perfecto, porque el PNG nunca desecha nada. Cuando termines la edición, exporta un JPG nuevo para la web y el archivo vuelve a ser pequeño. El PNG fue el paso intermedio seguro, no el destino final.</p></div>
     <h2>Qué le pasa de verdad al tamaño del archivo</h2>
-    <p>Medimos cuatro conversiones reales: un JPG guardado con calidad 90, decodificado y vuelto a codificar como PNG, exactamente lo que hace esta herramienta:</p>
+    <p>Medimos cuatro conversiones con esta misma herramienta en el navegador: JPG guardados con calidad 90, decodificados y vueltos a codificar como PNG por el codificador canvas de tu navegador:</p>
 <table class="legal">
 <tr><th>Imagen</th><th>Como JPG (calidad 90)</th><th>Como PNG</th><th>Veredicto</th></tr>
-<tr><td>Foto, 1920 × 1080</td><td>1.098 KB</td><td>4,91 MB</td><td>El PNG es 4,6 veces más grande: convierte solo si necesitas PNG</td></tr>
-<tr><td>Captura de pantalla detallada, 1280 × 720</td><td>129 KB</td><td>183 KB</td><td>El PNG es un 42 % más grande: el desenfoque del JPG queda dentro</td></tr>
-<tr><td>Banner plano, 240 × 120</td><td>4.839 bytes</td><td>8.588 bytes</td><td>El PNG es un 78 % más grande</td></tr>
-<tr><td>Logotipo, 800 × 800</td><td>25,9 KB</td><td>61,4 KB</td><td>El PNG es 2,4 veces más grande</td></tr>
+<tr><td>Foto, 1920 × 1080</td><td>199,3 KB</td><td>3,55 MB</td><td>El PNG es unas 18 veces más grande: convierte solo si necesitas PNG</td></tr>
+<tr><td>Captura de pantalla detallada, 1280 × 720</td><td>105,8 KB</td><td>1,28 MB</td><td>El PNG es unas 12 veces más grande: el desenfoque del JPG queda dentro</td></tr>
+<tr><td>Banner plano, 240 × 120</td><td>2,8 KB</td><td>45,0 KB</td><td>El PNG es unas 16 veces más grande</td></tr>
+<tr><td>Logotipo, 800 × 800</td><td>26,3 KB</td><td>883,2 KB</td><td>El PNG es unas 34 veces más grande</td></tr>
 </table>
-<p>Fíjate en el patrón: el PNG es más grande en todos los casos, incluso en los gráficos planos, porque el PNG debe guardar tal cual los artefactos de compresión del JPG, y esos artefactos son ruido que el PNG no puede comprimir. Un PNG hecho a partir de un original limpio es diminuto (ese mismo logotipo como PNG nativo pesa solo 5,8 KB); un PNG hecho a partir de un JPG carga con el daño del JPG. La conversión conserva la calidad, nunca la mejora.</p>
+<p>Fíjate en el patrón: el PNG es más grande en todos los casos, incluso en los gráficos planos, porque el PNG debe guardar tal cual los artefactos de compresión del JPG, y esos artefactos son ruido que el PNG no puede comprimir. Un PNG hecho a partir de un original limpio es diminuto (ese mismo logotipo como PNG nativo pesa solo 6,3 KB); un PNG hecho a partir de un JPG carga con el daño del JPG. La conversión conserva la calidad, nunca la mejora.</p>
+<p>Una nota honesta sobre estos números: son lo que esta herramienta en el navegador produce de verdad. El codificador PNG integrado del navegador es mucho menos eficiente que el de una app de escritorio, así que la misma conversión en software de escritorio daría normalmente un PNG más pequeño. Si te importa el PNG más pequeño posible, usa una app de escritorio; si solo necesitas un PNG válido rápido y privado, esta página lo hace sin subir tu foto.</p>
     <h2>Consejos para el mejor PNG</h2>
     <ul>
 <li><strong>Empieza por el JPG de mayor calidad que tengas.</strong> Un JPG guardado con calidad 95 lleva más detalle que uno guardado con 70, y el PNG conserva el que le des. Si aún tienes la foto original o una copia menos comprimida, convierte esa.</li>
 <li><strong>Usa el PNG como archivo maestro de edición, no como archivo final.</strong> Edita el PNG y guárdalo tantas veces como quieras: nunca se degrada. Cuando el trabajo esté terminado, exporta un JPG para compartir, enviar por correo o publicar en la web, donde el tamaño pequeño importa.</li>
-<li><strong>Convierte solo la copia que necesites.</strong> Si un portal exige PNG, convierte solo esa imagen. Guarda el JPG como tu original compacto: no hay razón para almacenar un PNG de 4,91 MB cuando un JPG de 1.098 KB contiene la misma foto.</li>
+<li><strong>Convierte solo la copia que necesites.</strong> Si un portal exige PNG, convierte solo esa imagen. Guarda el JPG como tu original compacto: no hay razón para almacenar un PNG de 3,55 MB cuando un JPG de 199,3 KB contiene la misma foto.</li>
 <li><strong>¿Necesitas un archivo más pequeño?</strong> Ese es el trabajo opuesto: usa nuestro compresor de imágenes o el conversor de PNG a JPG, que reducen los archivos eligiendo el formato adecuado para cada imagen.</li>
 </ul>
     <h2>Errores comunes que debes evitar</h2>
@@ -187,7 +188,7 @@
   <section class="block">
     <h2>Preguntas frecuentes</h2>
     <div class="faq"><h3>¿Cómo convierto un JPG a PNG?</h3><p>Sube tus imágenes JPG aquí arriba y cada una se convierte por turnos. Pulsa Descargar PNG en una fila para guardar ese archivo, o Descargar todos los PNG para guardarlos todos a la vez. La conversión ocurre por completo en tu navegador: el JPG se dibuja en un lienzo y se vuelve a codificar como PNG, sin subir nada a ningún sitio.</p></div>
-    <div class="faq"><h3>¿Convertir JPG a PNG reduce el tamaño del archivo?</h3><p>No: casi siempre ocurre lo contrario. Una foto de 1920 × 1080 que pesa 1.098 KB como JPG se convierte en unos 4,91 MB como PNG, aproximadamente 4,6 veces más grande. El PNG guarda cada píxel tal cual, incluidos los artefactos de compresión del JPEG, así que el PNG tiene que ser más grande. Convierte a PNG porque necesitas el formato PNG, nunca para ahorrar espacio.</p></div>
+    <div class="faq"><h3>¿Convertir JPG a PNG reduce el tamaño del archivo?</h3><p>No: casi siempre ocurre lo contrario. Una foto de 1920 × 1080 que pesa 199,3 KB como JPG se convierte aquí en un PNG de 3,55 MB, unas 18 veces más grande. El PNG guarda cada píxel tal cual, incluidos los artefactos de compresión del JPEG, así que el PNG tiene que ser más grande. Convierte a PNG porque necesitas el formato PNG, nunca para ahorrar espacio.</p></div>
     <div class="faq"><h3>¿Convertir JPG a PNG mejora la calidad?</h3><p>No. El PNG no tiene pérdida, así que conserva exactamente lo que hay en el JPG, pero no puede recuperar el detalle que el JPG ya desechó al comprimirse. Un JPG borroso o con bloques se queda exactamente igual de borroso o con bloques como PNG; la conversión solo evita que se pierda más.</p></div>
     <div class="faq"><h3>¿Por qué convertir JPG a PNG?</h3><p>Tres razones reales: algunas herramientas, servicios de impresión y portales de subida solo aceptan PNG; el PNG es el formato maestro adecuado para editar, porque volver a guardar un PNG no pierde nada mientras que cada guardado de un JPG desecha un poco más de detalle; y algunos flujos de trabajo (pegatinas, superposiciones, archivos de diseño) son solo PNG aunque la imagen en sí no tenga transparencia.</p></div>
     <div class="faq"><h3>¿Puedo convertir JPG a PNG en el móvil?</h3><p>Sí: esta página funciona igual en los teléfonos. Ábrela en el navegador de tu móvil, toca Elige imágenes JPG, elige fotos de tu galería y descarga los PNG. No hace falta instalar ninguna app ni crear una cuenta.</p></div>

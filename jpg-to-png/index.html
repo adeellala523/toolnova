@@ -41,7 +41,7 @@
    "name": "Will converting JPG to PNG make the file smaller?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No \u2014 almost always the opposite. A 1920 \u00d7 1080 photo that is 1,098 KB as a JPG becomes about 4.91 MB as a PNG, roughly 4.6 times bigger. PNG stores every pixel exactly, including the JPEG compression artefacts, so the PNG has to be bigger. Convert to PNG because you need the PNG format, never to save space."
+    "text": "No \u2014 almost always the opposite. A 1920 \u00d7 1080 photo that is 199.3 KB as a JPG becomes 3.55 MB as a PNG here, about 18 times bigger. PNG stores every pixel exactly, including the JPEG compression artefacts, so the PNG has to be bigger. Convert to PNG because you need the PNG format, never to save space."
    }
   },
   {
@@ -125,25 +125,26 @@
 <li>Each JPG is decoded and drawn onto a canvas, then re-encoded as a PNG. There is no quality slider because PNG is lossless: what comes out is exactly what went in, pixel for pixel.</li>
 <li>Download each PNG from its row, or click "Download all PNGs" to save them all at once. Each file keeps its original name, with the extension changed to .png.</li>
 </ol>
-<p>One honest warning, shown on every row: the PNG will be bigger than the JPG, often several times bigger. That is not a bug — it is what lossless means. Only convert when you actually need a PNG.</p>
+<p>One honest warning, shown on every row: the PNG will be bigger than the JPG, often more than ten times bigger. That is not a bug — it is what lossless means. Only convert when you actually need a PNG.</p>
     <h2>A Worked Example</h2>
-    <div class="example"><p>You took a 1920 × 1080 photo and saved it as a JPG at quality 90 — <strong>1,098 KB</strong>. A design tool you need to use only accepts PNG uploads, so the JPG will not go in.</p>
-<p>Open this page, upload the JPG, and download the PNG. The result: <strong>a PNG of about 4.91 MB</strong> — roughly 4.6 times the size of the JPG. It looks identical to the JPG, because it <em>is</em> the JPG's pixels stored exactly. Now you can edit that PNG — crop it, add text, re-save it ten times — and every save is perfect, because PNG never throws anything away. When the editing is done, export a fresh JPG for the web and the file is small again. The PNG was the safe middle step, not the final destination.</p></div>
+    <div class="example"><p>You have a 1920 × 1080 photo saved as a JPG at quality 90 — <strong>199.3 KB</strong>. A design tool you need to use only accepts PNG uploads, so the JPG will not go in.</p>
+<p>Open this page, upload the JPG, and download the PNG. The result: <strong>a PNG of 3.55 MB</strong> — about 18 times the size of the JPG (measured through this tool in the browser). It looks identical to the JPG, because it <em>is</em> the JPG's pixels stored exactly. Now you can edit that PNG — crop it, add text, re-save it ten times — and every save is perfect, because PNG never throws anything away. When the editing is done, export a fresh JPG for the web and the file is small again. The PNG was the safe middle step, not the final destination.</p></div>
     <h2>What Actually Happens to File Size</h2>
-    <p>We measured four real conversions — a JPG saved at quality 90, decoded, and re-encoded as PNG, exactly what this tool does:</p>
+    <p>We measured four conversions through this very tool in the browser — JPGs saved at quality 90, decoded, and re-encoded as PNG by the canvas encoder your browser uses:</p>
     <table class="legal">
 <tr><th>Image</th><th>As JPG (quality 90)</th><th>As PNG</th><th>Verdict</th></tr>
-<tr><td>Photo, 1920 × 1080</td><td>1,098 KB</td><td>4.91 MB</td><td>PNG is 4.6× bigger — convert only if you need PNG</td></tr>
-<tr><td>Detailed screenshot, 1280 × 720</td><td>129 KB</td><td>183 KB</td><td>PNG is 42% bigger — the JPG's blur is baked in</td></tr>
-<tr><td>Flat banner, 240 × 120</td><td>4,839 bytes</td><td>8,588 bytes</td><td>PNG is 78% bigger</td></tr>
-<tr><td>Logo, 800 × 800</td><td>25.9 KB</td><td>61.4 KB</td><td>PNG is 2.4× bigger</td></tr>
+<tr><td>Photo, 1920 × 1080</td><td>199.3 KB</td><td>3.55 MB</td><td>PNG is about 18× bigger — convert only if you need PNG</td></tr>
+<tr><td>Detailed screenshot, 1280 × 720</td><td>105.8 KB</td><td>1.28 MB</td><td>PNG is about 12× bigger — the JPG's blur is baked in</td></tr>
+<tr><td>Flat banner, 240 × 120</td><td>2.8 KB</td><td>45.0 KB</td><td>PNG is about 16× bigger</td></tr>
+<tr><td>Logo, 800 × 800</td><td>26.3 KB</td><td>883.2 KB</td><td>PNG is about 34× bigger</td></tr>
 </table>
-<p>Notice the pattern: the PNG is bigger in every case, even for flat graphics — because PNG must store the JPG's compression artefacts exactly, and those artefacts are noise that PNG cannot compress away. A PNG made from a clean original is tiny (that same logo as a native PNG is only 5.8 KB); a PNG made from a JPG carries the JPG's damage with it. The conversion preserves quality, it never improves it.</p>
+<p>Notice the pattern: the PNG is bigger in every case, even for flat graphics — because PNG must store the JPG's compression artefacts exactly, and those artefacts are noise that PNG cannot compress away. A PNG made from a clean original is tiny (that same logo as a native PNG is only 6.3 KB); a PNG made from a JPG carries the JPG's damage with it. The conversion preserves quality, it never improves it.</p>
+<p>One honest note on these numbers: they are what this browser tool actually produces. A browser's built-in PNG encoder is much less efficient than a desktop image app's, so the same conversion in desktop software would usually give a smaller PNG. If the smallest possible PNG matters, use a desktop app; if you just need a valid PNG quickly and privately, this page does it without uploading your photo.</p>
     <h2>Tips for the Best PNG</h2>
     <ul>
 <li><strong>Start from the highest-quality JPG you have.</strong> A JPG saved at quality 95 carries more detail than one saved at 70, and the PNG preserves whichever one you feed it. If you still have the original photo or a less-compressed copy, convert that one.</li>
 <li><strong>Use the PNG as an editing master, not a final file.</strong> Edit the PNG, re-save it as often as you like — it never degrades. When the work is finished, export a JPG for sharing, email or the web, where small size matters.</li>
-<li><strong>Convert only the copy you need.</strong> If a portal demands PNG, convert just that one image. Keep the JPG as your compact original — there is no reason to store a 4.91 MB PNG when a 1,098 KB JPG holds the same picture.</li>
+<li><strong>Convert only the copy you need.</strong> If a portal demands PNG, convert just that one image. Keep the JPG as your compact original — there is no reason to store a 3.55 MB PNG when a 199.3 KB JPG holds the same picture.</li>
 <li><strong>Need a smaller file instead?</strong> That is the opposite job: use our image compressor or the PNG to JPG converter, which shrink files by choosing the right format for the image.</li>
 </ul>
     <h2>Common Mistakes to Avoid</h2>
@@ -158,7 +159,7 @@
   <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert a JPG to PNG?</h3><p>Upload your JPG images above and each one is converted in turn. Click Download PNG on a row to save that file, or Download all PNGs to save them all at once. The conversion happens entirely in your browser — the JPG is drawn onto a canvas and re-encoded as a PNG, with nothing uploaded anywhere.</p></div>
-    <div class="faq"><h3>Will converting JPG to PNG make the file smaller?</h3><p>No — almost always the opposite. A 1920 × 1080 photo that is 1,098 KB as a JPG becomes about 4.91 MB as a PNG, roughly 4.6 times bigger. PNG stores every pixel exactly, including the JPEG compression artefacts, so the PNG has to be bigger. Convert to PNG because you need the PNG format, never to save space.</p></div>
+    <div class="faq"><h3>Will converting JPG to PNG make the file smaller?</h3><p>No — almost always the opposite. A 1920 × 1080 photo that is 199.3 KB as a JPG becomes 3.55 MB as a PNG here, about 18 times bigger. PNG stores every pixel exactly, including the JPEG compression artefacts, so the PNG has to be bigger. Convert to PNG because you need the PNG format, never to save space.</p></div>
     <div class="faq"><h3>Does converting JPG to PNG improve the quality?</h3><p>No. PNG is lossless, so it preserves exactly what is in the JPG — but it cannot restore detail the JPG already threw away when it was compressed. A blurry or blocky JPG stays exactly as blurry or blocky as a PNG; the conversion only stops any further loss.</p></div>
     <div class="faq"><h3>Why would I convert JPG to PNG at all?</h3><p>Three real reasons: some tools, print services and upload portals only accept PNG; PNG is the right master format for editing, because re-saving a PNG loses nothing while every JPG re-save throws away a little more detail; and some workflows (stickers, overlays, design files) are PNG-only even when the image itself has no transparency.</p></div>
     <div class="faq"><h3>Can I convert JPG to PNG on my phone?</h3><p>Yes — this page works the same on phones: open it in your mobile browser, tap Choose JPG images, pick photos from your gallery, and download the PNGs. No app install and no account needed.</p></div>
