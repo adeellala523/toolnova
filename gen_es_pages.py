@@ -367,6 +367,8 @@ def build_es_page(es_slug, data):
 <script type="application/ld+json">
 {json.dumps(fq, indent=0, ensure_ascii=False)}
 </script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
 </head>
 <body>
 {header_es(en_slug)}
@@ -453,7 +455,7 @@ ES_TOOLS["contador-de-palabras"] = {
 ("¿Hay una longitud máxima de texto?", "No hay un límite establecido. Incluso textos de la longitud de un libro se cuentan al instante, aunque en un teléfono muy antiguo un pegado enorme podría tardar un momento en procesarse."),
 ("¿Puedo usarlo para tuits y publicaciones en redes sociales?", "Sí: observa la cifra de Caracteres. Por ejemplo, una publicación estándar en X permite 280 caracteres; el contador se actualiza en vivo para que puedas recortar antes de publicar, no después."),
 ],
-"related": [("contador-de-palabras-para-ensayos", "Contador de palabras para ensayos"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas")],
+"related": [("contador-de-palabras-para-ensayos", "Contador de palabras para ensayos"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
 }
 
 ES_TOOLS["generador-de-contrasenas"] = {
@@ -642,7 +644,7 @@ ES_TOOLS["eliminar-lineas-duplicadas"] = {
 ("¿Hay un límite de líneas?", "No hay un límite establecido. Listas de miles de líneas se procesan al instante; solo en un dispositivo muy antiguo una lista enorme podría tardar un momento."),
 ("¿Puedo ordenar el resultado alfabéticamente?", "Sí: marca «Ordenar A → Z» antes de hacer clic en «Eliminar duplicados». La ordenación no distingue entre mayúsculas y minúsculas, así que «manzana» y «Plátano» quedan en el orden que esperarías."),
 ],
-"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas")],
+"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
 }
 
 ES_TOOLS["conversor-mayusculas-minusculas"] = {
@@ -693,7 +695,7 @@ ES_TOOLS["conversor-mayusculas-minusculas"] = {
 ("¿Funciona con acentos y con la ñ?", "Sí. Todos los estilos tratan correctamente las vocales acentuadas (á, é, í, ó, ú) y la ñ, tanto en mayúsculas como en minúsculas."),
 ("¿Puedo quitar los espacios dobles de un texto pegado?", "Sí: el botón «Quitar espacios extra» colapsa espacios y tabulaciones repetidos a uno solo, reduce los saltos de línea triples a dobles y recorta los extremos del texto."),
 ],
-"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas")],
+"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
 }
 
 ES_TOOLS["generador-qr-wifi"] = {
@@ -3294,6 +3296,89 @@ UI_MAP["16-character-password-generator"] = [
 ]
 
 
+ES_TOOLS["ordenar-lineas-alfabeticamente"] = {
+"en_slug": "sort-lines-alphabetically",
+"name": "Ordenar líneas alfabéticamente", "h1": "Ordenar líneas alfabéticamente",
+"title": "Ordenar líneas alfabéticamente gratis online | ToolNova",
+"desc": "Ordena líneas alfabéticamente gratis online: pega una lista y ordénala de la A a la Z o de la Z a la A, por longitud o al azar. Sin registro ni subidas.",
+"lead": "Pega cualquier lista (nombres, productos, palabras clave, nombres de archivo) y ponla en orden con un clic: de la A a la Z, de la Z a la A, de la más corta a la más larga, al revés o mezclada al azar. El orden natural de los números viene activado, así que «Artículo 2» queda antes que «Artículo 10», como espera cualquier persona. Gratis, al instante, <strong>100 % local en tu navegador · sin registro</strong>.",
+"sections": [
+("Por qué una lista desordenada te hace perder tiempo",
+"""<p>Una lista desordenada esconde cosas. Un nombre que jurarías que está en la lista de invitados no aparece, así que se añade otra vez. Un producto que ya está en el catálogo se crea por segunda vez con una ortografía ligeramente distinta. Una lista de palabras clave reunida de tres herramientas tiene el mismo término en cuatro sitios, y nadie se da cuenta hasta que el informe sale raro. Ordenar es la auditoría más barata que existe: en cuanto las líneas iguales o casi iguales quedan una junto a otra, los duplicados, las erratas y los huecos se ven de un vistazo.</p>
+<p>Las hojas de cálculo pueden ordenar, pero solo después de pegar la lista, encontrar el menú correcto y convencer al cuadro de ordenación de que tu primera fila no es un encabezado. Esta página se salta todo eso: pegar, hacer clic, copiar. Y como el trabajo se hace en tu navegador, una lista de clientes o una lista de precios sin publicar nunca sale de tu dispositivo. Además, la ordenación sigue las reglas del español: la «ñ» va después de la «n» y las tildes no descolocan una palabra, así que «árbol» queda con las aes y «ñandú» justo después de «naranja».</p>"""),
+("Cómo ordenar una lista alfabéticamente",
+"""<ol>
+<li>Pega tu lista en el cuadro, un elemento por línea. Una columna copiada de Excel o de Google Sheets se pega exactamente en ese formato.</li>
+<li>Elige un orden. De la A a la Z es el predeterminado; de la Z a la A, de la más corta a la más larga, de la más larga a la más corta, invertir y mezclar están en el mismo menú.</li>
+<li>Deja activado el orden natural de los números si tus líneas contienen números (Artículo 2, Artículo 10, Sala 9, Sala 12). Marca «Eliminar duplicados» si las repeticiones deben quedar en una sola copia.</li>
+<li>Pulsa «Ordenar líneas», revisa los contadores de primera y última línea, y copia el resultado de vuelta a su sitio.</li>
+</ol>"""),
+("Un ejemplo resuelto",
+"""<div class="example"><p>Una lista de almacén llega con 9 líneas: <strong>zapato, manzana, Artículo 10, Artículo 2, Plátano, manzana, naranja, una línea vacía y cereza</strong>. Con «Quitar espacios», «Eliminar líneas vacías» y «Eliminar duplicados» marcados, y el orden natural de los números activado, el resultado ordenado tiene 7 líneas: <strong>Artículo 2, Artículo 10, cereza, manzana, naranja, Plátano, zapato</strong>. Puedes reproducirlo con el botón «Probar una lista de ejemplo».</p>
+<p>Tres detalles de ese resultado merecen atención. El duplicado «manzana» y la línea vacía han desaparecido, así que 9 líneas de entrada se convierten en 7 de salida. Las mayúsculas no han distorsionado el orden: «cereza» en minúscula va antes que «Plátano» con mayúscula, porque la comparación ignora las mayúsculas. Y «Artículo 2» está antes que «Artículo 10»: sin el orden natural, una ordenación carácter a carácter pondría Artículo 10 primero, porque lee el dígito 1 antes que el dígito 2. Ese único ajuste es la diferencia entre una lista ordenada como la lee un ordenador y una ordenada como la lee una persona.</p></div>"""),
+("Qué orden deberías elegir",
+"""<ul>
+<li><strong>De la A a la Z:</strong> el predeterminado para listas de nombres, índices, menús, glosarios y todo lo que un lector vaya a buscar por la primera letra.</li>
+<li><strong>De la Z a la A:</strong> para revisar el final de una lista o presentar los elementos deliberadamente al revés.</li>
+<li><strong>De la más corta a la más larga (o al revés):</strong> investigación de palabras clave (los términos cortos se separan de las frases largas), detectar entradas truncadas o encontrar la única línea sospechosamente larga de un archivo importado. Los empates se resuelven de la A a la Z.</li>
+<li><strong>Invertir el orden actual:</strong> dar la vuelta a una lista cronológica para que lo más reciente quede arriba, sin cambiar nada más.</li>
+<li><strong>Mezclar al azar:</strong> sortear nombres, aleatorizar el orden de un cuestionario o romper una lista agrupada según quién la escribió. Cada clic vuelve a mezclar.</li>
+</ul>"""),
+("Errores comunes al ordenar que debes evitar",
+"""<ul>
+<li><strong>Espacios al principio.</strong> Una línea que empieza con un espacio se ordena antes que cualquier letra en la mayoría de herramientas. «Quitar espacios» viene activado aquí justo por eso: déjalo activado con datos pegados.</li>
+<li><strong>Esperar orden por apellido con nombres completos.</strong> «Ada Lovelace» se ordena por la A, no por la L. Si necesitas orden por apellido, pon primero los apellidos («Lovelace, Ada») antes de ordenar.</li>
+<li><strong>Ordenar números como texto.</strong> 100, 20 y 3 se ordenan como 100, 20, 3 alfabéticamente. El orden natural arregla los números dentro de las líneas, y una lista de números puros también queda bien con él activado (3, 20, 100).</li>
+<li><strong>Olvidar el artículo.</strong> «El Quijote» se ordena por la E. Las bibliotecas lo archivan por la Q: si eso importa, mueve el artículo al final («Quijote, El») primero.</li>
+<li><strong>Sobrescribir tu única copia.</strong> Ordena en el cuadro de salida, comprueba el número de líneas y luego sustituye el original. Los contadores hacen que esa comprobación sea un vistazo.</li>
+</ul>"""),
+],
+"faqs": [
+("¿Cómo ordeno una lista alfabéticamente online?", "Pega un elemento por línea, deja el orden de la A a la Z y pulsa «Ordenar líneas». La lista ordenada aparece en el cuadro de salida, lista para copiarla de vuelta a una hoja de cálculo, un documento o una app. No se sube nada: la ordenación ocurre en tu navegador."),
+("¿Cuál es la diferencia entre ordenar de la A a la Z y de la Z a la A?", "De la A a la Z pone la A primero y la Z al final, que es lo que usan normalmente los índices, los menús y las listas de nombres. De la Z a la A es justo lo contrario, útil para listas tipo cuenta atrás, para revisar el final de una lista ordenada o para detectar entradas que empiezan por letras tardías."),
+("¿Por qué «Artículo 10» va antes que «Artículo 2» en algunas herramientas?", "La ordenación alfabética simple compara carácter a carácter, así que lee el 1 de Artículo 10 antes que el 2 de Artículo 2 y pone Artículo 10 primero. Activa aquí el orden natural de los números y los números dentro de las líneas se comparan como números, así que Artículo 2 queda correctamente antes que Artículo 10."),
+("¿Las mayúsculas y las tildes afectan al orden?", "No. La ordenación aquí no distingue mayúsculas de minúsculas, así que manzana, Plátano y cereza se ordenan por sus letras, y las tildes tampoco descolocan: «árbol» queda con las aes. La «ñ» sí es una letra propia y va después de la «n», como en el diccionario. Tus mayúsculas originales se conservan en el resultado: solo el orden se decide ignorándolas."),
+("¿Puede eliminar líneas duplicadas mientras ordena?", "Sí. Marca «Eliminar duplicados» y las líneas repetidas se descartan antes de ordenar, quedándose una copia de cada una. Si necesitas más control sobre los duplicados (por ejemplo, ignorar mayúsculas al decidir qué cuenta como repetición), usa la herramienta específica de eliminar líneas duplicadas."),
+("¿Puedo ordenar una columna copiada de Excel o Google Sheets?", "Sí. Copiar una columna de una hoja de cálculo te da un valor por línea, que es exactamente el formato que espera esta herramienta. Ordena aquí, copia el resultado y pégalo de vuelta en la columna. Las celdas vacías se convierten en líneas vacías, que la opción «Eliminar líneas vacías» descarta."),
+("¿Mi lista se sube o se guarda en algún sitio?", "No. La lista se procesa localmente en tu navegador y desaparece al cerrar la pestaña, así que es seguro usarla con nombres de clientes, listas de correos y otros datos privados."),
+],
+"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("contador-de-palabras", "Contador de palabras"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum"), ("formateador-json", "Formateador JSON")],
+}
+
+UI_MAP["sort-lines-alphabetically"] = [
+    ("Paste your list (one item per line)", "Pega tu lista (un elemento por línea)"),
+    ("Zebra&#10;apple&#10;Item 10&#10;Item 2&#10;Banana", "zapato&#10;manzana&#10;Artículo 10&#10;Artículo 2&#10;Plátano"),
+    ('<label for="mode" style="margin-top:14px">Order</label>', '<label for="mode" style="margin-top:14px">Orden</label>'),
+    ("A → Z (alphabetical)", "A → Z (alfabético)"),
+    ("Z → A (reverse alphabetical)", "Z → A (alfabético inverso)"),
+    ("Shortest line first", "Primero la línea más corta"),
+    ("Longest line first", "Primero la línea más larga"),
+    ("Reverse the current order", "Invertir el orden actual"),
+    ("Shuffle (random order)", "Mezclar (orden aleatorio)"),
+    ("Natural number order (2 before 10)", "Orden natural de los números (2 antes que 10)"),
+    ("Remove duplicates", "Eliminar duplicados"),
+    ("Trim spaces", "Quitar espacios"),
+    ("Remove blank lines", "Eliminar líneas vacías"),
+    ("↕️ Sort Lines", "↕️ Ordenar líneas"),
+    ("📋 Copy Result", "📋 Copiar resultado"),
+    ("Try a Sample List", "Probar una lista de ejemplo"),
+    ('<button class="btn alt" id="clearBtn">Clear</button>', '<button class="btn alt" id="clearBtn">Limpiar</button>'),
+    ("Lines in", "Líneas de entrada"),
+    ("Lines out", "Líneas de salida"),
+    ("First line", "Primera línea"),
+    ("Last line", "Última línea"),
+    ('<label for="output" style="margin-top:16px">Sorted list</label>', '<label for="output" style="margin-top:16px">Lista ordenada</label>'),
+    ("Your sorted list will appear here…", "Tu lista ordenada aparecerá aquí…"),
+    ("a.localeCompare(b,undefined,", "a.localeCompare(b,'es',"),
+    ("Done ✔ ", "Hecho ✔ "),
+    (" lines sorted.", " líneas ordenadas."),
+    ("Nothing to copy yet — sort a list first.", "Nada que copiar todavía: primero ordena una lista."),
+    ("Sorted list copied ✔", "Lista ordenada copiada ✔"),
+    (r"inp.value='Zebra\napple\nItem 10\nItem 2\nBanana\napple\nMango\n\nCherry';",
+     r"inp.value='zapato\nmanzana\nArtículo 10\nArtículo 2\nPlátano\nmanzana\nnaranja\n\ncereza';"),
+]
+
+
 # ---------------------------------------------------------------- es hub
 def build_es_index():
     cards = "".join(
@@ -3326,6 +3411,8 @@ def build_es_index():
 <script type="application/ld+json">
 {json.dumps(bc, indent=0, ensure_ascii=False)}
 </script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -3483,6 +3570,8 @@ def build_es_info_page(es_slug, data):
 <script type="application/ld+json">
 {json.dumps(bc, indent=0, ensure_ascii=False)}
 </script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
 </head>
 <body>
 {header_es(en_slug)}
