@@ -1633,7 +1633,7 @@ ES_TOOLS["codificador-decodificador-base64"] = {
 ("¿Es seguro pegar aquí textos con datos sensibles?", "La herramienta trabaja solo en tu navegador y no envía nada a ningún servidor, pero Base64 no oculta nada: si pegas una clave o una contraseña, cualquiera que vea la salida la leerá en claro. Por principio, no pegues secretos en ninguna herramienta online, ni siquiera en una local."),
 ("¿Por qué me dice que la entrada no es Base64 válido?", "Casi siempre por una de estas tres causas: la cadena está recortada al copiar, contiene caracteres fuera del alfabeto Base64 (por ejemplo, comillas pegadas desde un JSON o guiones de la variante URL), o le falta el relleno =. Revisa el principio y el final de la cadena y vuelve a copiarla completa."),
 ],
-"related": [("base64-a-imagen", "Base64 a imagen"), ("imagen-a-base64", "Imagen a Base64"), ("formateador-json", "Formateador JSON"), ("conversor-de-colores", "Conversor de colores")],
+"related": [("base64-a-imagen", "Base64 a imagen"), ("imagen-a-base64", "Imagen a Base64"), ("formateador-json", "Formateador JSON"), ("codificador-decodificador-url", "Codificador y decodificador de URL"), ("conversor-de-colores", "Conversor de colores")],
 }
 
 UI_MAP["base64-encoder-decoder"] = [
@@ -1847,7 +1847,7 @@ ES_TOOLS["formateador-json"] = {
 ("¿Puedo validar JSON con comentarios o comillas simples?", "No: eso no es JSON estricto, sino JSON5 o código JavaScript. Esta herramienta aplica las reglas del JSON estándar, así que los comentarios y las comillas simples darán error. Quítalos antes de validar."),
 ("¿Por qué el error dice algo en inglés aunque la página esté en español?", "El mensaje detallado del error lo genera el propio navegador, no la página, y por eso aparece en el idioma del navegador. La parte importante —qué carácter falló y dónde— se entiende igual: busca esa posición en tu JSON."),
 ],
-"related": [("codificador-decodificador-base64", "Codificador y decodificador Base64"), ("contador-de-palabras", "Contador de palabras"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas")],
+"related": [("codificador-decodificador-base64", "Codificador y decodificador Base64"), ("codificador-decodificador-url", "Codificador y decodificador de URL"), ("contador-de-palabras", "Contador de palabras"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas")],
 }
 
 UI_MAP["json-formatter"] = [
@@ -3377,6 +3377,82 @@ UI_MAP["sort-lines-alphabetically"] = [
     (r"inp.value='Zebra\napple\nItem 10\nItem 2\nBanana\napple\nMango\n\nCherry';",
      r"inp.value='zapato\nmanzana\nArtículo 10\nArtículo 2\nPlátano\nmanzana\nnaranja\n\ncereza';"),
 ]
+
+
+ES_TOOLS["codificador-decodificador-url"] = {
+"en_slug": "url-encoder-decoder",
+"name": "Codificador y decodificador de URL", "h1": "Codificador y decodificador de URL",
+"title": "Codificador y decodificador de URL gratis | ToolNova",
+"desc": "Codifica y decodifica URL online gratis: convierte espacios, tildes y símbolos en códigos %20 y viceversa, para enlaces y parámetros. Sin registro.",
+"lead": "Pega un texto, un valor de búsqueda o una dirección completa y conviértelo al instante: los espacios se vuelven <strong>%20</strong>, la «ñ» se vuelve <strong>%C3%B1</strong> y cualquier código de porcentaje vuelve a ser texto legible al decodificar. Cuatro modos —un valor, la URL completa, datos de formulario y decodificar— para que elijas justo el que necesita tu enlace. Gratis, al instante, <strong>100 % local en tu navegador · sin registro</strong>.",
+"sections": [
+("Por qué una URL no puede llevar espacios ni tildes tal cual",
+"""<p>Una dirección web es una instrucción, no una frase. Caracteres como <strong>/ ? &amp; = #</strong> tienen un trabajo dentro de ella: separan la ruta de los parámetros, un parámetro de otro, el nombre del valor. Si tu texto contiene esos mismos caracteres como datos —una búsqueda como «camiseta roja &amp; azul», por ejemplo— el navegador no puede saber si ese <strong>&amp;</strong> separa dos parámetros o forma parte de lo que buscas. La codificación de URL (también llamada <em>percent-encoding</em>) resuelve el conflicto sustituyendo cada carácter problemático por un código <strong>%</strong> seguido de dos dígitos hexadecimales: el espacio se convierte en <strong>%20</strong>, el <strong>&amp;</strong> en <strong>%26</strong> y el <strong>?</strong> en <strong>%3F</strong>.</p>
+<p>Con el español el problema es doble. La «ñ», las vocales con tilde y la «ü» no existen en el alfabeto básico de una URL, así que viajan como sus bytes UTF-8, cada uno con su propio código: «niño» se convierte en <strong>ni%C3%B1o</strong> porque la «ñ» ocupa dos bytes. Por eso un enlace copiado de un navegador a veces llega lleno de códigos raros donde antes decía «menú del día»: no está roto, está codificado. Esta herramienta hace el camino de ida y el de vuelta, sin enviar tu texto a ningún servidor.</p>"""),
+("Qué modo deberías elegir",
+"""<ul>
+<li><strong>Codificar un valor:</strong> para un solo dato que irá dentro de una URL —el texto de una búsqueda, un nombre, un asunto de correo en un enlace <em>mailto:</em>—. Todo lo que no sea letra, número o unos pocos signos seguros se codifica, incluidos <strong>: / ? &amp; =</strong>. Es el modo correcto el 90 % de las veces.</li>
+<li><strong>Codificar la URL completa:</strong> cuando ya tienes la dirección montada y solo quieres arreglar los espacios y las tildes. Los caracteres estructurales (<strong>: / ? &amp; = #</strong>) se quedan como están para que el enlace siga funcionando.</li>
+<li><strong>Codificar datos de formulario:</strong> el formato que usan los formularios web al enviarse: los espacios se convierten en <strong>+</strong> en lugar de %20, y signos como <strong>! ' ( ) *</strong> también se codifican. Úsalo si estás construyendo a mano el cuerpo de un envío o depurando uno.</li>
+<li><strong>Decodificar:</strong> el camino inverso. Pega una cadena con códigos % y recupera el texto original. Si la cadena viene de un formulario, marca la casilla para que el <strong>+</strong> se lea como espacio.</li>
+</ul>"""),
+("Un ejemplo resuelto",
+"""<div class="example"><p>Imagina que tu tienda recibe la búsqueda <strong>camiseta roja &amp; azul</strong> y quieres ponerla en un enlace. Codificada como un valor queda <strong>camiseta%20roja%20%26%20azul</strong>: cada espacio es %20 y el &amp; es %26, así que el servidor recibe un solo parámetro intacto. Si en cambio pegas la dirección completa <strong>https://ejemplo.com/buscar?q=camiseta roja</strong> y usas el modo de URL completa, obtienes <strong>https://ejemplo.com/buscar?q=camiseta%20roja</strong> —solo se codifica el espacio y la estructura del enlace sobrevive—. Puedes reproducir ambos con el botón «Probar un ejemplo» y cambiando el modo.</p>
+<p>Con tildes pasa lo mismo, solo que cada letra acentuada genera dos códigos: <strong>menú del día — 50% dto.</strong> se convierte en <strong>men%C3%BA%20del%20d%C3%ADa%20%E2%80%94%2050%25%20dto.</strong> Fíjate en tres cosas: la «ú» es %C3%BA y la «í» es %C3%AD (dos bytes UTF-8 cada una), el guión largo «—» ocupa tres códigos, y el signo % literal también se codifica como %25, porque si no, al decodificar se confundiría con el inicio de un código. Al decodificar esa cadena recuperas el texto exacto, tilde a tilde.</p></div>"""),
+("Cómo codificar o decodificar paso a paso",
+"""<ol>
+<li>Pega tu texto o tu dirección en el cuadro de arriba. La conversión es en vivo: no hay que pulsar ningún botón para ver el resultado.</li>
+<li>Elige el modo según lo que tengas entre manos: un valor suelto, una URL completa, datos de formulario o una cadena ya codificada que quieres leer.</li>
+<li>Si vas a decodificar datos que vienen de un formulario (donde los espacios viajan como +), marca la casilla correspondiente antes de copiar el resultado.</li>
+<li>Revisa los contadores —caracteres de entrada, de salida y número de códigos de porcentaje— y pulsa «Copiar resultado». El botón «Usar el resultado como entrada» te permite encadenar la operación contraria para comprobar que ida y vuelta coinciden.</li>
+</ol>"""),
+("Errores comunes al codificar URL que debes evitar",
+"""<ul>
+<li><strong>Codificar la URL completa como si fuera un valor.</strong> Si codificas <strong>https://ejemplo.com/buscar?q=camiseta roja</strong> en modo valor, obtienes <strong>https%3A%2F%2Fejemplo.com%2Fbuscar%3Fq%3Dcamiseta%20roja</strong>, que ya no es un enlace que se pueda abrir: es un dato para meter dentro de otro enlace. Para una dirección que debe seguir funcionando, usa el modo de URL completa.</li>
+<li><strong>Codificar dos veces.</strong> Si una cadena ya codificada vuelve a pasar por el codificador, cada % se convierte en %25 y <strong>camiseta%20roja</strong> se transforma en <strong>camiseta%2520roja</strong>, que al decodificar una vez sigue mostrando %20. Si ves %25 por todas partes, casi seguro que algo se codificó dos veces.</li>
+<li><strong>Confundir + con espacio fuera de los formularios.</strong> En la ruta de una URL, el + es un signo más literal; solo significa espacio en los datos de formulario y en la parte de parámetros. Por eso la decodificación de + es una casilla opcional y no el comportamiento por defecto.</li>
+<li><strong>Creer que codificar es cifrar.</strong> Cualquiera puede decodificar una URL en un segundo —esta misma página lo hace—. Nunca metas contraseñas ni datos sensibles en un enlace pensando que los códigos % los ocultan.</li>
+<li><strong>Recortar la cadena al copiar.</strong> Un código incompleto al final, como un %2 suelto o un % sin sus dos dígitos, hace que la decodificación falle. Si la herramienta te avisa de un código incompleto, revisa el principio y el final de lo que pegaste.</li>
+</ul>"""),
+],
+"faqs": [
+("¿Qué significa %20 en una URL?", "Es un espacio codificado. Las URL no pueden contener espacios literales, así que cada espacio se sustituye por %20, que es el código hexadecimal del carácter espacio. Al decodificar, %20 vuelve a ser un espacio normal."),
+("¿Cuál es la diferencia entre codificar un valor y codificar la URL completa?", "Codificar un valor trata todo el texto como un dato y codifica también los signos estructurales como : / ? &amp; =, para que pueda ir dentro de un parámetro sin romper el enlace. Codificar la URL completa respeta esos signos y solo arregla espacios, tildes y demás caracteres no permitidos, para que la dirección siga funcionando como enlace."),
+("¿Por qué la «ñ» se convierte en %C3%B1 y no en un solo código?", "Porque la codificación de URL trabaja byte a byte sobre el texto en UTF-8, y la «ñ» ocupa dos bytes en UTF-8. Cada byte se escribe como su propio código: %C3 y %B1. Lo mismo ocurre con las vocales con tilde: la «á» es %C3%A1 y la «ú» es %C3%BA."),
+("¿Cuándo se usa + en lugar de %20 para los espacios?", "En los datos que envía un formulario web (el formato application/x-www-form-urlencoded) y, por costumbre, en la parte de parámetros de muchas URL. En la ruta de la dirección, en cambio, el espacio debe ser %20 y el + significa un signo más literal. El modo «datos de formulario» de esta herramienta produce la variante con +; el modo valor produce %20."),
+("¿Cómo decodifico una URL llena de códigos %?", "Elige el modo «Decodificar», pega la cadena y el texto original aparece al instante. Si la cadena viene de un formulario y los espacios están como +, marca la casilla «tratar + como espacio» para que también se conviertan."),
+("¿Por qué me dice que el texto no se pudo decodificar?", "Casi siempre porque la cadena está recortada o contiene un código incompleto: un % sin sus dos dígitos hexadecimales, como %2 al final, o un % literal que no se codificó como %25. Revisa que hayas copiado la cadena completa y vuelve a intentarlo."),
+("¿Codificar una URL la hace segura o privada?", "No. La codificación de URL solo adapta el texto al formato que acepta una dirección web; cualquiera puede revertirla al instante. No pongas contraseñas, tokens ni datos personales en un enlace esperando que los códigos % los protejan."),
+],
+"related": [("codificador-decodificador-base64", "Codificador y decodificador Base64"), ("formateador-json", "Formateador JSON"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
+}
+
+UI_MAP["url-encoder-decoder"] = [
+    ("Paste text or a URL", "Pega un texto o una URL"),
+    ("https://example.com/search?q=red shoes &amp; socks", "https://ejemplo.com/buscar?q=camiseta roja &amp; azul"),
+    ('<label for="mode" style="margin-top:14px">Mode</label>', '<label for="mode" style="margin-top:14px">Modo</label>'),
+    ("Encode component — one value (spaces → %20)", "Codificar un valor — un solo dato (espacios → %20)"),
+    ("Encode full URL — keep : / ? &amp; = # working", "Codificar la URL completa — mantener : / ? &amp; = #"),
+    ("Encode form data — spaces → +", "Codificar datos de formulario — espacios → +"),
+    ("Decode — percent codes back to text", "Decodificar — de códigos % a texto"),
+    ("When decoding, treat + as a space (form data)", "Al decodificar, tratar + como espacio (datos de formulario)"),
+    ("🔗 Convert", "🔗 Convertir"),
+    ("📋 Copy Result", "📋 Copiar resultado"),
+    ("⇅ Use Result as Input", "⇅ Usar el resultado como entrada"),
+    ("Try a Sample", "Probar un ejemplo"),
+    ('<button class="btn alt" id="clearBtn">Clear</button>', '<button class="btn alt" id="clearBtn">Limpiar</button>'),
+    ("<span>Characters in</span>", "<span>Caracteres de entrada</span>"),
+    ("<span>Characters out</span>", "<span>Caracteres de salida</span>"),
+    ("<span>Percent codes</span>", "<span>Códigos de porcentaje</span>"),
+    ('<label for="output" style="margin-top:16px">Result</label>', '<label for="output" style="margin-top:16px">Resultado</label>'),
+    ("Your encoded or decoded text will appear here…", "Tu texto codificado o decodificado aparecerá aquí…"),
+    ("That text could not be decoded — check for incomplete percent codes like %2 or a lone %.", "Ese texto no se pudo decodificar: revisa si hay códigos incompletos como %2 o un % suelto."),
+    ("Done ✔", "Hecho ✔"),
+    ("inp.value='https://example.com/search?q=red shoes & socks';", "inp.value='https://ejemplo.com/buscar?q=camiseta roja & azul';"),
+    ("Nothing to copy yet — convert something first.", "Nada que copiar todavía: primero convierte algo."),
+    ("Result copied ✔", "Resultado copiado ✔"),
+]
+
 
 
 # ---------------------------------------------------------------- es hub
