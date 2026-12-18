@@ -455,7 +455,7 @@ ES_TOOLS["contador-de-palabras"] = {
 ("¿Hay una longitud máxima de texto?", "No hay un límite establecido. Incluso textos de la longitud de un libro se cuentan al instante, aunque en un teléfono muy antiguo un pegado enorme podría tardar un momento en procesarse."),
 ("¿Puedo usarlo para tuits y publicaciones en redes sociales?", "Sí: observa la cifra de Caracteres. Por ejemplo, una publicación estándar en X permite 280 caracteres; el contador se actualiza en vivo para que puedas recortar antes de publicar, no después."),
 ],
-"related": [("contador-de-palabras-para-ensayos", "Contador de palabras para ensayos"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
+"related": [("contador-de-palabras-para-ensayos", "Contador de palabras para ensayos"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea")],
 }
 
 ES_TOOLS["generador-de-contrasenas"] = {
@@ -644,7 +644,7 @@ ES_TOOLS["eliminar-lineas-duplicadas"] = {
 ("¿Hay un límite de líneas?", "No hay un límite establecido. Listas de miles de líneas se procesan al instante; solo en un dispositivo muy antiguo una lista enorme podría tardar un momento."),
 ("¿Puedo ordenar el resultado alfabéticamente?", "Sí: marca «Ordenar A → Z» antes de hacer clic en «Eliminar duplicados». La ordenación no distingue entre mayúsculas y minúsculas, así que «manzana» y «Plátano» quedan en el orden que esperarías."),
 ],
-"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente")],
+"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea")],
 }
 
 ES_TOOLS["conversor-mayusculas-minusculas"] = {
@@ -3342,7 +3342,7 @@ ES_TOOLS["ordenar-lineas-alfabeticamente"] = {
 ("¿Puedo ordenar una columna copiada de Excel o Google Sheets?", "Sí. Copiar una columna de una hoja de cálculo te da un valor por línea, que es exactamente el formato que espera esta herramienta. Ordena aquí, copia el resultado y pégalo de vuelta en la columna. Las celdas vacías se convierten en líneas vacías, que la opción «Eliminar líneas vacías» descarta."),
 ("¿Mi lista se sube o se guarda en algún sitio?", "No. La lista se procesa localmente en tu navegador y desaparece al cerrar la pestaña, así que es seguro usarla con nombres de clientes, listas de correos y otros datos privados."),
 ],
-"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("contador-de-palabras", "Contador de palabras"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum"), ("formateador-json", "Formateador JSON")],
+"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("contador-de-palabras", "Contador de palabras"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum"), ("formateador-json", "Formateador JSON"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea")],
 }
 
 UI_MAP["sort-lines-alphabetically"] = [
@@ -3453,6 +3453,85 @@ UI_MAP["url-encoder-decoder"] = [
     ("Result copied ✔", "Resultado copiado ✔"),
 ]
 
+
+
+
+ES_TOOLS["eliminar-saltos-de-linea"] = {
+"en_slug": "remove-line-breaks",
+"name": "Eliminar saltos de línea", "h1": "Eliminar saltos de línea",
+"title": "Eliminar saltos de línea gratis online | ToolNova",
+"desc": "Elimina los saltos de línea de un texto gratis online: une las líneas cortadas de un PDF o correo en párrafos limpios, o crea una lista con comas. Sin registro.",
+"lead": "Pega un texto copiado de un PDF, un correo o una hoja de cálculo y vuelve a unir las líneas cortadas en párrafos limpios, al instante y en tu navegador. Conserva las líneas en blanco entre párrafos, aplana todo a una sola línea o convierte una lista en una línea separada por comas. Gratis, al instante, <strong>100 % local en tu navegador · sin registro</strong>.",
+"sections": [
+("Por qué el texto copiado llega cortado",
+"""<p>Copias un párrafo de un PDF, lo pegas en un correo y llega troceado en líneas cortas que terminan a mitad de frase. No es un error tuyo al copiar. Un PDF no guarda párrafos: guarda líneas de texto colocadas en posiciones exactas de la página, porque su trabajo es verse igual en todas partes, no ser editable. Al copiar, te llevas esas líneas guardadas, salto incluido. Lo mismo pasa con correos antiguos ajustados a 72 caracteres, con la salida de una terminal y con columnas copiadas de hojas de cálculo.</p>
+<p>Arreglarlo a mano significa hacer clic al final de cada línea, pulsar Suprimir y luego corregir los espacios dobles que quedan. En una página de texto son decenas de ediciones. Esta herramienta hace todo el trabajo de una pasada, y lo importante es que distingue entre un salto que solo termina una línea impresa y una línea en blanco que termina un párrafo: tus párrafos sobreviven mientras las líneas cortadas dentro de ellos se unen.</p>"""),
+("Cómo eliminar los saltos de línea",
+"""<ol>
+<li>Pega tu texto en el cuadro superior. La versión limpia aparece abajo al instante, mientras escribes o pegas.</li>
+<li>Elige un modo. <strong>Conservar los saltos de párrafo</strong> es el adecuado para documentos y texto de PDF; <strong>reemplazar cada salto por un espacio</strong> aplana todo a un solo párrafo; el modo <strong>coma</strong> convierte una lista de un elemento por línea en una sola línea separada por comas.</li>
+<li>Deja marcadas «Quitar espacios de cada línea» y «Reducir espacios extra» con texto pegado: eliminan los espacios que los documentos esconden al final de las líneas.</li>
+<li>Revisa los contadores (líneas de entrada, saltos eliminados) y copia el resultado de vuelta a su sitio.</li>
+</ol>"""),
+("Un ejemplo resuelto",
+"""<div class="example"><p>Una nota de dos párrafos copiada de un PDF llega como <strong>6 líneas y 5 saltos de línea</strong> (107 caracteres): «ToolNova crea herramientas / gratuitas que funcionan / en tu navegador.», después una línea en blanco, y «No necesitas registrarte / para usarlas.».</p>
+<p>En el modo <strong>Conservar los saltos de párrafo</strong> el resultado tiene <strong>107 caracteres</strong>: «ToolNova crea herramientas gratuitas que funcionan en tu navegador.», una línea en blanco y «No necesitas registrarte para usarlas.» — se eliminaron 3 de los 5 saltos y se conservó la separación entre párrafos. Cambia a <strong>Reemplazar cada salto por un espacio</strong> y desaparecen los 5 saltos, quedando un solo párrafo de 106 caracteres. Pulsa «Probar un ejemplo» arriba para ver ambos: el ejemplo es exactamente este texto.</p></div>"""),
+("Qué modo deberías elegir",
+"""<ul>
+<li><strong>Conservar los saltos de párrafo:</strong> texto de PDF, artículos, ensayos y todo lo que tenga párrafos de verdad. Los saltos simples se vuelven espacios; las líneas en blanco se quedan.</li>
+<li><strong>Reemplazar por un espacio:</strong> un solo bloque de texto para un campo de formulario, una descripción de redes sociales, una meta descripción o una celda que debe contener un solo párrafo.</li>
+<li><strong>Eliminar sin añadir espacio:</strong> datos partidos a mitad de palabra o de número — URL largas, códigos o identificadores ajustados sin guion, donde añadir un espacio corrompería el valor. Revisa las uniones después.</li>
+<li><strong>Reemplazar por una coma:</strong> una columna de nombres, palabras clave o direcciones que debe convertirse en una sola línea separada por comas.</li>
+<li><strong>Eliminar solo las líneas en blanco extra:</strong> texto ya bien dividido en párrafos pero con dos o tres líneas en blanco entre secciones, algo común tras varias rondas de copiar y pegar.</li>
+</ul>"""),
+("Errores comunes que debes evitar",
+"""<ul>
+<li><strong>Aplanar párrafos que necesitabas.</strong> Reemplazar cada salto por un espacio fusiona párrafos, elementos de lista y direcciones en un solo bloque. Si las líneas en blanco tienen significado, usa «Conservar los saltos de párrafo».</li>
+<li><strong>Unir mal las palabras con guion.</strong> Los PDF a menudo parten una palabra como «infor-» al final de una línea y «mación» en la siguiente. Unir con un espacio da «infor- mación». Busca «- » en el resultado y corrige esas pocas uniones a mano.</li>
+<li><strong>Eliminar los saltos de una lista.</strong> Un elemento por línea es estructura, no un daño. Si las líneas son elementos de una lista, ordénalas o elimina sus duplicados — mira las herramientas relacionadas — o usa el modo coma deliberadamente.</li>
+<li><strong>Confiar a ciegas en el modo sin espacio.</strong> Es correcto para códigos partidos y erróneo para frases: «gratis» + «online» se convierte en «gratisonline». Los contadores de caracteres te ayudan a comprobar el resultado.</li>
+<li><strong>Sobrescribir tu única copia.</strong> Limpia en el cuadro de salida, echa un vistazo al número de saltos eliminados y luego sustituye el original.</li>
+</ul>"""),
+],
+"faqs": [
+("¿Cómo elimino los saltos de línea de un texto online?", "Pega el texto en el cuadro de arriba y la versión limpia aparece al instante, sin pulsar ningún botón. Deja el modo en «Reemplazar cada salto por un espacio» para obtener un solo párrafo fluido y pulsa «Copiar resultado». Todo funciona en tu navegador, así que no se sube nada."),
+("¿Cómo elimino los saltos de línea copiados de un PDF?", "Copia el texto del PDF y pégalo aquí. Los PDF guardan cada línea impresa por separado, y por eso el texto pegado llega cortado a mitad de frase. El modo «Conservar los saltos de párrafo» está hecho para esto: los saltos simples dentro de un párrafo se vuelven espacios, mientras que la línea en blanco entre párrafos se conserva."),
+("¿Cuál es la diferencia entre un salto de línea y un salto de párrafo?", "Un salto de línea termina una línea pero continúa el mismo párrafo: la línea siguiente sigue formando parte de la misma idea. Un salto de párrafo suele mostrarse como una línea en blanco y empieza un párrafo nuevo. Esa distinción es la que permite a esta herramienta eliminar los primeros y conservar los segundos."),
+("¿Puedo conservar los párrafos mientras elimino los saltos de línea?", "Sí. Elige «Conservar los saltos de párrafo (las líneas en blanco se quedan)». Cada salto simple se convierte en un espacio y cada línea en blanco se mantiene como separación de párrafo, así que un documento de varios párrafos conserva su estructura mientras las líneas cortadas dentro de cada párrafo se unen."),
+("¿Puedo convertir una lista en una sola línea separada por comas?", "Sí. Elige «Reemplazar los saltos por una coma». Cada línea se convierte en un elemento de una sola línea separada por comas, muy práctico para convertir una columna de nombres, palabras clave o correos en una lista que puedas pegar en un formulario o en una celda. En este modo las líneas en blanco se omiten."),
+("¿Por qué aparecen espacios extra después de eliminar los saltos de línea?", "Las líneas copiadas de documentos a menudo llevan espacios al final, y al unirlas se añaden más. Deja marcada «Reducir espacios extra» y las series de espacios se reducen a uno. «Quitar espacios de cada línea» también elimina los espacios iniciales y finales de cada línea antes de unirlas."),
+("¿Mi texto se sube o se guarda en algún sitio?", "No. El texto se procesa localmente en tu navegador y desaparece al cerrar la pestaña, así que es seguro usarlo con borradores, mensajes de clientes y otros escritos privados."),
+],
+"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("contador-de-palabras", "Contador de palabras"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum")],
+}
+
+UI_MAP["remove-line-breaks"] = [
+    ("Paste text with&#10;broken lines here…", "Pega aquí un texto con&#10;líneas cortadas…"),
+    ("Paste your text", "Pega tu texto"),
+    ("What should happen to the line breaks?", "¿Qué debe pasar con los saltos de línea?"),
+    ("Keep paragraph breaks (blank lines stay)", "Conservar los saltos de párrafo (las líneas en blanco se quedan)"),
+    ("Replace every break with a space (one paragraph)", "Reemplazar cada salto por un espacio (un solo párrafo)"),
+    ("Remove every break (no space added)", "Eliminar cada salto (sin añadir espacio)"),
+    ("Replace breaks with a comma (list → one line)", "Reemplazar los saltos por una coma (lista → una línea)"),
+    ("Remove extra blank lines only", "Eliminar solo las líneas en blanco extra"),
+    ("Trim each line", "Quitar espacios de cada línea"),
+    ("Collapse extra spaces", "Reducir espacios extra"),
+    ("📋 Copy Result", "📋 Copiar resultado"),
+    ("Try a Sample", "Probar un ejemplo"),
+    ('<button class="btn alt" id="clearBtn">Clear</button>', '<button class="btn alt" id="clearBtn">Limpiar</button>'),
+    ("<span>Lines in</span>", "<span>Líneas de entrada</span>"),
+    ("<span>Breaks removed</span>", "<span>Saltos eliminados</span>"),
+    ("<span>Characters in</span>", "<span>Caracteres de entrada</span>"),
+    ("<span>Characters out</span>", "<span>Caracteres de salida</span>"),
+    ('<label for="output" style="margin-top:16px">Cleaned text</label>', '<label for="output" style="margin-top:16px">Texto limpio</label>'),
+    ("Your cleaned text will appear here…", "Tu texto limpio aparecerá aquí…"),
+    (" line breaks removed.", " saltos de línea eliminados."),
+    ("Done ✔ ", "Hecho ✔ "),
+    (r"inp.value='ToolNova makes free\nonline tools that run\nin your browser.\n\nNo sign-up is\nneeded to use them.';",
+     r"inp.value='ToolNova crea herramientas\ngratuitas que funcionan\nen tu navegador.\n\nNo necesitas registrarte\npara usarlas.';"),
+    ("Nothing to copy yet — paste some text first.", "Nada que copiar todavía: primero pega un texto."),
+    ("Cleaned text copied ✔", "Texto limpio copiado ✔"),
+]
 
 
 # ---------------------------------------------------------------- es hub
