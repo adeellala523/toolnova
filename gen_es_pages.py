@@ -644,7 +644,7 @@ ES_TOOLS["eliminar-lineas-duplicadas"] = {
 ("¿Hay un límite de líneas?", "No hay un límite establecido. Listas de miles de líneas se procesan al instante; solo en un dispositivo muy antiguo una lista enorme podría tardar un momento."),
 ("¿Puedo ordenar el resultado alfabéticamente?", "Sí: marca «Ordenar A → Z» antes de hacer clic en «Eliminar duplicados». La ordenación no distingue entre mayúsculas y minúsculas, así que «manzana» y «Plátano» quedan en el orden que esperarías."),
 ],
-"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea")],
+"related": [("contador-de-palabras", "Contador de palabras"), ("generador-de-contrasenas", "Generador de contraseñas"), ("generador-codigo-qr", "Generador de código QR"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea"), ("extraer-correos-de-texto", "Extraer correos de un texto")],
 }
 
 ES_TOOLS["conversor-mayusculas-minusculas"] = {
@@ -3502,7 +3502,7 @@ ES_TOOLS["eliminar-saltos-de-linea"] = {
 ("¿Por qué aparecen espacios extra después de eliminar los saltos de línea?", "Las líneas copiadas de documentos a menudo llevan espacios al final, y al unirlas se añaden más. Deja marcada «Reducir espacios extra» y las series de espacios se reducen a uno. «Quitar espacios de cada línea» también elimina los espacios iniciales y finales de cada línea antes de unirlas."),
 ("¿Mi texto se sube o se guarda en algún sitio?", "No. El texto se procesa localmente en tu navegador y desaparece al cerrar la pestaña, así que es seguro usarlo con borradores, mensajes de clientes y otros escritos privados."),
 ],
-"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("contador-de-palabras", "Contador de palabras"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum")],
+"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("contador-de-palabras", "Contador de palabras"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas"), ("generador-lorem-ipsum", "Generador de Lorem Ipsum"), ("extraer-correos-de-texto", "Extraer correos de un texto")],
 }
 
 UI_MAP["remove-line-breaks"] = [
@@ -3531,6 +3531,83 @@ UI_MAP["remove-line-breaks"] = [
      r"inp.value='ToolNova crea herramientas\ngratuitas que funcionan\nen tu navegador.\n\nNo necesitas registrarte\npara usarlas.';"),
     ("Nothing to copy yet — paste some text first.", "Nada que copiar todavía: primero pega un texto."),
     ("Cleaned text copied ✔", "Texto limpio copiado ✔"),
+]
+
+
+ES_TOOLS["extraer-correos-de-texto"] = {
+"en_slug": "extract-emails-from-text",
+"name": "Extraer correos de un texto", "h1": "Extraer correos de un texto",
+"title": "Extraer correos electrónicos de un texto gratis | ToolNova",
+"desc": "Extrae direcciones de correo electrónico de cualquier texto gratis: pega un hilo, un documento o una página y obtén una lista limpia sin duplicados. Sin registro.",
+"lead": "Pega un hilo de correo, un documento, un chat o el texto copiado de una página web y saca todas las direcciones de correo al instante, sin duplicados y sin subir nada: todo ocurre en tu navegador. Gratis, al instante, <strong>100 % local en tu navegador · sin registro</strong>.",
+"sections": [
+("Por qué las direcciones se esconden en el texto",
+"""<p>Las direcciones que necesitas rara vez están en una lista ordenada. Están enterradas en un hilo largo donde las mismas tres personas responden doce veces, en una página web copiada, en confirmaciones de pedidos, en un chat exportado o en una celda de hoja de cálculo llena de notas. Sacarlas a ojo significa revisar línea por línea, y la dirección que se te escapa suele ser justo la que necesitabas.</p>
+<p>Esta herramienta escanea todo el texto pegado de una vez y reconoce la forma de una dirección —una parte de nombre, una @ y un dominio que termina en punto más letras— esté donde esté: entre ángulos, tras dos puntos o en mitad de una frase. Como funciona por completo en tu navegador, los mensajes de clientes y los hilos privados nunca salen de tu dispositivo, algo importante cuando el texto es correspondencia de otra persona.</p>"""),
+("Cómo extraer las direcciones de correo",
+"""<ol>
+<li>Copia el texto que contiene las direcciones —un hilo, un documento, una página— y pégalo en el cuadro superior. La lista aparece abajo al instante.</li>
+<li>Deja marcadas «Eliminar duplicados» y «Convertir a minúsculas» para una lista de contactos limpia; los duplicados se comparan sin distinguir mayúsculas.</li>
+<li>Elige un separador: una por línea para una columna de hoja de cálculo, coma para el campo Para/Cc, punto y coma para Outlook.</li>
+<li>Revisa los contadores (encontradas, en tu lista, duplicados eliminados), echa un vistazo a la lista y cópiala a su destino.</li>
+</ol>"""),
+("Un ejemplo resuelto",
+"""<div class="example"><p>La cabecera de un hilo copiado dice: «De: Sarah Chen &lt;sarah.chen@brightstudio.com&gt; / Cc: mike@brightstudio.com, Sarah.Chen@BrightStudio.com / Soporte: help+orders@shop-example.co.uk / Direcciones incorrectas: not-an-email@, @missing-name.com / Responder a: alex.rivera99@gmail.com o mike@brightstudio.com».</p>
+<p>La herramienta encuentra <strong>6 coincidencias con forma de dirección</strong>. Dos son repeticiones —la de Sarah otra vez con mayúsculas distintas y la de Mike por segunda vez—, así que con los duplicados eliminados y las minúsculas activadas, tu lista contiene <strong>4 direcciones de 3 dominios</strong>: sarah.chen@brightstudio.com, mike@brightstudio.com, help+orders@shop-example.co.uk y alex.rivera99@gmail.com. Los dos fragmentos rotos (<em>not-an-email@</em> sin dominio y <em>@missing-name.com</em> sin nombre) se ignoran correctamente. Pulsa «Probar un ejemplo» arriba para verlo: el ejemplo es exactamente este texto.</p></div>"""),
+("Qué cuenta como dirección de correo aquí",
+"""<ul>
+<li><strong>Antes de la @:</strong> letras, números y los caracteres . _ % + - — así coinciden nombre.apellido, usuario_nombre, help+orders y alex.rivera99.</li>
+<li><strong>Después de la @:</strong> un dominio de letras, números, puntos y guiones que termina en un punto y al menos dos letras — coinciden brightstudio.com, shop-example.co.uk y gmail.com.</li>
+<li><strong>Las mayúsculas no importan:</strong> Sarah.Chen@BrightStudio.com es el mismo buzón que su forma en minúsculas, y por eso la eliminación de duplicados ignora el caso.</li>
+<li><strong>Deliberadamente no se adivina:</strong> las grafías anti-robots como nombre (arroba) ejemplo (punto) com se dejan en paz. Si alguien escondió su dirección así, no quería que se la recolectaran.</li>
+</ul>"""),
+("Errores comunes que debes evitar",
+"""<ul>
+<li><strong>Tratar una dirección encontrada como un permiso.</strong> Extraer direcciones de tus propios hilos para organizar contactos es trabajo normal. Añadir a desconocidos a una lista de marketing sin su consentimiento es spam y puede bloquear tu cuenta de envío.</li>
+<li><strong>No revisar la lista.</strong> Todo lo que tiene forma de dirección coincide, incluidos raros parecidos como el nombre de una imagen retina (logo@2x.png). Una revisión de cinco segundos los detecta.</li>
+<li><strong>Olvidar el separador que espera el destino.</strong> La coma sirve para la mayoría de aplicaciones de correo, Outlook tradicionalmente quiere punto y coma, y una hoja de cálculo quiere una por línea para que cada dirección caiga en su propia celda.</li>
+<li><strong>Pegar la lista sobre tu única copia.</strong> Extrae en el cuadro de salida, comprueba los contadores y luego sustituye o archiva el original.</li>
+<li><strong>Esperar que verifique buzones.</strong> Esta herramienta encuentra direcciones en un texto; no puede decirte si un buzón existe o acepta correo. Solo enviar (o un servicio de verificación) puede hacerlo.</li>
+</ul>"""),
+],
+"faqs": [
+("¿Cómo extraigo direcciones de correo de un texto online?", "Pega el texto en el cuadro de arriba y todas las direcciones que contenga aparecerán en la salida al instante, sin pulsar ningún botón. Elige una por línea o separadas por comas y pulsa «Copiar correos». Todo funciona en tu navegador, así que el texto nunca se sube."),
+("¿Puedo extraer correos de un hilo copiado o de una página web?", "Sí. Copia el hilo, la página o el documento completo y pégalo aquí. La herramienta escanea todo el texto y extrae cualquier cosa con forma de dirección de correo, ignorando las palabras, nombres y signos de alrededor, incluidas las direcciones entre ángulos como &lt;nombre@ejemplo.com&gt;."),
+("¿Elimina las direcciones de correo duplicadas?", "Sí, cuando «Eliminar duplicados» está marcado (lo está por defecto). Los duplicados se comparan sin distinguir mayúsculas, así que Sarah.Chen@BrightStudio.com y sarah.chen@brightstudio.com cuentan como la misma dirección y aparecen una sola vez. Desmárcalo si quieres todas las apariciones, en el orden encontrado."),
+("¿Puedo obtener los correos como lista separada por comas?", "Sí. Pon el separador en Coma para una lista que puedas pegar en el campo Para o Cc de la mayoría de aplicaciones de correo, o Punto y coma para listas estilo Outlook. Una por línea es lo mejor para hojas de cálculo: pégala en una columna y cada dirección ocupará su propia celda."),
+("¿Por qué se escapó una dirección, o se recogió una incorrecta?", "La herramienta busca la forma estándar: letras, números y . _ % + - antes de la @, y después un dominio que termina en un punto y al menos dos letras. Las direcciones escritas para esquivar robots, como nombre (arroba) ejemplo (punto) com, deliberadamente no se adivinan. Un nombre de archivo como informe@2x.png puede parecer una dirección, así que revisa la lista antes de usarla."),
+("¿Extraer un correo significa que puedo escribirle?", "No. Encontrar una dirección en un texto que ya tienes está bien para organizar tus contactos, respuestas y registros. No da permiso para añadir a nadie a una lista de marketing: eso necesita su consentimiento, y el correo masivo no solicitado puede marcar tu cuenta como spam."),
+("¿Mi texto se sube o se guarda en algún sitio?", "No. El texto se procesa localmente en tu navegador y desaparece al cerrar la pestaña, así que es seguro usarlo con mensajes de clientes, correos de pedidos y otros escritos privados."),
+],
+"related": [("eliminar-lineas-duplicadas", "Eliminar líneas duplicadas"), ("ordenar-lineas-alfabeticamente", "Ordenar líneas alfabéticamente"), ("eliminar-saltos-de-linea", "Eliminar saltos de línea"), ("contador-de-palabras", "Contador de palabras"), ("conversor-mayusculas-minusculas", "Conversor de mayúsculas y minúsculas")],
+}
+
+UI_MAP["extract-emails-from-text"] = [
+    ("Paste text containing email addresses here…", "Pega aquí un texto con direcciones de correo…"),
+    ("Email addresses found in your text will appear here…", "Las direcciones encontradas en tu texto aparecerán aquí…"),
+    ("One per line (best for spreadsheets)", "Una por línea (ideal para hojas de cálculo)"),
+    ("Comma (paste into To / Cc)", "Coma (pegar en Para / Cc)"),
+    ("Semicolon (Outlook style)", "Punto y coma (estilo Outlook)"),
+    ("Separate the addresses with", "Separar las direcciones con"),
+    ("Convert to lowercase", "Convertir a minúsculas"),
+    ("Remove duplicates", "Eliminar duplicados"),
+    ("📋 Copy Emails", "📋 Copiar correos"),
+    ("Try a Sample", "Probar un ejemplo"),
+    ('<button class="btn alt" id="clearBtn">Clear</button>', '<button class="btn alt" id="clearBtn">Limpiar</button>'),
+    ("Sort A–Z", "Ordenar de la A a la Z"),
+    ("Paste your text", "Pega tu texto"),
+    ("<span>Addresses found</span>", "<span>Direcciones encontradas</span>"),
+    ("<span>In your list</span>", "<span>En tu lista</span>"),
+    ("<span>Duplicates removed</span>", "<span>Duplicados eliminados</span>"),
+    ("<span>Domains</span>", "<span>Dominios</span>"),
+    ('<label for="output" style="margin-top:16px">Extracted email addresses</label>', '<label for="output" style="margin-top:16px">Direcciones de correo extraídas</label>'),
+    ("'Done ✔ '+r.list.length+' email address'+(r.list.length===1?'':'es')+' in your list.'",
+     "'Hecho ✔ '+r.list.length+' dirección'+(r.list.length===1?'':'es')+' de correo en tu lista.'"),
+    ("No email addresses found in that text.", "No se encontraron direcciones de correo en ese texto."),
+    (r"inp.value='From: Sarah Chen <sarah.chen@brightstudio.com>\nCc: mike@brightstudio.com, Sarah.Chen@BrightStudio.com\nSupport: help+orders@shop-example.co.uk\nBad addresses: not-an-email@, @missing-name.com, plain text\nReply to: alex.rivera99@gmail.com or mike@brightstudio.com';",
+     r"inp.value='De: Sarah Chen <sarah.chen@brightstudio.com>\nCc: mike@brightstudio.com, Sarah.Chen@BrightStudio.com\nSoporte: help+orders@shop-example.co.uk\nDirecciones incorrectas: not-an-email@, @missing-name.com, texto plano\nResponder a: alex.rivera99@gmail.com o mike@brightstudio.com';"),
+    ("Nothing to copy yet — paste some text first.", "Nada que copiar todavía: primero pega un texto."),
+    ("Email addresses copied ✔", "Direcciones de correo copiadas ✔"),
 ]
 
 
