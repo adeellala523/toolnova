@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slug Generator Online Free — Title to URL Slug | ToolNova</title>
+<meta name="description" content="Free slug generator: turn any title into a clean, SEO-friendly URL slug. Bulk mode, accent removal, stop-word option and length limit — nothing uploaded.">
+<link rel="canonical" href="https://trytoolnova.com/slug-generator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Slug Generator — ToolNova", "url": "https://trytoolnova.com/slug-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free online slug generator that converts titles into clean URL slugs, one or many at a time, with accent removal, optional stop-word removal and a maximum length, processed privately in your browser."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Slug Generator", "item": "https://trytoolnova.com/slug-generator/"}]}</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a URL slug?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A slug is the readable part of a web address that identifies one page, such as best-cafes-in-new-york in example.com/best-cafes-in-new-york/. It is normally made from the page title: lowercase words joined by hyphens, with punctuation and accents removed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should a slug use hyphens or underscores?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use hyphens for web page URLs. Search engines read a hyphen as a word separator, so best-cafes reads as two words, while an underscore tends to join words together. Underscores still suit file names and some programming identifiers, which is why the option is here."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I remove stop words like a, the and in from a slug?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is optional. Removing stop words makes a long title shorter, for example 10-best-cafes-new-york-beginners-guide instead of 10-best-cafes-in-new-york-a-beginners-guide. Keep them when the phrase reads oddly without them or when the exact phrase is what people search for. Shortening alone does not guarantee better rankings."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How are accents and special letters handled?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Accented letters are converted to their plain form, so café becomes cafe and crème brûlée becomes creme-brulee. Letters with no plain form are expanded, such as ß to ss and æ to ae. An ampersand becomes the word and, and apostrophes are removed, so what's becomes whats."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long should a slug be?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no official length limit. A good slug is as short as it can be while still describing the page clearly, often three to eight words. If you set a maximum length here, the slug is cut at a word boundary so it never ends in half a word."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I change the slug of a page that is already published?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, but set up a permanent 301 redirect from the old address to the new one. Without a redirect, existing links, bookmarks and search listings point to a page that no longer exists. For a brand-new page there is nothing to redirect, so choose the slug before publishing."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I generate slugs in bulk, and is my text uploaded?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Paste one title per line and you get one slug per line, ready to copy into a spreadsheet or CMS import. Everything runs locally in your browser, so unpublished titles and product names are never uploaded or stored."
+   }
+  }
+ ]
+}
+</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Slug Generator</p>
+  <div class="pagehead">
+    <h1>Slug Generator</h1>
+    <p class="lead">Turn a page title, product name or headline into a clean URL slug — one at a time or a whole list at once. Accents, punctuation and capital letters are handled for you, in your browser.</p>
+  </div>
+  <div class="toolbox">
+    <label for="input">Your title (one per line for bulk slugs)</label>
+    <textarea id="input" placeholder="e.g. 10 Best Cafés in New York: A Beginner's Guide!" style="min-height:120px"></textarea>
+    <label for="sep" style="margin-top:14px">Separate words with</label>
+    <select id="sep">
+      <option value="-" selected>Hyphen — best for URLs (best-cafes)</option>
+      <option value="_">Underscore — file names and code (best_cafes)</option>
+    </select>
+    <label for="maxlen" style="margin-top:14px">Maximum slug length</label>
+    <select id="maxlen">
+      <option value="0" selected>No limit</option>
+      <option value="30">30 characters</option>
+      <option value="40">40 characters</option>
+      <option value="50">50 characters</option>
+      <option value="60">60 characters</option>
+    </select>
+    <div class="checks">
+      <label><input type="checkbox" id="optStop"> Remove stop words (a, the, in, of…)</label>
+    </div>
+    <button class="btn teal" id="copyBtn">📋 Copy Slugs</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rTitles">0</b><span>Titles</span></div>
+      <div class="stat"><b id="rSlugs">0</b><span>Slugs made</span></div>
+      <div class="stat"><b id="rLongest">0</b><span>Longest slug (chars)</span></div>
+      <div class="stat"><b id="rStop">0</b><span>Stop words removed</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Your URL slug</label>
+    <textarea id="output" readonly placeholder="Your slug will appear here…" style="min-height:120px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+
+  <section class="block">
+    <h2>Why the Slug Matters</h2>
+    <p>The slug is the part of the address people actually read: <em>example.com/10-best-cafes-in-new-york/</em> tells a visitor — and a search engine — what the page is about before it even loads, while <em>example.com/?p=4821</em> says nothing. A readable slug is easier to trust when shared, easier to remember, and survives being read aloud or printed.</p>
+    <p>Turning a title into a slug by hand is where mistakes creep in: a leftover capital letter, a space that becomes %20, an accent that turns into a percent-code, or double hyphens where punctuation used to be. This tool applies the same rules every time, to one title or a pasted list of fifty.</p>
+    <h2>How to Generate a Slug</h2>
+    <ol>
+<li>Type or paste your title into the top box. For bulk slugs, paste one title per line — a column copied from a spreadsheet works.</li>
+<li>Leave the separator on <strong>Hyphen</strong> for web pages. Choose underscore only for file names or code identifiers.</li>
+<li>Optionally tick <strong>Remove stop words</strong> to shorten long titles, and set a maximum length if your CMS or style guide has one.</li>
+<li>Copy the slug (or the whole list) and paste it into your CMS permalink field, spreadsheet or import file.</li>
+</ol>
+    <h2>A Worked Example</h2>
+    <div class="example"><p>The title <strong>“10 Best Cafés in New York: A Beginner's Guide!”</strong> becomes <strong>10-best-cafes-in-new-york-a-beginners-guide</strong> — 43 characters. Step by step: Cafés loses its accent (cafes), the colon and exclamation mark disappear, Beginner's loses its apostrophe (beginners, not beginner-s), everything is lowercased, and the spaces become hyphens.</p>
+<p>Tick <strong>Remove stop words</strong> and the same title gives <strong>10-best-cafes-new-york-beginners-guide</strong> (38 characters) — the words <em>in</em> and <em>a</em> are dropped. Set a maximum length of 30 and you get <strong>10-best-cafes-in-new-york-a</strong> (27 characters): the cut lands on a word boundary, never mid-word. Two more from the sample: “Salt &amp; Pepper: What's New in 2026?” becomes <strong>salt-and-pepper-whats-new-in-2026</strong>, and “Crème Brûlée — Easy Recipe for Beginners” becomes <strong>creme-brulee-easy-recipe-for-beginners</strong>. Click Try a Sample above to see all three.</p></div>
+    <h2>The Slug Rules This Tool Follows</h2>
+    <ul>
+<li><strong>Lowercase letters, numbers and hyphens only.</strong> Capitals are folded down, so the same page never has two addresses that differ only by case.</li>
+<li><strong>Accents become plain letters:</strong> é → e, ü → u, ñ → n. Letters with no plain form expand: ß → ss, æ → ae, œ → oe, ø → o, ł → l.</li>
+<li><strong>&amp; becomes the word “and”</strong> and apostrophes vanish (what's → whats). Other punctuation — colons, brackets, question marks, emoji — is removed, and runs of separators collapse into one hyphen.</li>
+<li><strong>Numbers stay.</strong> “10 best” and “2026” are often the most searched part of a title, so digits are kept exactly as written.</li>
+<li><strong>Length cuts respect words.</strong> A maximum length trims whole words from the end instead of slicing through one.</li>
+</ul>
+    <h2>Common Mistakes to Avoid</h2>
+    <ul>
+<li><strong>Changing a published slug without a redirect.</strong> The old address stops working for every link and bookmark. Add a permanent 301 redirect, or leave a working slug alone.</li>
+<li><strong>Stuffing keywords.</strong> best-cheap-cafes-new-york-coffee-guide-2026 reads as spam to visitors. A slug should describe the page, not list every search phrase.</li>
+<li><strong>Underscores in page URLs.</strong> Search engines treat hyphens as word separators and underscores as word joiners, so best_cafes can read as one word.</li>
+<li><strong>Dates you will regret.</strong> A year in the slug (…-2026) looks stale next year and tempts a slug change. Keep the year in the title, out of the address, unless the page truly is about that year.</li>
+<li><strong>Near-duplicate slugs.</strong> Two posts called “Beginner's Guide” and “Beginners Guide” produce the same slug. Check a bulk list for repeats before importing — the counters above show how many slugs you made.</li>
+</ul>
+  </section>
+
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq"><h3>What is a URL slug?</h3><p>A slug is the readable part of a web address that identifies one page, such as best-cafes-in-new-york in example.com/best-cafes-in-new-york/. It is normally made from the page title: lowercase words joined by hyphens, with punctuation and accents removed.</p></div>
+    <div class="faq"><h3>Should a slug use hyphens or underscores?</h3><p>Use hyphens for web page URLs. Search engines read a hyphen as a word separator, so best-cafes reads as two words, while an underscore tends to join words together. Underscores still suit file names and some programming identifiers, which is why the option is here.</p></div>
+    <div class="faq"><h3>Should I remove stop words like a, the and in from a slug?</h3><p>It is optional. Removing stop words makes a long title shorter, for example 10-best-cafes-new-york-beginners-guide instead of 10-best-cafes-in-new-york-a-beginners-guide. Keep them when the phrase reads oddly without them or when the exact phrase is what people search for. Shortening alone does not guarantee better rankings.</p></div>
+    <div class="faq"><h3>How are accents and special letters handled?</h3><p>Accented letters are converted to their plain form, so café becomes cafe and crème brûlée becomes creme-brulee. Letters with no plain form are expanded, such as ß to ss and æ to ae. An ampersand becomes the word and, and apostrophes are removed, so what's becomes whats.</p></div>
+    <div class="faq"><h3>How long should a slug be?</h3><p>There is no official length limit. A good slug is as short as it can be while still describing the page clearly, often three to eight words. If you set a maximum length here, the slug is cut at a word boundary so it never ends in half a word.</p></div>
+    <div class="faq"><h3>Can I change the slug of a page that is already published?</h3><p>Yes, but set up a permanent 301 redirect from the old address to the new one. Without a redirect, existing links, bookmarks and search listings point to a page that no longer exists. For a brand-new page there is nothing to redirect, so choose the slug before publishing.</p></div>
+    <div class="faq"><h3>Can I generate slugs in bulk, and is my text uploaded?</h3><p>Yes. Paste one title per line and you get one slug per line, ready to copy into a spreadsheet or CMS import. Everything runs locally in your browser, so unpublished titles and product names are never uploaded or stored.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../url-encoder-decoder/">URL Encoder / Decoder</a><a href="../case-converter/">Case Converter</a><a href="../word-counter/">Word Counter</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../sort-lines-alphabetically/">Sort Lines Alphabetically</a><a href="../extract-emails-from-text/">Extract Emails from Text</a></div>
+  </section>
+</div>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a><a href="../guides/how-to-remove-duplicates-in-google-sheets/">How to Remove Duplicates in Google Sheets</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+
+<script>
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg');
+var STOP={a:1,an:1,the:1,and:1,or:1,but:1,of:1,to:1,in:1,on:1,for:1,with:1,at:1,by:1,from:1,is:1,are:1,was:1,were:1,be:1,been:1,it:1,its:1,this:1,that:1,as:1};
+var SPECIAL={'ß':'ss','æ':'ae','Æ':'AE','œ':'oe','Œ':'OE','ø':'o','Ø':'O','đ':'d','Đ':'D','ł':'l','Ł':'L','þ':'th','Þ':'Th'};
+function makeSlug(title,sep,removeStop,maxLen){
+  var s=title.replace(/&/g,' and ');
+  s=s.replace(/[ßæÆœŒøØđĐłŁþÞ]/g,function(c){return SPECIAL[c];});
+  s=s.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  s=s.toLowerCase().replace(/['’]/g,'');
+  var words=s.match(/[a-z0-9]+/g)||[];
+  var removed=0;
+  if(removeStop){
+    var kept=words.filter(function(w){if(STOP[w]){removed++;return false;}return true;});
+    if(kept.length)words=kept;else removed=0;
+  }
+  var slug=words.join(sep);
+  if(maxLen>0&&slug.length>maxLen){
+    var cut=slug.slice(0,maxLen);
+    var idx=cut.lastIndexOf(sep);
+    if(idx>0)cut=cut.slice(0,idx);
+    slug=cut;
+  }
+  return {slug:slug,removed:removed};
+}
+function run(){
+  var sep=document.getElementById('sep').value;
+  var maxLen=parseInt(document.getElementById('maxlen').value,10)||0;
+  var removeStop=document.getElementById('optStop').checked;
+  var titles=inp.value.split('\n').filter(function(l){return l.trim()!=='';});
+  var slugs=[],longest=0,stopRemoved=0;
+  titles.forEach(function(t){
+    var r=makeSlug(t,sep,removeStop,maxLen);
+    if(r.slug){slugs.push(r.slug);stopRemoved+=r.removed;if(r.slug.length>longest)longest=r.slug.length;}
+  });
+  out.value=slugs.join('\n');
+  document.getElementById('rTitles').textContent=titles.length;
+  document.getElementById('rSlugs').textContent=slugs.length;
+  document.getElementById('rLongest').textContent=longest;
+  document.getElementById('rStop').textContent=stopRemoved;
+  msg.innerHTML=slugs.length?'<span class="ok">Done ✔ '+slugs.length+' slug'+(slugs.length===1?'':'s')+' ready to copy.</span>':(inp.value?'<span class="err">No letters or numbers found to build a slug from.</span>':'');
+}
+inp.addEventListener('input',run);
+['sep','maxlen','optStop'].forEach(function(id){document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){
+  inp.value="10 Best Cafés in New York: A Beginner's Guide!\nSalt & Pepper: What's New in 2026?\nCrème Brûlée — Easy Recipe for Beginners";
+  run();
+});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();});
+document.getElementById('copyBtn').addEventListener('click',function(){
+  if(!out.value){msg.innerHTML='<span class="err">Nothing to copy yet — type a title first.</span>';return;}
+  function done(){msg.innerHTML='<span class="ok">Slugs copied ✔</span>';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out.value).then(done,function(){out.select();document.execCommand('copy');done();});}
+  else{out.select();document.execCommand('copy');done();}
+});
+</script>
+</body>
+</html>
