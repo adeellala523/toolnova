@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binario a texto online gratis — Decodificador binario | ToolNova</title>
+<meta name="description" content="Conversor de binario a texto gratis: pega código binario de ocho bits y lee el texto decodificado al instante, o codifica texto a binario. UTF-8, sin registro.">
+<link rel="canonical" href="https://trytoolnova.com/es/binario-a-texto/">
+<link rel="alternate" hreflang="es" href="https://trytoolnova.com/es/binario-a-texto/">
+<link rel="alternate" hreflang="en" href="https://trytoolnova.com/binary-to-text-converter/">
+<link rel="alternate" hreflang="x-default" href="https://trytoolnova.com/binary-to-text-converter/">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Binario a texto — ToolNova", "url": "https://trytoolnova.com/es/binario-a-texto/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Conversor de binario a texto gratis: pega código binario de ocho bits y lee el texto decodificado al instante, o codifica texto a binario. UTF-8, sin registro."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://trytoolnova.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Binario a texto", "item": "https://trytoolnova.com/es/binario-a-texto/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Inicio</a> › Binario a texto</p>
+  <div class="pagehead"><h1>Binario a texto</h1><p class="lead">Pega código binario y lee el mensaje escondido entre los unos y ceros — o cambia la dirección y convierte tu propio texto en binario. Compatible con UTF-8 (tildes y ñ incluidas), todo en tu navegador.</p></div>
+  <div class="toolbox">
+    <label for="mode">Dirección</label>
+    <select id="mode"><option value="decode" selected>Binario → Texto (decodificar)</option><option value="encode">Texto → Binario (codificar)</option></select>
+    <label for="input">Tu código binario</label>
+    <textarea id="input" placeholder="Ej.: 01001000 01101111 01101100 01100001" style="min-height:120px"></textarea>
+    <button class="btn teal" id="copyBtn">📋 Copiar resultado</button>
+    <button class="btn alt" id="sampleBtn">Probar un ejemplo</button>
+    <button class="btn alt" id="swapBtn">Usar el resultado como entrada</button>
+    <button class="btn alt" id="clearBtn">Borrar</button>
+    <div class="stats">
+      <div class="stat"><b id="rBytes">0</b><span>Bytes</span></div>
+      <div class="stat"><b id="rChars">0</b><span>Caracteres</span></div>
+      <div class="stat"><b id="rBits">0</b><span>Bits (unos y ceros)</span></div>
+      <div class="stat"><b id="rOnes">0</b><span>Unos</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Texto decodificado</label>
+    <textarea id="output" readonly placeholder="Tu texto aparecerá aquí…" style="min-height:120px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Qué es en realidad el texto en binario</h2>
+    <p>Las computadoras guardan el texto como números, y cada número se guarda en binario: una fila de ocho unos y ceros llamada <strong>byte</strong>. La letra <strong>A</strong> es el byte 65 en decimal, escrito <code>01000001</code> en binario. La <strong>a</strong> minúscula es el 97, o <code>01100001</code>. Esa diferencia de un solo bit es la razón por la que mayúsculas y minúsculas son caracteres distintos para una computadora.</p>
+    <p>Las letras sin tilde, los dígitos y la puntuación básica caben en un byte cada uno (el rango ASCII). Los caracteres que van más allá — á, é, ñ, los emojis — se guardan en dos a cuatro bytes con UTF-8, la codificación que usa esta herramienta en ambas direcciones. Por eso un mensaje decodificado puede tener menos caracteres que grupos de bytes pegaste.</p>
+    <h2>Cómo decodificar binario a texto</h2>
+    <ol>
+<li>Pega tu código binario en el cuadro superior. Los grupos de ocho bits separados por espacios funcionan mejor, pero los saltos de línea también valen, y una cadena larga sin separar se divide en bytes automáticamente.</li>
+<li>El texto decodificado aparece al instante debajo: no hay botón de «Convertir» que buscar.</li>
+<li>Revisa los contadores: muestran cuántos bytes pegaste, en cuántos caracteres se convirtieron y cuántos de los bits eran unos.</li>
+<li>Copia el resultado, o pulsa <strong>Usar el resultado como entrada</strong> y cambia la dirección para volver a convertirlo en binario y comprobar el viaje de ida y vuelta.</li>
+</ol>
+    <h2>Ejemplo resuelto</h2>
+    <div class="example"><p><code>01001000 01101111 01101100 01100001</code> se decodifica como <strong>Hola</strong>. El primer byte, 01001000, es 64 + 8 = 72 en decimal, el código ASCII de la <strong>H</strong>. El segundo, 01101111, es 64 + 32 + 8 + 4 + 2 + 1 = 111, la <strong>o</strong>. Pulsa «Probar un ejemplo» para verlo.</p>
+<p>Leer un byte es sumar los valores de posición donde haya un 1: las ocho posiciones valen 128, 64, 32, 16, 8, 4, 2 y 1 de izquierda a derecha. Un espacio es el byte 32, escrito <code>00100000</code>: por eso los espacios dentro de un mensaje decodificado se ven como un grupo más de bits, no como un hueco.</p>
+<p>Una letra con tilde muestra UTF-8 en acción: la <strong>é</strong> se guarda en dos bytes, <code>11000011 10101001</code>. Pega esos dos grupos y obtienes un solo carácter: el contador de bytes marca 2 y el de caracteres, 1. Lo mismo pasa con la <strong>ñ</strong>: <code>11000011 10110001</code>.</p></div>
+    <h2>Cuando la decodificación falla</h2>
+    <ul>
+<li><strong>Un grupo que no tiene ocho bits.</strong> Si pegas grupos separados por espacios, cada uno debe tener exactamente ocho unos y ceros. Un grupo de siete suele significar que se perdió un cero inicial al copiar: 1001000 debería ser 01001000.</li>
+<li><strong>Caracteres que no son 1 ni 0.</strong> Una letra mezclada en el código (la clásica «O» tecleada en lugar del cero) detiene la decodificación, y la herramienta te lo dice en lugar de adivinar.</li>
+<li><strong>Bytes que no son UTF-8 válido.</strong> El binario al azar suele dar secuencias que ningún carácter usa. En lugar de imprimir símbolos de reemplazo, la herramienta avisa de que esos bytes no son texto válido: señal de que el código se copió incompleto o nunca fue texto.</li>
+<li><strong>Binario que en realidad era un número.</strong> <code>1010</code> como número es diez; como texto es medio byte y no decodifica. Si tu código no tiene grupos de ocho bits, probablemente es un número, no un mensaje.</li>
+</ul>
+    <h2>El binario es una codificación, no un cifrado</h2>
+    <p>Escribir un mensaje en binario lo oculta de una mirada casual, pero cualquiera puede decodificarlo en segundos: no hay clave ni secreto. Trátalo como lo que es: divertido para acertijos y clases, inútil para proteger una contraseña o cualquier dato privado. Para guardar texto en una forma compacta y segura de copiar, lo habitual es Base64, que empaqueta los mismos bytes en aproximadamente un tercio de la longitud que necesita el binario.</p>
+  </section>
+  <section class="block">
+    <h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Cómo convierto binario a texto?</h3><p>Divide el código en grupos de ocho bits. Cada grupo es un byte: suma los valores de posición (128, 64, 32, 16, 8, 4, 2, 1) donde haya un 1 para obtener un número y busca ese número como carácter. Por ejemplo, 01001000 es 72, la letra H. Esta herramienta hace todo el mensaje al instante al pegarlo.</p></div>
+<div class="faq"><h3>¿Por qué cada letra necesita ocho bits?</h3><p>Ocho bits forman un byte, que puede guardar 256 valores distintos: suficientes para las letras sin tilde, los dígitos y la puntuación (ASCII) con espacio de sobra. Los caracteres fuera de ASCII, como la é, la ñ o un emoji, usan de dos a cuatro bytes en UTF-8, por eso aparecen como varios grupos de ocho bits.</p></div>
+<div class="faq"><h3>¿Puedo pegar binario sin espacios?</h3><p>Sí. Una cadena larga de unos y ceros se divide en bytes de ocho bits automáticamente, siempre que su longitud sea múltiplo de ocho. Si no lo es, probablemente se perdió o se añadió un bit al copiar.</p></div>
+<div class="faq"><h3>¿Qué significa 01001000 01101111 01101100 01100001?</h3><p>Se decodifica como «Hola»: los bytes son 72 (H), 111 (o), 108 (l) y 97 (a). Pulsa «Probar un ejemplo» para verlo decodificado.</p></div>
+<div class="faq"><h3>¿Por qué falló mi binario al decodificar?</h3><p>Las causas habituales son un grupo que no tiene ocho bits (a menudo un cero inicial perdido), un carácter que no es 1 ni 0, o bytes que no forman texto UTF-8 válido. La herramienta indica qué problema encontró en lugar de imprimir caracteres sin sentido.</p></div>
+<div class="faq"><h3>¿Es seguro ocultar un mensaje en binario?</h3><p>No. El binario es una codificación pública sin clave, así que cualquiera puede decodificarlo al instante. Sirve para acertijos y para aprender cómo guardan texto las computadoras, pero nunca para proteger contraseñas o información privada.</p></div>
+<div class="faq"><h3>¿Se sube mi texto a algún servidor?</h3><p>No. Codificar y decodificar ocurre por completo en tu navegador con JavaScript. Nada de lo que pegas se envía ni se guarda en un servidor.</p></div>
+    <h2>Herramientas relacionadas</h2>
+    <div class="related"><a href="../codificador-decodificador-base64/">Codificador y decodificador Base64</a><a href="../imagen-a-base64/">Imagen a Base64</a><a href="../base64-a-imagen/">Base64 a imagen</a><a href="../formateador-json/">Formateador JSON</a><a href="../codificador-decodificador-url/">Codificador y decodificador de URL</a><a href="../hex-a-rgb/">Conversor de HEX a RGB</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Herramientas online gratuitas para tareas de todos los días. Rápidas, privadas y sin registro.</p></div>
+    <div><h4>Herramientas en español</h4><a href="../contador-de-palabras/">Contador de palabras</a><a href="../generador-de-contrasenas/">Generador de contraseñas</a><a href="../generador-codigo-qr/">Generador de código QR</a><a href="../eliminar-lineas-duplicadas/">Eliminar líneas duplicadas</a><a href="../conversor-mayusculas-minusculas/">Conversor de mayúsculas y minúsculas</a></div>
+    <div><h4>Guías</h4><a href="../../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../../guides/bmi-explained/">BMI Explained</a><a href="../../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a></div>
+    <div><h4>Sitio</h4><a href="../acerca-de/">Acerca de</a><a href="../contacto/">Contacto</a><a href="../privacidad/">Política de privacidad</a><a href="../terminos/">Términos de uso</a><a href="../../disclaimer/">Aviso legal</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. Todos los derechos reservados.</p>
+</div></footer>
+<script>
+
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg'),mode=document.getElementById('mode');
+function stats(bytes,text,bits){document.getElementById('rBytes').textContent=bytes;document.getElementById('rChars').textContent=text?[...text].length:0;document.getElementById('rBits').textContent=bits;document.getElementById('rOnes').textContent=bits?(mode.value==='decode'?inp.value.replace(/[^1]/g,'').length:out.value.replace(/[^1]/g,'').length):0;}
+function run(){
+ var v=inp.value;
+ if(!v.trim()){out.value='';msg.innerHTML='';stats(0,'',0);return;}
+ if(mode.value==='encode'){
+   var bytes=new TextEncoder().encode(v);
+   out.value=[...bytes].map(function(b){return b.toString(2).padStart(8,'0');}).join(' ');
+   stats(bytes.length,v,bytes.length*8);
+   msg.innerHTML='<span class="ok">Codificado ✔ '+bytes.length+' byte'+(bytes.length===1?'':'s')+' para copiar.</span>';
+   return;
+ }
+ if(/[^01\s]/.test(v)){out.value='';stats(0,'',0);msg.innerHTML='<span class="err">Ese código contiene caracteres que no son 1, 0 ni espacios: revisa si tecleaste una letra O en lugar del cero.</span>';return;}
+ var groups=v.trim().split(/\s+/);
+ if(groups.length===1&&groups[0].length>8){
+   if(groups[0].length%8!==0){out.value='';stats(0,'',0);msg.innerHTML='<span class="err">Esta cadena sin separar tiene '+groups[0].length+' bits, que no es múltiplo de 8: puede haberse perdido un bit al copiar.</span>';return;}
+   groups=groups[0].match(/.{8}/g);
+ }
+ var bad=groups.filter(function(g){return g.length!==8;});
+ if(bad.length){out.value='';stats(0,'',0);msg.innerHTML='<span class="err">Cada grupo debe tener exactamente 8 bits: se encontró uno de '+bad[0].length+' («'+bad[0]+'»). La causa habitual es un cero inicial perdido.</span>';return;}
+ var bytes=new Uint8Array(groups.map(function(g){return parseInt(g,2);}));
+ try{
+   var text=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+   out.value=text;stats(bytes.length,text,bytes.length*8);
+   msg.innerHTML='<span class="ok">Decodificado ✔ '+bytes.length+' byte'+(bytes.length===1?'':'s')+' → '+[...text].length+' carácter'+([...text].length===1?'':'es')+'.</span>';
+ }catch(e){out.value='';stats(bytes.length,'',bytes.length*8);msg.innerHTML='<span class="err">Esos bytes no son texto UTF-8 válido: el código puede estar incompleto o nunca fue texto.</span>';}
+}
+inp.addEventListener('input',run);
+mode.addEventListener('change',function(){
+ document.querySelector('label[for=input]').textContent=mode.value==='decode'?'Tu código binario':'Tu texto';
+ document.querySelector('label[for=output]').textContent=mode.value==='decode'?'Texto decodificado':'Código binario';
+ inp.placeholder=mode.value==='decode'?'Ej.: 01001000 01101111 01101100 01100001':'Ej.: Hola';
+ run();
+});
+document.getElementById('sampleBtn').addEventListener('click',function(){mode.value='decode';mode.dispatchEvent(new Event('change'));inp.value='01001000 01101111 01101100 01100001';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();});
+document.getElementById('swapBtn').addEventListener('click',function(){if(!out.value)return;inp.value=out.value;mode.value=mode.value==='decode'?'encode':'decode';mode.dispatchEvent(new Event('change'));});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','Resultado copiado ✔','Nada que copiar todavía: pega algo primero.');});
+
+</script>
+</body>
+</html>

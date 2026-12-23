@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Days Between Dates Calculator — Count Days Free | ToolNova</title>
+<meta name="description" content="Free days between dates calculator: exact day difference, inclusive count, weeks and weekdays between any two dates, leap years handled. Nothing uploaded.">
+<link rel="canonical" href="https://trytoolnova.com/days-between-dates-calculator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Days Between Dates Calculator — ToolNova", "url": "https://trytoolnova.com/days-between-dates-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free days between dates calculator: exact day difference, inclusive count, weeks and weekdays between any two dates, leap years handled. Nothing uploaded."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Days Between Dates Calculator", "item": "https://trytoolnova.com/days-between-dates-calculator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Days Between Dates Calculator</p>
+  <div class="pagehead"><h1>Days Between Dates Calculator</h1><p class="lead">How many days between two dates — as a plain difference for deadlines, including both ends for trips and rentals, plus weeks and weekdays. Leap years handled exactly.</p></div>
+  <div class="toolbox">
+    <label for="start">Start date</label>
+    <input type="date" id="start">
+    <label for="end">End date</label>
+    <input type="date" id="end">
+    <div class="checks">
+      <label><input type="checkbox" id="optInclusive"> Include both end dates in the headline count</label>
+    </div>
+    <button class="btn alt" id="todayBtn">Start = Today</button>
+    <button class="btn alt" id="swapBtn">Swap Dates</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <div class="stats">
+      <div class="stat"><b id="rDays">—</b><span>Days between</span></div>
+      <div class="stat"><b id="rInclusive">—</b><span>Including both ends</span></div>
+      <div class="stat"><b id="rWeeks">—</b><span>Weeks + days</span></div>
+      <div class="stat"><b id="rWeekdays">—</b><span>Weekdays (Mon–Fri, both ends)</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Two Different Answers, Both Correct</h2>
+    <p>“How many days between January 1 and December 31?” has two honest answers. The <strong>difference</strong> is 364 days: that is how many midnights you cross travelling from the first date to the second, and it is the number you want for deadlines, countdowns and “days until”. <strong>Counting both end dates</strong> gives 365 — the number you want for “how many days does this trip / rental / course cover”, where both the first and last day are used.</p>
+    <p>Off-by-one errors here cause real arguments: a hotel booked from Friday to Sunday is 2 nights but 3 calendar days; a warranty “within 30 days of purchase” depends on whether the purchase day itself counts. This calculator shows both numbers side by side, labelled, so you can pick the one your situation means instead of guessing which convention a single answer used.</p>
+    <h2>How to Use It</h2>
+    <ol>
+<li>Pick a start date and an end date. The result updates instantly — order does not matter, the tool works out which is earlier and says so.</li>
+<li>Read <strong>Days between</strong> for a countdown or deadline, or <strong>Including both ends</strong> for coverage-style counts. Tick the checkbox to make the inclusive count the headline.</li>
+<li>Use <strong>Start = Today</strong> for “how long until…” questions, and check the weekday count when only working days matter.</li>
+</ol>
+    <h2>Worked Examples</h2>
+    <div class="example"><p><strong>January 1, 2026 → December 31, 2026:</strong> 364 days between, 365 including both ends — exactly 52 weeks of difference, since both dates fall on a Thursday. Of those 365 calendar days, 261 are weekdays (Monday to Friday) and 104 are weekend days. Click Try a Sample to see it.</p>
+<p><strong>February 28, 2024 → March 1, 2024:</strong> 2 days between, not 1 — 2024 is a leap year, so February 29 sits in the middle. The same dates in 2026 are 1 day apart. Leap years are where hand-counting usually goes wrong, and they are handled automatically here.</p>
+<p><strong>December 22, 2026 → January 1, 2027:</strong> 10 days between, 11 including both ends — a handy check that year boundaries need no special handling.</p></div>
+    <h2>How the Count Is Calculated</h2>
+    <p>Each date is converted to a plain day number (days since a fixed epoch, in UTC so daylight-saving changes cannot add or steal an hour), and the difference is a subtraction. That is why the answer is exact across leap years, month lengths and year boundaries, with no “30-day month” approximations. The calendar breakdown in the result line — years, months and days — is counted the way a person reads a calendar: whole years first, then whole months, then the remaining days, borrowing from the previous month when the end day-of-month is smaller than the start.</p>
+    <p>The weekday count treats Monday to Friday as weekdays and counts both end dates. It does not know about public holidays, which differ by country and year — subtract those yourself for a true working-day count.</p>
+    <h2>Common Uses</h2>
+    <ul>
+<li><strong>Deadlines and countdowns:</strong> days between today and an exam, a flight, a payment due date or a visa expiry — use the difference.</li>
+<li><strong>Rentals, courses and bookings:</strong> how many calendar days a stay or hire covers — use the inclusive count, and remember hotels charge by the night (the difference).</li>
+<li><strong>Contracts and warranties:</strong> whether a claim falls inside a 30/60/90-day window. Read the wording: “within 30 days of” usually means the difference; “30 days including the day of purchase” means the inclusive count.</li>
+<li><strong>Project planning:</strong> calendar days for the timeline, weekdays for the effort estimate.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How many days are between two dates?</h3><p>Pick both dates above and the difference is shown instantly. For example, January 1, 2026 to December 31, 2026 is 364 days between, or 365 days if you count both the first and last day. The calculator shows both so you can use the one your situation means.</p></div>
+<div class="faq"><h3>Should I include the start and end dates in the count?</h3><p>For countdowns and deadlines, no — use the plain difference. For trips, rentals, courses and anything where both the first and last day are used, yes — use the inclusive count, which is always the difference plus one. A Friday-to-Sunday hotel stay is 2 nights (difference) covering 3 calendar days (inclusive).</p></div>
+<div class="faq"><h3>Does it handle leap years correctly?</h3><p>Yes. February 28 to March 1 is 2 days in 2024 because February 29 falls between them, and 1 day in a non-leap year like 2026. Dates are converted to day numbers, so month lengths and leap years are exact.</p></div>
+<div class="faq"><h3>How many weekdays are between two dates?</h3><p>The weekday counter shows Monday-to-Friday days in the range, counting both end dates — 261 weekdays in the whole of 2026, for example. Public holidays are not subtracted, since they vary by country; take those off yourself for a working-day total.</p></div>
+<div class="faq"><h3>What if the end date is before the start date?</h3><p>The tool still answers: it reports the distance between the dates and notes that the end date is earlier. Use Swap Dates if you want the range the other way round.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. The calculation happens entirely in your browser and the dates never leave your device.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../age-calculator/">Age Calculator</a><a href="../percentage-calculator/">Percentage Calculator</a><a href="../emi-calculator/">EMI / Loan Calculator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../unit-converter/">Unit Converter</a><a href="../word-counter/">Word Counter</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+var startEl=document.getElementById('start'),endEl=document.getElementById('end'),msg=document.getElementById('msg');
+function parseDate(v){if(!v)return null;var p=v.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));}
+function fmt(d){return d.toLocaleDateString('en-US',{weekday:'long',year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});}
+function breakdown(a,b){
+ var y=b.getUTCFullYear()-a.getUTCFullYear(),m=b.getUTCMonth()-a.getUTCMonth(),d=b.getUTCDate()-a.getUTCDate();
+ if(d<0){m--;d+=new Date(Date.UTC(b.getUTCFullYear(),b.getUTCMonth(),0)).getUTCDate();}
+ if(m<0){y--;m+=12;}
+ var parts=[];
+ if(y)parts.push(y+' year'+(y===1?'':'s'));
+ if(m)parts.push(m+' month'+(m===1?'':'s'));
+ if(d||!parts.length)parts.push(d+' day'+(d===1?'':'s'));
+ return parts.join(', ');
+}
+function run(){
+ var a=parseDate(startEl.value),b=parseDate(endEl.value);
+ if(!a||!b){msg.innerHTML='';return;}
+ var reversed=b<a,lo=reversed?b:a,hi=reversed?a:b;
+ var diff=Math.round((hi-lo)/86400000);
+ var weekdays=0;
+ for(var i=0;i<=diff;i++){var day=new Date(lo.getTime()+i*86400000).getUTCDay();if(day>=1&&day<=5)weekdays++;}
+ document.getElementById('rDays').textContent=diff.toLocaleString('en-US');
+ document.getElementById('rInclusive').textContent=(diff+1).toLocaleString('en-US');
+ document.getElementById('rWeeks').textContent=Math.floor(diff/7)+'w '+(diff%7)+'d';
+ document.getElementById('rWeekdays').textContent=weekdays.toLocaleString('en-US');
+ var headline=document.getElementById('optInclusive').checked?(diff+1).toLocaleString('en-US')+' days including both end dates':diff.toLocaleString('en-US')+' days between';
+ msg.innerHTML='<span class="ok">'+headline+'</span> — '+fmt(lo)+' → '+fmt(hi)+' ('+breakdown(lo,hi)+').'+(reversed?' Note: your end date is earlier than your start date.':'');
+}
+[startEl,endEl].forEach(function(el){el.addEventListener('change',run);el.addEventListener('input',run);});
+document.getElementById('optInclusive').addEventListener('change',run);
+document.getElementById('todayBtn').addEventListener('click',function(){var t=new Date();startEl.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');run();});
+document.getElementById('swapBtn').addEventListener('click',function(){var v=startEl.value;startEl.value=endEl.value;endEl.value=v;run();});
+document.getElementById('sampleBtn').addEventListener('click',function(){startEl.value='2026-01-01';endEl.value='2026-12-31';run();});
+
+</script>
+</body>
+</html>
