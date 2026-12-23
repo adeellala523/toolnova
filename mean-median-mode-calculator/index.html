@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mean Median Mode Calculator — Average, Middle & Most Frequent | ToolNova</title>
+<meta name="description" content="Free mean, median and mode calculator: paste numbers separated by commas, spaces or lines and get the average, middle value, most frequent value, range, sum and count instantly.">
+<link rel="canonical" href="https://trytoolnova.com/mean-median-mode-calculator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Mean Median Mode Calculator — ToolNova", "url": "https://trytoolnova.com/mean-median-mode-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free mean, median and mode calculator: paste numbers separated by commas, spaces or lines and get the average, middle value, most frequent value, range, sum and count instantly."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Mean Median Mode Calculator", "item": "https://trytoolnova.com/mean-median-mode-calculator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Mean Median Mode Calculator</p>
+  <div class="pagehead"><h1>Mean Median Mode Calculator</h1><p class="lead">Paste a list of numbers — test scores, prices, measurements — and get the mean (average), median (middle value) and mode (most frequent), plus range, sum and count. Commas, spaces or one-per-line all work.</p></div>
+  <div class="toolbox">
+    <label for="input">Your numbers (commas, spaces or one per line)</label>
+    <textarea id="input" placeholder="e.g. 4, 8, 6, 5, 3, 8, 9, 8" style="min-height:110px"></textarea>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rMean">—</b><span>Mean (average)</span></div>
+      <div class="stat"><b id="rMedian">—</b><span>Median (middle)</span></div>
+      <div class="stat"><b id="rMode">—</b><span>Mode (most frequent)</span></div>
+      <div class="stat"><b id="rRange">—</b><span>Range (max − min)</span></div>
+      <div class="stat"><b id="rCount">0</b><span>How many numbers</span></div>
+      <div class="stat"><b id="rSum">—</b><span>Sum</span></div>
+      <div class="stat"><b id="rMin">—</b><span>Smallest</span></div>
+      <div class="stat"><b id="rMax">—</b><span>Largest</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Three Different “Averages”, Three Different Questions</h2>
+<p>Mean, median and mode are all called “the average” in everyday speech, but each answers a different question. The <strong>mean</strong> shares the total out equally: add everything up and divide by how many values there are. The <strong>median</strong> is the middle value when the list is sorted — half the values sit below it, half above. The <strong>mode</strong> is simply the value that occurs most often.</p>
+<p>Which one you want depends on the data. For test scores that cluster together, all three land close. For anything with a few extreme values — salaries, house prices, response times — they split apart, and picking the wrong one misleads. The worked example below shows exactly how.</p>
+    <h2>A Worked Example</h2>
+<div class="example"><p>Take eight quiz scores: <strong>4, 8, 6, 5, 3, 8, 9, 8</strong>. Sorted, they are 3, 4, 5, 6, 8, 8, 8, 9.</p>
+<ul>
+<li><strong>Mean:</strong> the sum is 51, and 51 ÷ 8 = <strong>6.375</strong>.</li>
+<li><strong>Median:</strong> with an even count there is no single middle, so average the two middle values, 6 and 8: (6 + 8) ÷ 2 = <strong>7</strong>.</li>
+<li><strong>Mode:</strong> 8 appears three times, more than anything else — the mode is <strong>8</strong>.</li>
+<li><strong>Range:</strong> 9 − 3 = <strong>6</strong>.</li>
+</ul>
+<p>Click Try a Sample and the tiles show exactly these numbers. Now the salary case: five monthly salaries in thousands — 32, 35, 38, 40, 120. The mean is 265 ÷ 5 = <strong>53</strong>, yet four of the five people earn less than that; the one high earner drags it up. The median, <strong>38</strong>, describes the typical person far better. That is why income statistics are reported as medians.</p></div>
+    <h2>How Each One Is Calculated</h2>
+<ul>
+<li><strong>Mean</strong> = sum of all values ÷ count. Every value pulls on it, including extremes.</li>
+<li><strong>Median:</strong> sort the list. Odd count — take the middle value. Even count — average the two middle values. Extremes barely move it, which is its strength.</li>
+<li><strong>Mode:</strong> count occurrences. If two values tie for most frequent, the data is bimodal and both are shown. If every value occurs once, there is no mode — the tool says so rather than inventing one.</li>
+<li><strong>Range</strong> = largest − smallest: the simplest measure of spread, and the most sensitive to one wild value.</li>
+</ul>
+<p>Numbers here can be negative or decimal (3.5, -2), and you can paste them comma-separated from a spreadsheet, space-separated, or one per line. Anything that is not a number is ignored and counted in the message under the tiles, so a stray label in your paste does not silently change the answer.</p>
+    <h2>Which Average Should You Report?</h2>
+<ul>
+<li><strong>Mean</strong> when every value counts equally and extremes are real: average marks, average temperature, average cost per item.</li>
+<li><strong>Median</strong> when a few extremes would distort the picture: salaries, house prices, waiting times, “typical” anything.</li>
+<li><strong>Mode</strong> when the most common value is the point: the most frequent shoe size to stock, the most common score, the peak hour. It is also the only one of the three that works for non-numeric data.</li>
+<li><strong>Report the count and range alongside.</strong> A mean of 7 from 8 values spread 3–9 means something very different from a mean of 7 from 800 values spread 6–8.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I calculate the mean, median and mode?</h3><p>Mean: add all the numbers and divide by how many there are. Median: sort the list and take the middle value (or average the two middle values for an even count). Mode: the value that appears most often. Paste your numbers above and all three are worked out instantly.</p></div>
+<div class="faq"><h3>What is the difference between mean and median?</h3><p>The mean uses every value, so extremes pull it; the median is the middle value, so extremes barely affect it. For salaries 32, 35, 38, 40 and 120 (thousands), the mean is 53 but the median is 38 — the median better describes the typical person.</p></div>
+<div class="faq"><h3>What if there are two modes, or no mode?</h3><p>If two values tie for most frequent, both are modes (bimodal data) and both are shown. If every value appears exactly once, there is no mode and the tool reports “None” instead of guessing.</p></div>
+<div class="faq"><h3>How is the median found with an even number of values?</h3><p>Average the two middle values after sorting. For 3, 4, 5, 6, 8, 8, 8, 9 the middle pair is 6 and 8, so the median is (6 + 8) ÷ 2 = 7.</p></div>
+<div class="faq"><h3>Can I paste numbers from Excel or a spreadsheet?</h3><p>Yes. Copy a column or row and paste it in — commas, spaces, tabs and line breaks all work as separators, and decimals and negative numbers are accepted. Non-numeric entries are ignored and reported.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. The calculation happens entirely in your browser and the numbers never leave your device.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../percentage-calculator/">Percentage Calculator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI / Loan Calculator</a><a href="../unit-converter/">Unit Converter</a><a href="../age-calculator/">Age Calculator</a><a href="../days-between-dates-calculator/">Days Between Dates Calculator</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+var inp=document.getElementById('input'),msg=document.getElementById('msg');
+function fmt(n){if(!isFinite(n))return '—';var r=Math.round(n*10000)/10000;return String(r);}
+function run(){
+ var tokens=inp.value.split(/[\s,;]+/).filter(function(t){return t.length;});
+ var nums=[],ignored=0;
+ tokens.forEach(function(t){var v=Number(t);if(isFinite(v))nums.push(v);else ignored++;});
+ document.getElementById('rCount').textContent=nums.length;
+ if(!nums.length){
+  ['rMean','rMedian','rMode','rRange','rSum','rMin','rMax'].forEach(function(id){document.getElementById(id).textContent='—';});
+  msg.innerHTML=tokens.length?'<span class="err">No numbers found in that text.</span>':'';
+  return;
+ }
+ var sorted=nums.slice().sort(function(a,b){return a-b;});
+ var sum=nums.reduce(function(a,b){return a+b;},0);
+ var mid=Math.floor(sorted.length/2);
+ var median=sorted.length%2?sorted[mid]:(sorted[mid-1]+sorted[mid])/2;
+ var freq={},best=0;
+ nums.forEach(function(v){freq[v]=(freq[v]||0)+1;if(freq[v]>best)best=freq[v];});
+ var modes=Object.keys(freq).filter(function(k){return freq[k]===best;}).map(Number).sort(function(a,b){return a-b;});
+ document.getElementById('rMean').textContent=fmt(sum/nums.length);
+ document.getElementById('rMedian').textContent=fmt(median);
+ document.getElementById('rMode').textContent=best===1?'None':modes.map(fmt).join(', ');
+ document.getElementById('rRange').textContent=fmt(sorted[sorted.length-1]-sorted[0]);
+ document.getElementById('rSum').textContent=fmt(sum);
+ document.getElementById('rMin').textContent=fmt(sorted[0]);
+ document.getElementById('rMax').textContent=fmt(sorted[sorted.length-1]);
+ msg.innerHTML='<span class="ok">Sorted: '+sorted.map(fmt).join(', ')+'</span>'+(ignored?' <span class="err">('+ignored+' non-numeric entr'+(ignored===1?'y':'ies')+' ignored)</span>':'');
+}
+inp.addEventListener('input',run);
+document.getElementById('sampleBtn').addEventListener('click',function(){inp.value='4, 8, 6, 5, 3, 8, 9, 8';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+run();
+
+</script>
+</body>
+</html>

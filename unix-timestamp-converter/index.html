@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unix Timestamp Converter — Epoch to Date & Back | ToolNova</title>
+<meta name="description" content="Free Unix timestamp converter: turn epoch seconds or milliseconds into a readable date (UTC and your local time), or convert a date back to a timestamp. Live current timestamp included.">
+<link rel="canonical" href="https://trytoolnova.com/unix-timestamp-converter/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Unix Timestamp Converter — ToolNova", "url": "https://trytoolnova.com/unix-timestamp-converter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free Unix timestamp converter: turn epoch seconds or milliseconds into a readable date (UTC and your local time), or convert a date back to a timestamp. Live current timestamp included."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Unix Timestamp Converter", "item": "https://trytoolnova.com/unix-timestamp-converter/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Unix Timestamp Converter</p>
+  <div class="pagehead"><h1>Unix Timestamp Converter</h1><p class="lead">Convert a Unix (epoch) timestamp to a human date — in UTC and in your own timezone — or turn a date back into seconds and milliseconds. The current timestamp is ticking at the top, and seconds vs milliseconds are detected for you.</p></div>
+  <div class="toolbox">
+    <div class="stats">
+      <div class="stat"><b id="nowSec">—</b><span>Current timestamp (seconds)</span></div>
+      <div class="stat"><b id="nowMs">—</b><span>Current timestamp (milliseconds)</span></div>
+    </div>
+    <label for="tsInput" style="margin-top:16px">Timestamp to convert (seconds or milliseconds)</label>
+    <input type="text" id="tsInput" placeholder="e.g. 1700000000">
+    <button class="btn alt" id="nowBtn">Use Current Time</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <div class="stats">
+      <div class="stat"><b id="rUtc">—</b><span>Date &amp; time (UTC)</span></div>
+      <div class="stat"><b id="rLocal">—</b><span>Your local time</span></div>
+      <div class="stat"><b id="rIso">—</b><span>ISO 8601</span></div>
+      <div class="stat"><b id="rUnit">—</b><span>Read as</span></div>
+    </div>
+    <label for="dateInput" style="margin-top:16px">Or pick a date &amp; time (your local timezone)</label>
+    <input type="datetime-local" id="dateInput">
+    <div class="stats">
+      <div class="stat"><b id="rSec">—</b><span>Timestamp (seconds)</span></div>
+      <div class="stat"><b id="rMs">—</b><span>Timestamp (milliseconds)</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>What a Unix Timestamp Actually Counts</h2>
+<p>A Unix timestamp (also called epoch time) is simply a count of seconds since <strong>00:00:00 UTC on 1 January 1970</strong> — the Unix epoch. No months, no leap-year tables, no timezones: one number that increases by one every second, everywhere on Earth at the same moment. That is why databases, log files and APIs love it, and why humans hate reading it: <code>1700000000</code> tells you nothing until you convert it, which is what the box above does.</p>
+<p>Because the count is anchored to UTC, a timestamp is unambiguous. The same value is the same instant in New York, London and Karachi; only the wall-clock reading differs. This converter shows both the UTC reading and your device's local reading side by side, so you can see exactly how far apart they sit.</p>
+    <h2>Worked Examples</h2>
+<div class="example"><p><strong>1700000000</strong> is <strong>14 November 2023, 22:13:20 UTC</strong> — a round number the internet celebrated as it ticked past. Click Try a Sample to see it, plus what that moment was in your timezone.</p>
+<p><strong>0</strong> is the epoch itself: 1 January 1970, 00:00:00 UTC. Negative values go before it: <strong>-86400</strong> is exactly one day earlier, 31 December 1969. And <strong>1797984000</strong> is midnight UTC at the start of 23 December 2026.</p>
+<p><strong>Milliseconds:</strong> JavaScript and many APIs count in milliseconds instead, so the same November 2023 moment is <code>1700000000000</code> — thirteen digits instead of ten. This tool detects the unit from the size of the number (anything from 100 billion up is read as milliseconds) and tells you which it assumed. Feeding milliseconds into a seconds field is the classic bug: read as seconds, 1700000000000 lands in roughly the year 55840.</p></div>
+    <h2>How to Use It</h2>
+<ol>
+<li>Paste a timestamp from a log, database or API response into the first box. The date appears instantly in UTC, in your local time, and as ISO 8601.</li>
+<li>Check the <strong>Read as</strong> tile: if it says milliseconds but your value was really seconds (or the reverse), the date will look absurd — that mismatch is the tell.</li>
+<li>Going the other way, pick a date and time in the second box to get its timestamp in both seconds and milliseconds, ready to paste into code or a query.</li>
+<li>The two tiles at the top always show the current timestamp, updating every second — handy for checking whether a server's clock agrees with yours.</li>
+</ol>
+    <h2>Traps Worth Knowing</h2>
+<ul>
+<li><strong>Seconds vs milliseconds.</strong> Ten digits is seconds (until the year 2286), thirteen is milliseconds. Mixing them up is the single most common timestamp bug, and it produces dates in 1970 or in the far future.</li>
+<li><strong>Timezone confusion.</strong> A timestamp has no timezone; a date-and-time string does. “2026-12-23 19:20” is a different instant in Karachi and in London, but its timestamp is one fixed number. Convert through UTC, as this page does, and the ambiguity disappears.</li>
+<li><strong>The 2038 problem.</strong> Systems storing timestamps in a signed 32-bit integer run out at 2,147,483,647 — 19 January 2038, 03:14:07 UTC — and wrap to negative numbers. Modern 64-bit storage pushes the limit billions of years out, but old embedded systems still carry the risk.</li>
+<li><strong>Leap seconds are ignored.</strong> Unix time pretends every day has exactly 86,400 seconds, so it drifts a few dozen seconds from strict astronomical time. For logs and deadlines this never matters; for astronomy it does.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>What is a Unix timestamp?</h3><p>It is the number of seconds since 00:00:00 UTC on 1 January 1970, the Unix epoch. For example, 1700000000 is 14 November 2023 at 22:13:20 UTC. The same number means the same instant in every timezone.</p></div>
+<div class="faq"><h3>How do I convert a timestamp to a date?</h3><p>Paste it into the box above. You get the date and time in UTC, in your device's local timezone, and in ISO 8601 format. Values of 100 billion or more are read as milliseconds (the JavaScript/API convention); smaller values are read as seconds.</p></div>
+<div class="faq"><h3>How do I get the current Unix timestamp?</h3><p>The two tiles at the top of the tool show it live, in seconds and in milliseconds, updating every second from your device clock.</p></div>
+<div class="faq"><h3>What is the difference between seconds and milliseconds timestamps?</h3><p>Both count from the same 1970 epoch; milliseconds simply carry three extra digits. 1700000000 seconds and 1700000000000 milliseconds are the same moment. Reading one as the other is a common bug that throws the date to 1970 or tens of thousands of years into the future.</p></div>
+<div class="faq"><h3>Can a timestamp be negative?</h3><p>Yes. Negative values are moments before 1 January 1970: -86400 is 31 December 1969, 00:00:00 UTC. Historical dates are usually stored as dates rather than timestamps, but the arithmetic works.</p></div>
+<div class="faq"><h3>What happens in 2038?</h3><p>Older systems that store timestamps in a signed 32-bit integer overflow on 19 January 2038 at 03:14:07 UTC (timestamp 2147483647) and wrap to negative values. 64-bit storage, now standard, has no practical limit.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. The conversion runs entirely in your browser using your device clock and timezone.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../days-between-dates-calculator/">Days Between Dates Calculator</a><a href="../age-calculator/">Age Calculator</a><a href="../uuid-generator/">UUID Generator</a><a href="../json-formatter/">JSON Formatter</a><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../percentage-calculator/">Percentage Calculator</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+var tsIn=document.getElementById('tsInput'),msg=document.getElementById('msg');
+function pad(n){return ('0'+n).slice(-2);}
+function fmtUTC(d){return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate())+' '+pad(d.getUTCHours())+':'+pad(d.getUTCMinutes())+':'+pad(d.getUTCSeconds());}
+function fmtLocal(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());}
+function convertTs(){
+ var raw=tsIn.value.trim();
+ if(!raw){['rUtc','rLocal','rIso','rUnit'].forEach(function(id){document.getElementById(id).textContent='—';});msg.innerHTML='';return;}
+ var v=Number(raw);
+ if(!isFinite(v)){msg.innerHTML='<span class="err">That is not a number — paste a timestamp like 1700000000.</span>';return;}
+ var isMs=Math.abs(v)>=100000000000, ms=isMs?v:v*1000, d=new Date(ms);
+ if(isNaN(d.getTime())){msg.innerHTML='<span class="err">That timestamp is outside the range a date can represent.</span>';return;}
+ document.getElementById('rUtc').textContent=fmtUTC(d);
+ document.getElementById('rLocal').textContent=fmtLocal(d);
+ document.getElementById('rIso').textContent=d.toISOString();
+ document.getElementById('rUnit').textContent=isMs?'Milliseconds':'Seconds';
+ msg.innerHTML='';
+}
+function convertDate(){
+ var v=document.getElementById('dateInput').value;
+ if(!v){document.getElementById('rSec').textContent='—';document.getElementById('rMs').textContent='—';return;}
+ var ms=new Date(v).getTime();
+ document.getElementById('rSec').textContent=Math.floor(ms/1000);
+ document.getElementById('rMs').textContent=ms;
+}
+function tick(){
+ var now=Date.now();
+ document.getElementById('nowSec').textContent=Math.floor(now/1000);
+ document.getElementById('nowMs').textContent=now;
+}
+tsIn.addEventListener('input',convertTs);
+document.getElementById('dateInput').addEventListener('input',convertDate);
+document.getElementById('nowBtn').addEventListener('click',function(){tsIn.value=Math.floor(Date.now()/1000);convertTs();});
+document.getElementById('sampleBtn').addEventListener('click',function(){tsIn.value='1700000000';convertTs();});
+tick();setInterval(tick,1000);
+
+</script>
+</body>
+</html>

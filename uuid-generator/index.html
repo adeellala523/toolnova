@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UUID Generator Online Free — Random v4 UUIDs in Bulk | ToolNova</title>
+<meta name="description" content="Free UUID generator: create random version 4 UUIDs (GUIDs) in bulk, uppercase or without hyphens, generated with your browser's secure random source. No sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/uuid-generator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "UUID Generator — ToolNova", "url": "https://trytoolnova.com/uuid-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free UUID generator: create random version 4 UUIDs (GUIDs) in bulk, uppercase or without hyphens, generated with your browser's secure random source. No sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "UUID Generator", "item": "https://trytoolnova.com/uuid-generator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › UUID Generator</p>
+  <div class="pagehead"><h1>UUID Generator</h1><p class="lead">Generate random version 4 UUIDs (also called GUIDs) for database keys, test data and request IDs — one at a time or a hundred at once, using your browser's cryptographically secure random generator. Nothing is sent anywhere.</p></div>
+  <div class="toolbox">
+    <label for="count">How many UUIDs?</label>
+    <select id="count"><option>1</option><option selected>5</option><option>10</option><option>25</option><option>50</option><option>100</option></select>
+    <div class="checks">
+      <label><input type="checkbox" id="optUpper"> UPPERCASE</label>
+      <label><input type="checkbox" id="optHyphens" checked> Hyphens</label>
+      <label><input type="checkbox" id="optBraces"> {Braces}</label>
+    </div>
+    <button class="btn teal" id="genBtn">🔄 Generate New UUIDs</button>
+    <button class="btn alt" id="copyBtn">📋 Copy All</button>
+    <div class="stats">
+      <div class="stat"><b id="rCount">5</b><span>UUIDs generated</span></div>
+      <div class="stat"><b>4</b><span>Version (random)</span></div>
+      <div class="stat"><b>122</b><span>Random bits each</span></div>
+      <div class="stat"><b id="rChars">36</b><span>Characters each</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Your UUIDs</label>
+    <textarea id="output" readonly style="min-height:150px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>What a UUID Is, and Why It Looks Like That</h2>
+<p>A UUID (Universally Unique Identifier, called a GUID in Microsoft systems) is a 128-bit value written as 32 hexadecimal digits in five groups: <code>xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx</code>. The groups are 8-4-4-4-12 digits. Two positions are not random at all: the <strong>4</strong> at the start of the third group is the version number, and the first digit of the fourth group (the <em>y</em>) is always 8, 9, a or b, marking the standard variant. That leaves 122 genuinely random bits in every version 4 UUID this page makes.</p>
+<p>The point of all those bits is that nobody has to coordinate. Two servers, two phones, two databases that have never spoken to each other can each mint UUIDs and the values will not clash in practice — which is why UUIDs are the default primary key in so many modern systems, and why they turn up as order IDs, session IDs, file names and API request IDs.</p>
+    <h2>How to Use It</h2>
+<ol>
+<li>Choose how many UUIDs you need — 1 for a quick test ID, up to 100 for seeding a database or a test fixture.</li>
+<li>Pick the format your system expects: lowercase with hyphens is the standard; some systems want UPPERCASE, no hyphens (32 plain hex digits), or the {braced} form older Windows software uses.</li>
+<li>Click <strong>Generate New UUIDs</strong> for a fresh batch, then <strong>Copy All</strong> and paste. Every click produces brand-new values.</li>
+</ol>
+    <h2>Will Two UUIDs Ever Collide?</h2>
+<p>With 122 random bits there are about 5.3 × 10<sup>36</sup> possible version 4 UUIDs. Collisions follow the birthday rule, so the honest way to state the risk: even if a trillion (10<sup>12</sup>) UUIDs were generated, the chance that any two of them match is roughly 1 in 10<sup>13</sup> — about ten trillion to one against. You are far more likely to lose the database than to hit a duplicate UUID. That is why systems safely generate them on the client, offline, with no central registry checking.</p>
+<p>The one condition is a proper random source. This page uses <code>crypto.getRandomValues</code>, the browser's cryptographically secure generator — the same quality of randomness a password generator needs — and then stamps in the version and variant digits. A UUID built from <code>Math.random()</code> or from the current time would not carry the same guarantee.</p>
+    <h2>Version 4 vs the Other Versions</h2>
+<ul>
+<li><strong>Version 4 (this page):</strong> fully random apart from the version/variant digits. The safe default for IDs you do not want to leak information through.</li>
+<li><strong>Version 1:</strong> built from the current time and the machine's MAC address. It sorts by creation time, but it also reveals when and roughly where it was made — a privacy leak in public URLs.</li>
+<li><strong>Version 7:</strong> a newer design that puts a millisecond timestamp first, so UUIDs sort in creation order while staying mostly random. Kinder to database indexes than v4; check your database supports it before switching.</li>
+<li><strong>GUID:</strong> not a different thing — Microsoft's name for the same 128-bit value, sometimes shown with braces.</li>
+</ul>
+    <h2>Mistakes Worth Avoiding</h2>
+<ul>
+<li><strong>Using a UUID as a password or secret token.</strong> 122 random bits is strong, but UUIDs are designed to be shared as identifiers and end up in logs and URLs. For secrets, use a proper password or token generator and store them hashed.</li>
+<li><strong>Expecting UUIDs to sort by creation time.</strong> Version 4 is random, so sorting a column of them gives a random order. If you need time order, store a timestamp column or use version 7.</li>
+<li><strong>Storing them as 36-character text in a huge table</strong> when your database has a native UUID type — the binary form is 16 bytes and indexes faster.</li>
+<li><strong>Reusing the example UUID from documentation</strong> (like the famous nil UUID of all zeros) as a real key. Generate your own; it takes one click.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>What is a UUID generator used for?</h3><p>It creates unique identifiers — database primary keys, test-data IDs, file names, API request IDs, session IDs — that do not need a central server to hand them out. Because a version 4 UUID carries 122 random bits, independently generated values effectively never collide.</p></div>
+<div class="faq"><h3>Is a GUID the same as a UUID?</h3><p>Yes. GUID (Globally Unique Identifier) is Microsoft's name for the same 128-bit value. Windows software sometimes writes it in UPPERCASE or wrapped in {braces}, which is why those format options are included above.</p></div>
+<div class="faq"><h3>Are the UUIDs generated here truly random?</h3><p>Yes. Each one is built from your browser's cryptographically secure random generator (crypto.getRandomValues), with only the version digit (4) and variant digit (8, 9, a or b) fixed by the standard. Nothing is generated on a server or sent anywhere.</p></div>
+<div class="faq"><h3>Can two generated UUIDs ever be the same?</h3><p>In practice, no. With about 5.3 × 10^36 possible version 4 UUIDs, even a trillion generated values carry roughly a 1-in-10-trillion chance of any duplicate. Systems rely on this to create IDs offline with no coordination.</p></div>
+<div class="faq"><h3>Should I use a UUID as a password?</h3><p>No. A UUID is an identifier meant to be shared — it appears in URLs, logs and databases. Use a password generator for secrets, and store passwords hashed, never as plain identifiers.</p></div>
+<div class="faq"><h3>What does the 4 in a UUID mean?</h3><p>It is the version number. In xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx, the 4 marks version 4 (random), and the y is always 8, 9, a or b, marking the standard variant. The other 122 bits are random.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. Generation happens entirely in your browser; close the tab and the values exist only where you pasted them.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../password-generator/">Password Generator</a><a href="../json-formatter/">JSON Formatter</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../slug-generator/">Slug Generator</a><a href="../memorable-password-generator/">Memorable Password Generator</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+
+function makeUuid(){
+ var b=new Uint8Array(16);crypto.getRandomValues(b);
+ b[6]=(b[6]&0x0f)|0x40; b[8]=(b[8]&0x3f)|0x80;
+ var h='';for(var i=0;i<16;i++){h+=('0'+b[i].toString(16)).slice(-2);}
+ var u=h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20);
+ if(!document.getElementById('optHyphens').checked)u=u.replace(/-/g,'');
+ if(document.getElementById('optUpper').checked)u=u.toUpperCase();
+ if(document.getElementById('optBraces').checked)u='{'+u+'}';
+ return u;
+}
+function generate(){
+ var n=parseInt(document.getElementById('count').value,10),list=[];
+ for(var i=0;i<n;i++)list.push(makeUuid());
+ document.getElementById('output').value=list.join('\n');
+ document.getElementById('rCount').textContent=n;
+ document.getElementById('rChars').textContent=list[0].length;
+ document.getElementById('msg').innerHTML='';
+}
+document.getElementById('genBtn').addEventListener('click',generate);
+['count','optUpper','optHyphens','optBraces'].forEach(function(id){document.getElementById(id).addEventListener('change',generate);});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','UUIDs copied ✔','Generate some UUIDs first.');});
+generate();
+
+</script>
+</body>
+</html>
