@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSON to CSV Converter Online Free — Flatten & Download | ToolNova</title>
+<meta name="description" content="Free JSON to CSV converter: paste a JSON array, get spreadsheet-ready CSV. Nested objects flatten to dot columns, quoting handled. Download or copy, no sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/json-to-csv-converter/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JSON to CSV Converter — ToolNova", "url": "https://trytoolnova.com/json-to-csv-converter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free JSON to CSV converter: paste a JSON array, get spreadsheet-ready CSV. Nested objects flatten to dot columns, quoting handled. Download or copy, no sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "JSON to CSV Converter", "item": "https://trytoolnova.com/json-to-csv-converter/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › JSON to CSV Converter</p>
+  <div class="pagehead"><h1>JSON to CSV Converter</h1><p class="lead">Turn a JSON array of objects — an API response, a database export, a list of orders — into clean CSV you can open in Excel or Google Sheets. Nested objects flatten into dot columns, values with commas or quotes are quoted correctly, and everything runs in your browser.</p></div>
+  <div class="toolbox">
+    <label for="input">Your JSON (an array of objects, or a single object)</label>
+    <textarea id="input" placeholder='[{"id": 101, "customer": "Smith, Ana", "total": 59.9}]' style="min-height:150px"></textarea>
+    <label for="delim">Delimiter</label>
+    <select id="delim"><option value="," selected>Comma ( , ) — standard CSV</option><option value=";">Semicolon ( ; ) — European Excel</option><option value="tab">Tab — paste into a spreadsheet</option></select>
+    <button class="btn teal" id="downloadBtn">⬇ Download .csv</button>
+    <button class="btn alt" id="copyBtn">📋 Copy CSV</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rRows">0</b><span>Data rows</span></div>
+      <div class="stat"><b id="rCols">0</b><span>Columns</span></div>
+      <div class="stat"><b id="rChars">0</b><span>CSV characters</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">CSV output</label>
+    <textarea id="output" readonly placeholder="Your CSV will appear here…" style="min-height:150px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Why JSON Needs Flattening Before It Fits a Spreadsheet</h2>
+<p>JSON is a tree: an order can contain an <code>address</code> object, which contains a <code>city</code> and a <code>zip</code>. CSV is a flat grid: one header row, then one row per record, every row the same width. Converting one to the other is mostly a flattening problem. This converter walks each object and joins nested keys with dots, so <code>address.city</code> and <code>address.zip</code> become their own columns. It then takes the <strong>union of every key across all records</strong> as the header row, in the order keys first appear — so if only the second order has a <code>note</code> field, a <code>note</code> column still appears, with the first order's cell left empty rather than the column being dropped.</p>
+<p>The other half of the job is quoting. A value like <code>Smith, Ana</code> contains the delimiter itself; written raw it would split into two cells and shift every column after it. The CSV standard (RFC 4180) fixes this by wrapping such values in double quotes and doubling any quote inside them. This tool applies that rule to every cell that contains the delimiter, a quote or a line break — and leaves plain values unquoted so the file stays readable.</p>
+    <h2>How to Use It</h2>
+<ol>
+<li>Paste your JSON above. The usual shape is an array of objects — <code>[{...}, {...}]</code> — but a single object works too and becomes a one-row CSV.</li>
+<li>Pick the delimiter your spreadsheet expects: comma almost everywhere, semicolon for European Excel installs that use commas as decimal separators, tab if you plan to paste straight into a sheet.</li>
+<li>Check the row and column counters, glance at the output, then <strong>Download .csv</strong> or copy it. Invalid JSON is reported with the parser's own message instead of producing a broken file.</li>
+</ol>
+    <h2>A Worked Example</h2>
+<div class="example"><p>Click <strong>Try a Sample</strong> and you get two orders. The first has a nested <code>address</code> and a customer name containing a comma; the second adds a <code>note</code> field the first one lacks, and the note contains double quotes. The converter produces exactly this — 2 data rows, 7 columns:</p>
+<p><code>id,customer,total,address.city,address.zip,paid,note</code><br>
+<code>101,"Smith, Ana",59.9,Austin,78701,true,</code><br>
+<code>102,Bob Lee,120,Denver,80202,false,"Gift ""wrap"""</code></p>
+<p>Read it closely and every rule shows up: <code>address</code> flattened to two dot columns; <code>"Smith, Ana"</code> quoted so the comma stays inside one cell; the missing <code>note</code> on row one is an empty final cell, not a short row; and the quotes in <code>Gift "wrap"</code> are doubled inside a quoted cell, which is how CSV escapes them. Switch the delimiter to semicolon and the same data comes out as <code>101;Smith, Ana;59.9;Austin;78701;true;</code> — the name no longer needs quotes, because a comma is no longer the separator.</p></div>
+    <h2>What Happens to Each JSON Type</h2>
+<ul>
+<li><strong>Strings</strong> are written as-is, quoted only when they contain the delimiter, a quote or a newline.</li>
+<li><strong>Numbers and booleans</strong> are written plainly: <code>59.9</code>, <code>120</code>, <code>true</code>. Note that <code>120</code> and <code>120.0</code> are the same JSON number, so trailing zeros do not survive — format prices in your spreadsheet if that matters.</li>
+<li><strong>null and missing keys</strong> both become empty cells. CSV has no null, so the distinction is lost; that is true of every JSON-to-CSV conversion, not just this one.</li>
+<li><strong>Nested objects</strong> flatten with dot keys, as deep as they go: <code>customer.address.city</code> is fine.</li>
+<li><strong>Arrays inside a record</strong> (a list of tags, say) are written as compact JSON in one cell, e.g. <code>["red","blue"]</code> — quoted, since it contains commas. If each array item deserves its own row, that is a different reshaping job; no single CSV can hold both shapes at once.</li>
+</ul>
+    <h2>Mistakes Worth Avoiding</h2>
+<ul>
+<li><strong>Pasting the whole API envelope.</strong> Many APIs wrap results as <code>{"data": [...], "page": 1}</code>. Paste the inner array, not the envelope — or the converter will faithfully make one row with a giant <code>data</code> cell.</li>
+<li><strong>Trailing commas and single quotes.</strong> JSON is stricter than JavaScript: <code>[{'id': 1,}]</code> is invalid and the error message will say so. The <a href="../json-formatter/">JSON Formatter</a> helps you spot the problem line.</li>
+<li><strong>Opening the CSV and seeing one column.</strong> That is the delimiter mismatch: your Excel expects semicolons. Regenerate with the semicolon option instead of fighting the import wizard.</li>
+<li><strong>Losing leading zeros.</strong> If a zip code is the JSON string <code>"00701"</code> it stays <code>00701</code> in the CSV, but Excel may still display it as <code>701</code> because it guesses the cell is a number. Import that column as text, or accept the display change — the file itself is correct.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I convert JSON to CSV for Excel?</h3><p>Paste a JSON array of objects into the box above and download the .csv file. Each object becomes a row, the keys become the header row, and nested objects flatten into dot columns like address.city. Open the file in Excel or Google Sheets and every value lands in its own cell, including names that contain commas.</p></div>
+<div class="faq"><h3>What if my JSON objects have different keys?</h3><p>The header row is the union of all keys across every object, in first-appearance order. A record missing a key simply gets an empty cell in that column, so all rows stay the same width and nothing is silently dropped.</p></div>
+<div class="faq"><h3>How are nested objects handled?</h3><p>They are flattened with dot notation: {"address": {"city": "Austin"}} becomes a column named address.city. This works at any depth. Arrays inside a record are kept as compact JSON in a single cell.</p></div>
+<div class="faq"><h3>Why does Excel show everything in one column?</h3><p>Your Excel is probably configured for semicolon-delimited files, common in Europe where commas are decimal separators. Choose the semicolon delimiter above, download again, and the columns will separate correctly.</p></div>
+<div class="faq"><h3>Can I convert a single JSON object instead of an array?</h3><p>Yes. A single object becomes a CSV with a header row and one data row. An array of plain values like [1, 2, 3] is rejected with an explanation, because there are no keys to turn into columns.</p></div>
+<div class="faq"><h3>Is my data uploaded anywhere?</h3><p>No. The conversion runs entirely in your browser, which matters when the JSON is a customer list or an internal API response. Close the tab and the data is gone.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../csv-to-json-converter/">CSV to JSON Converter</a><a href="../json-formatter/">JSON Formatter</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../uuid-generator/">UUID Generator</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../extract-emails-from-text/">Extract Emails from Text</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg');
+function flatten(obj,prefix,res){for(var k in obj){var key=prefix?prefix+'.'+k:k;var v=obj[k];
+ if(v!==null&&typeof v==='object'&&!Array.isArray(v))flatten(v,key,res);else res[key]=v;}return res;}
+function cell(v,delim){if(v===null||v===undefined)return'';var s=Array.isArray(v)?JSON.stringify(v):String(v);
+ if(s.indexOf(delim)>-1||s.indexOf('"')>-1||s.indexOf('\n')>-1||s.indexOf('\r')>-1)s='"'+s.replace(/"/g,'""')+'"';return s;}
+function run(){
+ var text=inp.value.trim();
+ document.getElementById('rRows').textContent=0;document.getElementById('rCols').textContent=0;document.getElementById('rChars').textContent=0;
+ if(!text){out.value='';msg.innerHTML='';return;}
+ var data;
+ try{data=JSON.parse(text);}
+ catch(e){out.value='';msg.innerHTML='<span class="err">That is not valid JSON: '+e.message+'</span>';return;}
+ if(data!==null&&typeof data==='object'&&!Array.isArray(data))data=[data];
+ if(!Array.isArray(data)||data.length===0||data.some(function(o){return o===null||typeof o!=='object'||Array.isArray(o);})){
+  out.value='';msg.innerHTML='<span class="err">Expected a JSON array of objects, like [{"id": 1}, {"id": 2}] — plain values have no keys to turn into columns.</span>';return;}
+ var delim=document.getElementById('delim').value==='tab'?'\t':document.getElementById('delim').value;
+ var rows=data.map(function(o){return flatten(o,'',{});}),cols=[];
+ rows.forEach(function(r){Object.keys(r).forEach(function(k){if(cols.indexOf(k)<0)cols.push(k);});});
+ var lines=[cols.map(function(c){return cell(c,delim);}).join(delim)];
+ rows.forEach(function(r){lines.push(cols.map(function(c){return cell(r[c],delim);}).join(delim));});
+ out.value=lines.join('\n');
+ document.getElementById('rRows').textContent=rows.length;
+ document.getElementById('rCols').textContent=cols.length;
+ document.getElementById('rChars').textContent=out.value.length;
+ msg.innerHTML='<span class="ok">Converted '+rows.length+' row'+(rows.length===1?'':'s')+' × '+cols.length+' columns ✔</span>';
+}
+inp.addEventListener('input',run);
+document.getElementById('delim').addEventListener('change',run);
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ inp.value=JSON.stringify([{id:101,customer:'Smith, Ana',total:59.9,address:{city:'Austin',zip:'78701'},paid:true},
+ {id:102,customer:'Bob Lee',total:120,address:{city:'Denver',zip:'80202'},paid:false,note:'Gift "wrap"'}],null,2);run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','CSV copied ✔','Nothing to copy yet — paste some JSON first.');});
+document.getElementById('downloadBtn').addEventListener('click',function(){
+ if(!out.value){msg.innerHTML='<span class="err">Nothing to download yet — paste some JSON first.</span>';return;}
+ var blob=new Blob([out.value],{type:'text/csv'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='toolnova-export.csv';a.click();URL.revokeObjectURL(a.href);});
+run();
+
+</script>
+</body>
+</html>

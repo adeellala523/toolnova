@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morse Code Translator — Text to Morse & Audio Playback | ToolNova</title>
+<meta name="description" content="Free Morse code translator: convert text to Morse code and back instantly, then play it as audio beeps at your chosen speed. Letters, numbers and punctuation.">
+<link rel="canonical" href="https://trytoolnova.com/morse-code-translator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Morse Code Translator — ToolNova", "url": "https://trytoolnova.com/morse-code-translator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free Morse code translator: convert text to Morse code and back instantly, then play it as audio beeps at your chosen speed. Letters, numbers and punctuation."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Morse Code Translator", "item": "https://trytoolnova.com/morse-code-translator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Morse Code Translator</p>
+  <div class="pagehead"><h1>Morse Code Translator</h1><p class="lead">Translate text to Morse code — or paste dots and dashes to decode them back — then press play and hear it beeped out at the speed you choose. Letters, numbers and common punctuation, all in your browser.</p></div>
+  <div class="toolbox">
+    <label for="textInput">Text</label>
+    <textarea id="textInput" placeholder="Type a message, e.g. HELLO WORLD" style="min-height:90px"></textarea>
+    <label for="morseInput">Morse code (letters separated by spaces, words by / )</label>
+    <textarea id="morseInput" placeholder=".... . .-.. .-.. --- / .-- --- .-. .-.. -.." style="min-height:90px"></textarea>
+    <label for="wpm">Playback speed</label>
+    <select id="wpm"><option value="8">8 WPM — very slow, for learning</option><option value="12">12 WPM — slow</option><option value="20" selected>20 WPM — standard</option><option value="30">30 WPM — fast</option></select>
+    <button class="btn teal" id="playBtn">🔊 Play Morse Audio</button>
+    <button class="btn alt" id="copyMorseBtn">📋 Copy Morse</button>
+    <button class="btn alt" id="copyTextBtn">📋 Copy Text</button>
+    <button class="btn alt" id="sampleBtn">Try SOS + a Sentence</button>
+    <div class="stats">
+      <div class="stat"><b id="rChars">0</b><span>Characters</span></div>
+      <div class="stat"><b id="rWords">0</b><span>Words</span></div>
+      <div class="stat"><b id="rSymbols">0</b><span>Dots &amp; dashes</span></div>
+      <div class="stat"><b id="rSeconds">0</b><span>Seconds of audio</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>How Morse Code Works</h2>
+<p>Morse code turns every letter, digit and punctuation mark into a short pattern of two signals: a <strong>dot</strong> (dit) and a <strong>dash</strong> (dah). It was designed in the 1830s–40s for the electric telegraph, where the only thing you could send down a wire was pulses of current — and the commonest letters got the shortest codes. <strong>E</strong>, the most frequent letter in English, is a single dot; <strong>T</strong> is a single dash; rare letters like <strong>Q</strong> (<code>--.-</code>) and <strong>Z</strong> (<code>--..</code>) are four symbols long. That frequency trick is why Morse still feels fast in trained hands, long after the telegraph wires came down.</p>
+<p>The spacing is as much a part of the code as the symbols. One unit of silence separates symbols inside a letter, three units separate letters, and seven units separate words. Written down, that becomes a space between letters and <code>/</code> between words — the format this translator reads and writes. Drop the spaces and the code becomes genuinely ambiguous: <code>.-</code> is A, but it is also E followed by T.</p>
+    <h2>Worked Examples</h2>
+<div class="example"><p><strong>SOS</strong> — the international distress signal, chosen because it is unmistakable, not because it stands for anything — is <code>... --- ...</code>: three dots, three dashes, three dots. At the standard 20 words per minute, one unit lasts 60 milliseconds, and SOS totals 27 units including its internal gaps, so it plays in <strong>1.62 seconds</strong>. Slow it to 12 WPM and the same signal takes 2.7 seconds — try both with the speed selector.</p>
+<p><strong>HELLO WORLD</strong> is <code>.... . .-.. .-.. --- / .-- --- .-. .-.. -..</code>. Note the double L: <code>.-..</code> twice, and the <code>/</code> standing in for the word gap. Digits are all five symbols: <strong>2026</strong> is <code>..--- ----- ..--- -....</code>, so "MORSE CODE 2026" comes out as <code>-- --- .-. ... . / -.-. --- -.. . / ..--- ----- ..--- -....</code>. Click <strong>Try SOS + a Sentence</strong> to load these and hear them.</p></div>
+    <h2>Timing Rules and Speed</h2>
+<ul>
+<li><strong>Dot = 1 unit, dash = 3 units.</strong> The gap inside a letter is 1 unit, between letters 3 units, between words 7 units.</li>
+<li><strong>Speed is measured in words per minute (WPM)</strong>, using the word PARIS as the standard: one unit lasts 1200 ÷ WPM milliseconds. At 20 WPM a dot is 60 ms and a dash 180 ms; at 12 WPM a dot is 100 ms.</li>
+<li><strong>20 WPM</strong> is a comfortable listening speed for a trained operator; beginners learning by ear usually start at 8–12 WPM. The audio here is a clean 600 Hz tone, close to what radio operators listen to.</li>
+<li>The <strong>Seconds of audio</strong> counter above adds up symbols and gaps at your chosen speed, so you know how long a message will take before you press play.</li>
+</ul>
+    <h2>Common Mistakes</h2>
+<ul>
+<li><strong>No spaces between letters.</strong> <code>...---...</code> run together cannot be decoded reliably — letter boundaries are information. Always separate letters with a space and words with <code>/</code>.</li>
+<li><strong>Reading dashes as minus signs or underscores.</strong> When pasting Morse from elsewhere, this translator accepts <code>-</code>, <code>–</code> and <code>_</code> as dashes and <code>.</code> or <code>•</code> as dots, but plain dots and hyphens travel best.</li>
+<li><strong>Expecting lowercase or accents to matter.</strong> Morse has one case; accented letters like é exist in some national variants but are not part of the international code, so they are skipped here rather than guessed.</li>
+<li><strong>Treating SOS as an abbreviation.</strong> "Save Our Souls" and "Save Our Ship" are backronyms invented after the fact. The signal was adopted in 1906 purely because three-dots-three-dashes-three-dots is easy to send and hard to mistake.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I translate text to Morse code?</h3><p>Type or paste your message in the Text box and the Morse appears instantly below it, with a space between letters and / between words. Press Play to hear it, or Copy Morse to take the dots and dashes with you.</p></div>
+<div class="faq"><h3>How do I decode Morse code back to text?</h3><p>Paste the dots and dashes into the Morse box, keeping a space between letters and / between words — for example .... . .-.. .-.. --- decodes to HELLO. The text updates as you type.</p></div>
+<div class="faq"><h3>What is SOS in Morse code?</h3><p>SOS is ... --- ... — three dots, three dashes, three dots. It was chosen as the distress signal because the pattern is simple and unmistakable, not as an abbreviation for any phrase.</p></div>
+<div class="faq"><h3>What do the slashes and spaces mean?</h3><p>They mark silence: a space is the three-unit gap between letters, and / is the seven-unit gap between words. Without them the code is ambiguous, because letter boundaries carry information.</p></div>
+<div class="faq"><h3>How fast is Morse code sent?</h3><p>Speed is measured in words per minute using PARIS as the standard word. 20 WPM is a typical trained speed (a dot lasts 60 ms); learners often start at 8–12 WPM. You can pick the playback speed above and the counter shows the total audio length.</p></div>
+<div class="faq"><h3>Which characters are supported?</h3><p>Letters A–Z, digits 0–9 and common punctuation: . , ? ' ! / ( ) &amp; : ; = + - _ " $ @. Characters outside the international code, such as accented letters, are skipped.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. Translation and audio playback happen entirely in your browser.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../url-encoder-decoder/">URL Encoder / Decoder</a><a href="../case-converter/">Case Converter</a><a href="../word-counter/">Word Counter</a><a href="../slug-generator/">Slug Generator</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+
+var MAP={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','_':'..--.-','"':'.-..-.','$':'...-..-','@':'.--.-.'};
+var REV={};for(var k in MAP)REV[MAP[k]]=k;
+var textIn=document.getElementById('textInput'),morseIn=document.getElementById('morseInput'),msg=document.getElementById('msg');
+function toMorse(t){return t.toUpperCase().split(/\s+/).filter(Boolean).map(function(w){
+ return w.split('').map(function(c){return MAP[c]||'';}).filter(Boolean).join(' ');}).filter(Boolean).join(' / ');}
+function fromMorse(m){
+ m=m.replace(/[–—_]/g,'-').replace(/•/g,'.');
+ return m.split('/').map(function(w){return w.trim().split(/\s+/).filter(Boolean).map(function(code){return REV[code]||'';}).join('');}).filter(Boolean).join(' ');}
+function units(code){var u=0;if(!code)return 0;
+ code.split(' / ').forEach(function(w,wi){if(wi)u+=7;w.split(' ').forEach(function(l,li){if(li)u+=3;
+  l.split('').forEach(function(s,si){if(si)u+=1;u+=s==='.'?1:3;});});});return u;}
+function stats(){
+ var t=textIn.value.trim(),code=morseIn.value.trim(),wpm=parseInt(document.getElementById('wpm').value,10);
+ document.getElementById('rChars').textContent=t.replace(/\s/g,'').length;
+ document.getElementById('rWords').textContent=t?t.split(/\s+/).length:0;
+ document.getElementById('rSymbols').textContent=(code.match(/[.-]/g)||[]).length;
+ document.getElementById('rSeconds').textContent=(units(code)*1200/wpm/1000).toFixed(2);
+}
+textIn.addEventListener('input',function(){morseIn.value=toMorse(textIn.value);msg.innerHTML='';stats();});
+morseIn.addEventListener('input',function(){textIn.value=fromMorse(morseIn.value);msg.innerHTML='';stats();});
+document.getElementById('wpm').addEventListener('change',stats);
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ textIn.value='SOS HELLO WORLD';morseIn.value=toMorse(textIn.value);stats();
+ msg.innerHTML='<span class="ok">SOS is ... --- ... — press Play to hear the whole message ✔</span>';});
+document.getElementById('copyMorseBtn').addEventListener('click',function(){copyOut('morseInput','msg','Morse code copied ✔','Nothing to copy yet — type some text first.');});
+document.getElementById('copyTextBtn').addEventListener('click',function(){copyOut('textInput','msg','Text copied ✔','Nothing to copy yet — paste some Morse first.');});
+var audioCtx=null,playing=false;
+document.getElementById('playBtn').addEventListener('click',function(){
+ var code=morseIn.value.trim(),btn=this;
+ if(playing&&audioCtx){audioCtx.close();audioCtx=null;playing=false;btn.textContent='🔊 Play Morse Audio';return;}
+ if(!code){msg.innerHTML='<span class="err">Nothing to play yet — type some text first.</span>';return;}
+ var AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC){msg.innerHTML='<span class="err">Your browser does not support WebAudio playback.</span>';return;}
+ audioCtx=new AC();playing=true;btn.textContent='⏹ Stop';
+ var unit=1200/parseInt(document.getElementById('wpm').value,10)/1000,t=audioCtx.currentTime+0.05;
+ code.split(' / ').forEach(function(w,wi){if(wi)t+=7*unit;w.split(' ').forEach(function(l,li){if(li)t+=3*unit;
+  l.split('').forEach(function(s,si){if(si)t+=unit;var dur=(s==='.'?1:3)*unit;
+   var osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+   osc.frequency.value=600;osc.connect(gain);gain.connect(audioCtx.destination);
+   gain.gain.setValueAtTime(0.0001,t);gain.gain.exponentialRampToValueAtTime(0.25,t+0.005);
+   gain.gain.setValueAtTime(0.25,t+dur-0.005);gain.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+   osc.start(t);osc.stop(t+dur);t+=dur;});});});
+ var totalMs=(t-audioCtx.currentTime)*1000;
+ setTimeout(function(){if(audioCtx){audioCtx.close();audioCtx=null;}playing=false;btn.textContent='🔊 Play Morse Audio';},totalMs+100);
+ msg.innerHTML='<span class="ok">Playing at '+document.getElementById('wpm').value+' WPM…</span>';
+});
+stats();
+
+</script>
+</body>
+</html>

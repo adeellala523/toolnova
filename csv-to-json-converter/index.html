@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSV to JSON Converter Online Free — With Type Detection | ToolNova</title>
+<meta name="description" content="Free CSV to JSON converter: paste CSV and get clean JSON with numbers, booleans and nulls detected. Quoted commas and line breaks parsed correctly. No sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/csv-to-json-converter/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "CSV to JSON Converter — ToolNova", "url": "https://trytoolnova.com/csv-to-json-converter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free CSV to JSON converter: paste CSV and get clean JSON with numbers, booleans and nulls detected. Quoted commas and line breaks parsed correctly. No sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "CSV to JSON Converter", "item": "https://trytoolnova.com/csv-to-json-converter/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › CSV to JSON Converter</p>
+  <div class="pagehead"><h1>CSV to JSON Converter</h1><p class="lead">Paste CSV from a spreadsheet export and get clean JSON for your code, API or database — with numbers, booleans and empty cells converted to real JSON types, and quoted fields containing commas or line breaks parsed the way the CSV standard intends.</p></div>
+  <div class="toolbox">
+    <label for="input">Your CSV</label>
+    <textarea id="input" placeholder="id,customer,total&#10;101,&quot;Smith, Ana&quot;,59.9" style="min-height:150px"></textarea>
+    <label for="delim">Delimiter</label>
+    <select id="delim"><option value="auto" selected>Auto-detect</option><option value=",">Comma ( , )</option><option value=";">Semicolon ( ; )</option><option value="tab">Tab</option></select>
+    <div class="checks">
+      <label><input type="checkbox" id="optHeaders" checked> First row is headers</label>
+      <label><input type="checkbox" id="optTypes" checked> Detect numbers / booleans / null</label>
+      <label><input type="checkbox" id="optPretty" checked> Pretty-print</label>
+    </div>
+    <button class="btn teal" id="downloadBtn">⬇ Download .json</button>
+    <button class="btn alt" id="copyBtn">📋 Copy JSON</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rRows">0</b><span>Records</span></div>
+      <div class="stat"><b id="rCols">0</b><span>Columns</span></div>
+      <div class="stat"><b id="rDelim">—</b><span>Delimiter used</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">JSON output</label>
+    <textarea id="output" readonly placeholder="Your JSON will appear here…" style="min-height:170px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Why Splitting on Commas Is Not Parsing CSV</h2>
+<p>The naive way to read CSV — split each line on commas — breaks on the first real-world file it meets. A customer named <code>"Smith, Ana"</code> contains a comma that is data, not a separator; a notes field can contain an actual line break inside quotes, so one record spans two lines; and a quote inside a quoted field is written doubled, as <code>"Said ""hi"""</code>. This converter uses a proper character-by-character parser that tracks whether it is inside quotes, so all three cases come through intact. That is the whole difference between JSON you can trust and JSON that quietly shifted a column three rows in.</p>
+<p>The second job is types. CSV stores everything as text: <code>59.9</code>, <code>true</code> and an empty cell are all just characters. JSON distinguishes numbers, booleans, null and strings, and your code probably cares. With type detection on, this tool converts values that are unambiguously numbers, <code>true</code>/<code>false</code> and empty-or-<code>null</code> cells — and deliberately leaves lookalikes alone: a zip code like <code>00701</code> stays the string <code>"00701"</code>, because turning it into the number 701 would destroy information.</p>
+    <h2>How to Use It</h2>
+<ol>
+<li>Paste your CSV. The delimiter is auto-detected from the first line (comma, semicolon or tab); override it if detection guesses wrong.</li>
+<li>Leave <strong>First row is headers</strong> on when the first line names the columns — those names become the JSON keys. Turn it off and you get an array of arrays instead.</li>
+<li>Choose whether types are detected or every value stays a string, and whether the output is pretty-printed for reading or minified for pasting into code.</li>
+<li>Copy the JSON or download it as a .json file.</li>
+</ol>
+    <h2>A Worked Example</h2>
+<div class="example"><p>Click <strong>Try a Sample</strong>. The input has three orders; the first customer's name contains a comma inside quotes, the second has an empty note, and the third note contains a real line break, a comma and escaped quotes. With headers and type detection on, the output is 3 records × 5 columns:</p>
+<p><code>[</code><br>
+<code>&nbsp;&nbsp;{ "id": 101, "customer": "Smith, Ana", "total": 59.9, "paid": true, "note": "First order" },</code><br>
+<code>&nbsp;&nbsp;{ "id": 102, "customer": "Bob Lee", "total": 120, "paid": false, "note": null },</code><br>
+<code>&nbsp;&nbsp;{ "id": 103, "customer": "Ana Ruiz", "total": 7.5, "paid": true, "note": "Multi\nline, said \"hi\"" }</code><br>
+<code>]</code></p>
+<p>Notice what the parser did: <code>"Smith, Ana"</code> stayed one value despite its comma; the empty note became <code>null</code> rather than <code>""</code>; the two-line quoted field became one string with a <code>\n</code> escape; and <code>""hi""</code> collapsed back to <code>"hi"</code>. Turn type detection off and every value becomes a string — <code>"id": "101"</code>, <code>"paid": "true"</code> — which is what you want when the receiving system does its own typing.</p></div>
+    <h2>Type Detection Rules, Exactly</h2>
+<ul>
+<li><strong>Numbers:</strong> integers, decimals and scientific notation (<code>120</code>, <code>59.9</code>, <code>1e3</code> → 1000) become JSON numbers. Values with leading zeros like <code>00701</code> stay strings, protecting zip codes, SKUs and phone fragments.</li>
+<li><strong>Booleans:</strong> <code>true</code> and <code>false</code> (any capitalisation) become real booleans. <code>yes</code>/<code>no</code> and <code>1</code>/<code>0</code> do not — too many datasets use those as plain text.</li>
+<li><strong>Empty cells and the word <code>null</code></strong> become JSON <code>null</code>, matching how the <a href="../json-to-csv-converter/">JSON to CSV Converter</a> writes nulls back out as empty cells.</li>
+<li><strong>Everything else</strong> stays a string, including dates like <code>2026-12-24</code> — JSON has no date type, so a string is the honest representation.</li>
+</ul>
+    <h2>Mistakes Worth Avoiding</h2>
+<ul>
+<li><strong>Semicolon files from European Excel.</strong> If your CSV uses semicolons because commas are decimal separators, auto-detect handles it — but a header row with no delimiter at all (single column) gives detection nothing to work with, so pick the delimiter manually.</li>
+<li><strong>Duplicate or blank headers.</strong> Two columns both named <code>name</code> will overwrite each other in JSON, because an object cannot hold the same key twice. Rename duplicates in the spreadsheet first.</li>
+<li><strong>Ragged rows.</strong> A row with fewer cells than headers gets <code>null</code> (or empty string) for the missing keys; extra cells beyond the header count are dropped. Check the record and column counters against your source if numbers look off.</li>
+<li><strong>Expecting nested JSON back.</strong> If the CSV came from flattened JSON with headers like <code>address.city</code>, those stay literal keys with dots — this tool does not guess how to re-nest them.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I convert CSV to JSON?</h3><p>Paste the CSV into the box above. The first row becomes the keys, each following row becomes one JSON object, and the result is an array ready to copy or download. Quoted fields containing commas, quotes or line breaks are parsed correctly, and the delimiter is detected automatically.</p></div>
+<div class="faq"><h3>Will numbers stay numbers, or become strings?</h3><p>With type detection on (the default), values like 59.9 and 120 become JSON numbers, true/false become booleans, and empty cells become null. Values with leading zeros such as 00701 stay strings so zip codes survive. Turn detection off to keep every value a string.</p></div>
+<div class="faq"><h3>What if my CSV uses semicolons or tabs?</h3><p>Auto-detect reads the first line and picks comma, semicolon or tab — semicolons are common in European Excel exports. You can also choose the delimiter manually if detection guesses wrong.</p></div>
+<div class="faq"><h3>What if there is no header row?</h3><p>Uncheck "First row is headers" and the output becomes an array of arrays, one inner array per row, with type detection still applied if you want it.</p></div>
+<div class="faq"><h3>How are quoted commas and line breaks handled?</h3><p>Correctly, per the CSV standard: "Smith, Ana" is one value, a quoted field may span multiple lines, and doubled quotes ("") become a single quote character. A real parser does this; splitting lines on commas would not.</p></div>
+<div class="faq"><h3>Is my data uploaded anywhere?</h3><p>No. Parsing and conversion happen entirely in your browser — safe for customer lists and internal exports. Nothing is stored.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../json-to-csv-converter/">JSON to CSV Converter</a><a href="../json-formatter/">JSON Formatter</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../uuid-generator/">UUID Generator</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../sort-lines-alphabetically/">Sort Lines Alphabetically</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg');
+function parseCsv(text,delim){var rows=[],row=[],field='',i=0,inQ=false;
+ while(i<text.length){var c=text[i];
+  if(inQ){if(c==='"'){if(text[i+1]==='"'){field+='"';i+=2;continue;}inQ=false;i++;continue;}field+=c;i++;continue;}
+  if(c==='"'&&field===''){inQ=true;i++;continue;}
+  if(c===delim){row.push(field);field='';i++;continue;}
+  if(c==='\r'){i++;continue;}
+  if(c==='\n'){row.push(field);field='';rows.push(row);row=[];i++;continue;}
+  field+=c;i++;}
+ row.push(field);rows.push(row);
+ return rows.filter(function(r){return !(r.length===1&&r[0]==='');});}
+function infer(s){if(s==='')return null;var l=s.toLowerCase();
+ if(l==='true')return true;if(l==='false')return false;if(l==='null')return null;
+ if(/^-?(0|[1-9]\d*)(\.\d+)?([eE][+-]?\d+)?$/.test(s))return Number(s);return s;}
+function detect(text){var first=text.split('\n')[0],best=',',bestN=-1;
+ [',',';','\t'].forEach(function(d){var n=first.split(d).length-1;if(n>bestN){bestN=n;best=d;}});return best;}
+function run(){
+ var text=inp.value;
+ document.getElementById('rRows').textContent=0;document.getElementById('rCols').textContent=0;document.getElementById('rDelim').textContent='—';
+ if(!text.trim()){out.value='';msg.innerHTML='';return;}
+ var sel=document.getElementById('delim').value;
+ var delim=sel==='auto'?detect(text):(sel==='tab'?'\t':sel);
+ var rows=parseCsv(text,delim);
+ if(rows.length===0){out.value='';msg.innerHTML='<span class="err">No rows found — paste some CSV first.</span>';return;}
+ var types=document.getElementById('optTypes').checked;
+ function val(s){return types?infer(s):s;}
+ var result,records,cols;
+ if(document.getElementById('optHeaders').checked){
+  var headers=rows[0];cols=headers.length;
+  result=rows.slice(1).map(function(r){var o={};headers.forEach(function(h,i){o[h]=val(r[i]===undefined?'':r[i]);});return o;});
+  records=result.length;
+ }else{
+  cols=Math.max.apply(null,rows.map(function(r){return r.length;}));
+  result=rows.map(function(r){return r.map(val);});records=result.length;
+ }
+ out.value=document.getElementById('optPretty').checked?JSON.stringify(result,null,2):JSON.stringify(result);
+ document.getElementById('rRows').textContent=records;
+ document.getElementById('rCols').textContent=cols;
+ document.getElementById('rDelim').textContent=delim==='\t'?'Tab':(delim===';'?'Semicolon':'Comma');
+ msg.innerHTML='<span class="ok">Converted '+records+' record'+(records===1?'':'s')+' × '+cols+' columns ✔</span>';
+}
+['input','delim','optHeaders','optTypes','optPretty'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',run);document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ inp.value='id,customer,total,paid,note\n101,"Smith, Ana",59.9,true,"First order"\n102,Bob Lee,120,false,\n103,Ana Ruiz,7.5,true,"Multi\nline, said ""hi"""';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','JSON copied ✔','Nothing to copy yet — paste some CSV first.');});
+document.getElementById('downloadBtn').addEventListener('click',function(){
+ if(!out.value){msg.innerHTML='<span class="err">Nothing to download yet — paste some CSV first.</span>';return;}
+ var blob=new Blob([out.value],{type:'application/json'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='toolnova-export.json';a.click();URL.revokeObjectURL(a.href);});
+run();
+
+</script>
+</body>
+</html>
