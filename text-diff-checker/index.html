@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Diff Checker — Compare Two Texts Line by Line | ToolNova</title>
+<meta name="description" content="Free text diff checker: paste two versions and see added, removed and unchanged lines highlighted with counts. Compare documents or code — no upload.">
+<link rel="canonical" href="https://trytoolnova.com/text-diff-checker/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Text Diff Checker — ToolNova", "url": "https://trytoolnova.com/text-diff-checker/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free text diff checker: paste two versions and see added, removed and unchanged lines highlighted with counts. Compare documents or code — no upload."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Text Diff Checker", "item": "https://trytoolnova.com/text-diff-checker/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Text Diff Checker</p>
+  <div class="pagehead"><h1>Text Diff Checker</h1><p class="lead">Paste the original on the left and the revised version on the right. Added lines turn green, removed lines turn red, and the counts update as you type — for documents, lists, settings and code.</p></div>
+  <div class="toolbox">
+    <div class="row">
+      <div><label for="textA">Original text</label><textarea id="textA" placeholder="Paste the first version…" style="min-height:150px"></textarea></div>
+      <div><label for="textB">Revised text</label><textarea id="textB" placeholder="Paste the second version…" style="min-height:150px"></textarea></div>
+    </div>
+    <div class="checks" style="margin-top:10px">
+      <label><input type="checkbox" id="optCase"> Ignore case</label>
+      <label><input type="checkbox" id="optSpace"> Ignore extra whitespace</label>
+    </div>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rAdded">0</b><span>Lines added</span></div>
+      <div class="stat"><b id="rRemoved">0</b><span>Lines removed</span></div>
+      <div class="stat"><b id="rSame">0</b><span>Lines unchanged</span></div>
+      <div class="stat"><b id="rSim">—</b><span>Similarity</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+    <div id="diffOut" style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;line-height:1.55;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#fff;overflow-x:auto;white-space:pre-wrap;word-break:break-word"></div>
+  </div>
+  <section class="block">
+    <h2>What a Diff Actually Compares</h2>
+<p>A diff does not simply line the two texts up row by row — insert one line near the top and every row below would look changed. Instead it finds the <strong>longest sequence of lines the two versions share, in order</strong> (the longest common subsequence), treats those as unchanged, and reports everything else as removals from the original and additions in the revision. That is why moving a paragraph shows as a block removed and the same block added elsewhere, while the lines around it stay calm.</p>
+<p>This checker works <strong>line by line</strong>, the same unit programmers use for code. A line that changed by one word therefore appears as one red line and one green line — read the pair together to spot the word. For prose, paste one sentence per line if you want sentence-level changes to stand out.</p>
+    <h2>A Worked Example</h2>
+<div class="example"><p>Click <strong>Try a Sample</strong>. The original shop notice has five lines; the revision changes the opening hour, drops the free-tea line, extends the ordering line and adds parking. The result:</p>
+<ul>
+<li><strong>2 lines unchanged</strong> — “Delivery in two days” and “Open on Sunday”.</li>
+<li><strong>3 lines removed</strong> — the 8 o'clock opening, “Tea is free”, and the short “Call us to order”.</li>
+<li><strong>3 lines added</strong> — the 9 o'clock opening, “Call us to order online”, and “Free parking outside”.</li>
+</ul>
+<p>Similarity is reported as unchanged lines divided by the larger line count — here 2 of 5, so <strong>40%</strong>. It is a rough gauge for “light edit or rewrite?”, not a plagiarism score.</p></div>
+    <h2>The Two Toggles, and When They Matter</h2>
+<ul>
+<li><strong>Ignore case</strong> treats “Open on Sunday” and “open on sunday” as the same line. Useful when one version passed through a case converter or a spreadsheet that changed capitalization.</li>
+<li><strong>Ignore extra whitespace</strong> collapses runs of spaces and tabs and trims line ends before comparing. Text copied from PDFs and emails often gains trailing spaces and double spaces; without this, nearly every line can show as changed when nothing meaningful moved. The <a href="../remove-line-breaks/">Remove Line Breaks</a> tool cleans that kind of paste up first.</li>
+</ul>
+    <h2>Practical Uses and Limits</h2>
+<ul>
+<li><strong>Contracts and notices:</strong> paste the version you signed and the version you were sent; changed clauses jump out in red and green.</li>
+<li><strong>Lists:</strong> compare this month's price list or inventory against last month's — added and removed items are counted for you. To clean a single list instead, use <a href="../remove-duplicate-lines/">Remove Duplicate Lines</a>.</li>
+<li><strong>Code and settings:</strong> check what actually changed between two config files before deploying either.</li>
+<li><strong>Size:</strong> the comparison is quadratic in the number of lines, so this page caps each side at 2,000 lines to stay instant. For whole books, compare chapter by chapter.</li>
+<li><strong>Privacy:</strong> both texts stay in your browser. Nothing is uploaded, which matters for the contract case above.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I compare two texts to find the differences?</h3><p>Paste the original in the left box and the revised version in the right. Lines only in the revision appear green with a + sign, lines only in the original appear red with a − sign, and shared lines stay plain. Counts of added, removed and unchanged lines update as you type.</p></div>
+<div class="faq"><h3>Why does one changed word show as a whole line removed and added?</h3><p>This checker compares line by line, like the diff tools programmers use. A line with one word changed is a different line, so it shows as a red/green pair. Put one sentence per line if you want finer-grained changes in prose.</p></div>
+<div class="faq"><h3>What does the similarity percentage mean?</h3><p>It is the unchanged lines divided by the larger of the two line counts. Identical texts score 100%; the sample notice scores 40% (2 unchanged of 5 lines). Treat it as a light-edit-versus-rewrite gauge.</p></div>
+<div class="faq"><h3>Why does every line show as changed when the text looks the same?</h3><p>Usually invisible whitespace: trailing spaces or tabs picked up when copying from a PDF, email or spreadsheet. Turn on “Ignore extra whitespace”, and “Ignore case” if capitalization also shifted.</p></div>
+<div class="faq"><h3>Can I compare code or config files?</h3><p>Yes — paste each version in. Line-based diff is exactly how code changes are reviewed, and the 2,000-line-per-side cap covers most single files.</p></div>
+<div class="faq"><h3>Is my text uploaded anywhere?</h3><p>No. The comparison runs entirely in your browser, so contracts, price lists and code never leave your device.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../word-counter/">Word Counter</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../remove-line-breaks/">Remove Line Breaks</a><a href="../find-and-replace-text/">Find and Replace Text</a><a href="../sort-lines-alphabetically/">Sort Lines Alphabetically</a><a href="../case-converter/">Case Converter</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+var aIn=document.getElementById('textA'),bIn=document.getElementById('textB');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function linesOf(v){if(v==='')return[];var l=v.replace(/\r\n?/g,'\n').split('\n');if(l.length&&l[l.length-1]==='')l.pop();return l;}
+function norm(s){
+ if(document.getElementById('optSpace').checked)s=s.replace(/[ \t]+/g,' ').trim();
+ if(document.getElementById('optCase').checked)s=s.toLowerCase();
+ return s;
+}
+function run(){
+ var A=linesOf(aIn.value),B=linesOf(bIn.value),msg=document.getElementById('msg'),out=document.getElementById('diffOut');
+ if(A.length>2000||B.length>2000){
+  msg.innerHTML='<span class="err">Each side is capped at 2,000 lines so the comparison stays instant — compare in smaller chunks.</span>';
+  out.innerHTML='';return;
+ }
+ var a=A.map(norm),b=B.map(norm),n=A.length,m=B.length;
+ var dp=[];for(var i=0;i<=n;i++){dp.push(new Array(m+1).fill(0));}
+ for(i=n-1;i>=0;i--)for(var j=m-1;j>=0;j--)dp[i][j]=a[i]===b[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+ var html='',added=0,removed=0,same=0;i=0;j=0;
+ function row(sign,text,bg,color){return '<div style="background:'+bg+';color:'+color+';padding:1px 8px;border-radius:4px">'+sign+' '+esc(text||' ')+'</div>';}
+ while(i<n&&j<m){
+  if(a[i]===b[j]){html+=row('&nbsp;',A[i],'transparent','inherit');same++;i++;j++;}
+  else if(dp[i+1][j]>=dp[i][j+1]){html+=row('−',A[i],'#fdecec','#8f1d1d');removed++;i++;}
+  else{html+=row('+',B[j],'#e6f6ec','#146c2e');added++;j++;}
+ }
+ while(i<n){html+=row('−',A[i],'#fdecec','#8f1d1d');removed++;i++;}
+ while(j<m){html+=row('+',B[j],'#e6f6ec','#146c2e');added++;j++;}
+ out.innerHTML=html||'<span style="color:var(--muted)">Paste text on both sides — the differences will appear here.</span>';
+ document.getElementById('rAdded').textContent=added;
+ document.getElementById('rRemoved').textContent=removed;
+ document.getElementById('rSame').textContent=same;
+ var big=Math.max(n,m);
+ document.getElementById('rSim').textContent=big?Math.round(same/big*100)+'%':'—';
+ msg.innerHTML=(n||m)?(added===0&&removed===0?'<span class="ok">The two texts are identical line by line ✔</span>':'<span class="ok">'+added+' added · '+removed+' removed · '+same+' unchanged</span>'):'';
+}
+[aIn,bIn].forEach(function(el){el.addEventListener('input',run);});
+['optCase','optSpace'].forEach(function(id){document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ aIn.value='The shop opens at 8\nTea is free\nDelivery in two days\nCall us to order\nOpen on Sunday';
+ bIn.value='The shop opens at 9\nDelivery in two days\nCall us to order online\nOpen on Sunday\nFree parking outside';
+ run();});
+document.getElementById('clearBtn').addEventListener('click',function(){aIn.value='';bIn.value='';run();aIn.focus();});
+run();
+
+</script>
+</body>
+</html>

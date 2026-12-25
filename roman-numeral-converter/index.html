@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roman Numeral Converter — Numbers to Roman & Back | ToolNova</title>
+<meta name="description" content="Free Roman numeral converter: turn any number from 1 to 3,999 into Roman numerals and back, with a symbol-by-symbol breakdown and the subtractive rules.">
+<link rel="canonical" href="https://trytoolnova.com/roman-numeral-converter/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Roman Numeral Converter — ToolNova", "url": "https://trytoolnova.com/roman-numeral-converter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free Roman numeral converter: turn any number from 1 to 3,999 into Roman numerals and back, with a symbol-by-symbol breakdown and the subtractive rules."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Roman Numeral Converter", "item": "https://trytoolnova.com/roman-numeral-converter/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Roman Numeral Converter</p>
+  <div class="pagehead"><h1>Roman Numeral Converter</h1><p class="lead">Convert a number to Roman numerals, or paste Roman numerals to get the number back — with a breakdown showing exactly what each symbol contributes. Years, chapters, clock faces, outlines.</p></div>
+  <div class="toolbox">
+    <div class="row">
+      <div><label for="numInput">Number (1 – 3,999)</label><input type="number" id="numInput" value="2026" min="1" max="3999" step="1"></div>
+      <div><label for="romanInput">Roman numerals</label><input type="text" id="romanInput" value="MMXXVI" autocomplete="off" spellcheck="false"></div>
+    </div>
+    <div class="tchips" style="margin-top:14px">
+      <button class="tchip preset" data-n="2026">2026</button>
+      <button class="tchip preset" data-n="1999">1999</button>
+      <button class="tchip preset" data-n="49">49</button>
+      <button class="tchip preset" data-n="444">444</button>
+      <button class="tchip preset" data-n="3888">3888 (longest)</button>
+      <button class="tchip preset" data-n="3999">3999 (largest)</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="rRoman">MMXXVI</b><span>Roman numerals</span></div>
+      <div class="stat"><b id="rNum">2026</b><span>Number</span></div>
+      <div class="stat"><b id="rLen">6</b><span>Symbols used</span></div>
+    </div>
+    <p class="result" id="breakdown"></p>
+  </div>
+  <section class="block">
+    <h2>How Roman Numerals Are Built</h2>
+<p>There are only seven symbols: <strong>I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000</strong>. Numbers are written largest first and added up, so MMXXVI is 1,000 + 1,000 + 10 + 10 + 5 + 1 = 2,026 — the breakdown under the tool shows this for whatever you type. No symbol repeats more than three times in a row, which is why 4 is not IIII.</p>
+<p>The exception is the <strong>subtractive pairs</strong>: a smaller symbol before a larger one is subtracted. There are exactly six legal pairs — IV (4), IX (9), XL (40), XC (90), CD (400) and CM (900). Only I, X and C can be subtracted, and only from the next two larger symbols. That is why 49 is <strong>XLIX</strong> (40 + 9) and never IL, and why 1999 is the elegant <strong>MCMXCIX</strong>: 1,000 + 900 + 90 + 9, using three subtractive pairs in one number.</p>
+    <h2>Worked Examples</h2>
+<ul>
+<li><strong>2026 → MMXXVI:</strong> 2,000 = MM, 20 = XX, 6 = VI. The year you will see on film credits and building cornerstones.</li>
+<li><strong>444 → CDXLIV:</strong> 400 = CD, 40 = XL, 4 = IV — every digit needs a subtractive pair, yet the result is only six symbols.</li>
+<li><strong>3,888 → MMMDCCCLXXXVIII:</strong> at 15 symbols this is the longest Roman numeral in the standard 1–3,999 range, because every digit is 8 or 3 and nothing can be shortened.</li>
+<li><strong>3,999 → MMMCMXCIX</strong> is the largest standard value: three M's, then CMXCIX for 999. A fourth M is not allowed, so 4,000 needs a different notation (a bar over IV, in the old system) and is outside this converter.</li>
+</ul>
+    <h2>Reading Them Back, and the Clock-Face Exception</h2>
+<p>To read a numeral, scan left to right: if a symbol is followed by a larger one, subtract it; otherwise add it. In MCMXCIX: M adds 1,000, C before M subtracts 100, M adds 1,000, X before C subtracts 10, C adds 100, I before X subtracts 1, X adds 10 — total 1,999. This converter also <em>validates</em> what you paste: it converts back and re-encodes, so non-standard forms like IL, VX or IIII are flagged instead of silently accepted.</p>
+<p>The one famous exception is clock faces, which traditionally show <strong>IIII</strong> instead of IV for the 4 — partly for visual balance against the VIII opposite it, partly from a tradition older than the subtractive rule itself. It is a clockmaker's convention, not a general spelling: in dates, chapters and outlines, IV is correct.</p>
+    <h2>Where You Still Meet Them</h2>
+<ul>
+<li><strong>Years</strong> in credits, cornerstones and copyright lines — the most common everyday case.</li>
+<li><strong>Chapters and front matter:</strong> prefaces paginated i, ii, iii (lowercase is fine — this tool accepts either case), chapters I, II, III.</li>
+<li><strong>Outlines and lists,</strong> monarchs and popes (Henry VIII), Super Bowls, and film sequels.</li>
+<li><strong>There is no zero.</strong> Roman numerals have no symbol for 0 — the concept arrived later — so 0 and negative numbers cannot be converted.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I write 2026 in Roman numerals?</h3><p>2026 is MMXXVI: MM for 2,000, XX for 20 and VI for 6. Type any year in the number box above to convert it the same way.</p></div>
+<div class="faq"><h3>Why is 49 written XLIX and not IL?</h3><p>Only I, X and C can be subtracted, and only from the next two larger symbols — so I can precede V or X, never L. 49 therefore splits as 40 + 9 = XL + IX = XLIX. This converter flags IL as non-standard.</p></div>
+<div class="faq"><h3>What is the largest Roman numeral?</h3><p>In standard notation, 3,999 = MMMCMXCIX. No symbol repeats more than three times, so a fourth M is not allowed; larger values historically used a bar over a numeral to multiply it by 1,000.</p></div>
+<div class="faq"><h3>Is there a Roman numeral for zero?</h3><p>No. The system has no zero symbol, which is one reason arithmetic in Roman numerals was so painful. This converter covers 1 to 3,999.</p></div>
+<div class="faq"><h3>Why do clocks show IIII instead of IV?</h3><p>It is a clockmaking tradition: IIII balances the VIII on the opposite side of the dial and predates the subtractive convention. Everywhere else — dates, chapters, outlines — IV is the correct form.</p></div>
+<div class="faq"><h3>Can I type lowercase roman numerals?</h3><p>Yes. Lowercase is common for preface page numbers (i, ii, iii), and the converter accepts either case and shows the standard uppercase form.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. Both directions convert entirely in your browser.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../case-converter/">Case Converter</a><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../word-counter/">Word Counter</a><a href="../mean-median-mode-calculator/">Mean Median Mode Calculator</a><a href="../age-calculator/">Age Calculator</a><a href="../unix-timestamp-converter/">Unix Timestamp Converter</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+var numIn=document.getElementById('numInput'),romIn=document.getElementById('romanInput');
+var TABLE=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];
+var VALS={I:1,V:5,X:10,L:50,C:100,D:500,M:1000};
+function toRoman(n){var s='';TABLE.forEach(function(p){while(n>=p[0]){s+=p[1];n-=p[0];}});return s;}
+function fromRoman(s){var total=0;for(var i=0;i<s.length;i++){var v=VALS[s[i]],next=VALS[s[i+1]]||0;total+=v<next?-v:v;}return total;}
+function breakdown(n){
+ var parts=[],rest=n;
+ TABLE.forEach(function(p){while(rest>=p[0]){parts.push(p[1]+' = '+p[0].toLocaleString('en-US'));rest-=p[0];}});
+ return parts.join(' &nbsp;+&nbsp; ');
+}
+function show(n,roman){
+ document.getElementById('rRoman').textContent=roman;
+ document.getElementById('rNum').textContent=n.toLocaleString('en-US');
+ document.getElementById('rLen').textContent=roman.length;
+ document.getElementById('breakdown').innerHTML='<span class="ok">'+roman+' &nbsp;→&nbsp; '+breakdown(n)+' &nbsp;=&nbsp; '+n.toLocaleString('en-US')+'</span>';
+}
+function err(text){
+ document.getElementById('rRoman').textContent='—';
+ document.getElementById('rNum').textContent='—';
+ document.getElementById('rLen').textContent='—';
+ document.getElementById('breakdown').innerHTML='<span class="err">'+text+'</span>';
+}
+function fromNum(){
+ var n=parseInt(numIn.value,10);
+ if(!isFinite(n)||n<1||n>3999){err('Enter a whole number from 1 to 3,999 — Roman numerals have no zero and no standard form above 3,999.');return;}
+ var r=toRoman(n);romIn.value=r;show(n,r);
+}
+function fromRom(){
+ var s=romIn.value.trim().toUpperCase();
+ if(!s){err('Type Roman numerals using I, V, X, L, C, D and M.');return;}
+ if(/[^IVXLCDM]/.test(s)){err('Only the symbols I, V, X, L, C, D and M are Roman numerals.');return;}
+ var n=fromRoman(s);
+ if(n<1||n>3999||toRoman(n)!==s){err(s+' is not a standard Roman numeral. The standard form of '+n.toLocaleString('en-US')+' is '+(n>=1&&n<=3999?toRoman(n):'outside 1–3,999')+'.');return;}
+ numIn.value=n;show(n,s);
+}
+numIn.addEventListener('input',fromNum);
+romIn.addEventListener('input',fromRom);
+Array.prototype.forEach.call(document.querySelectorAll('.preset'),function(b){
+ b.addEventListener('click',function(){numIn.value=b.getAttribute('data-n');fromNum();});});
+fromNum();
+
+</script>
+</body>
+</html>
