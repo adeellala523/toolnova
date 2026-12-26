@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conversor de CSV a JSON online gratis — con tipos | ToolNova</title>
+<meta name="description" content="Conversor gratuito de CSV a JSON: pega tu CSV y obtén JSON limpio con números, booleanos y nulos detectados. Comas entrecomilladas bien analizadas.">
+<link rel="canonical" href="https://trytoolnova.com/es/csv-a-json/">
+<link rel="alternate" hreflang="es" href="https://trytoolnova.com/es/csv-a-json/">
+<link rel="alternate" hreflang="en" href="https://trytoolnova.com/csv-to-json-converter/">
+<link rel="alternate" hreflang="x-default" href="https://trytoolnova.com/csv-to-json-converter/">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Conversor de CSV a JSON — ToolNova", "url": "https://trytoolnova.com/es/csv-a-json/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Conversor gratuito de CSV a JSON: pega tu CSV y obtén JSON limpio con números, booleanos y nulos detectados. Comas entrecomilladas bien analizadas."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://trytoolnova.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Conversor de CSV a JSON", "item": "https://trytoolnova.com/es/csv-a-json/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../../">ToolNova</a> › <a href="../">Español</a> › Conversor de CSV a JSON</p>
+  <div class="pagehead"><h1>Conversor de CSV a JSON</h1><p class="lead">Pega el CSV de una exportación de hoja de cálculo y obtén JSON limpio para tu código, tu API o tu base de datos: números, booleanos y celdas vacías convertidos a tipos JSON reales, y campos entrecomillados con comas o saltos de línea analizados como manda el estándar.</p></div>
+  <div class="toolbox">
+    <label for="input">Tu CSV</label>
+    <textarea id="input" placeholder="id,cliente,total&#10;101,&quot;Smith, Ana&quot;,59.9" style="min-height:150px"></textarea>
+    <label for="delim">Delimitador</label>
+    <select id="delim"><option value="auto" selected>Detectar automáticamente</option><option value=",">Coma ( , )</option><option value=";">Punto y coma ( ; ) — Excel en español</option><option value="tab">Tabulación</option></select>
+    <div class="checks">
+      <label><input type="checkbox" id="optHeaders" checked> La primera fila es el encabezado</label>
+      <label><input type="checkbox" id="optTypes" checked> Detectar números / booleanos / nulo</label>
+      <label><input type="checkbox" id="optPretty" checked> Formato legible (pretty-print)</label>
+    </div>
+    <button class="btn teal" id="downloadBtn">⬇ Descargar .json</button>
+    <button class="btn alt" id="copyBtn">📋 Copiar JSON</button>
+    <button class="btn alt" id="sampleBtn">Probar un ejemplo</button>
+    <button class="btn alt" id="clearBtn">Borrar</button>
+    <div class="stats">
+      <div class="stat"><b id="rRows">0</b><span>Registros</span></div>
+      <div class="stat"><b id="rCols">0</b><span>Columnas</span></div>
+      <div class="stat"><b id="rDelim">—</b><span>Delimitador usado</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Resultado en JSON</label>
+    <textarea id="output" readonly placeholder="Tu JSON aparecerá aquí…" style="min-height:170px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Por qué partir por comas no es analizar CSV</h2>
+<p>La forma ingenua de leer un CSV — partir cada línea por las comas — se rompe con el primer archivo real que encuentra. Una clienta llamada <code>"Smith, Ana"</code> lleva una coma que es dato, no separador; un campo de notas puede contener un salto de línea real dentro de las comillas, de modo que un registro ocupa dos líneas; y una comilla dentro de un campo entrecomillado se escribe duplicada, como <code>&quot;Dijo &quot;&quot;hola&quot;&quot;&quot;</code>. Este conversor usa un analizador carácter a carácter que sabe en todo momento si está dentro de comillas, así que los tres casos llegan intactos. Esa es toda la diferencia entre un JSON en el que puedes confiar y uno que desplazó una columna en silencio tres filas más abajo.</p>
+<p>El segundo trabajo son los tipos. En CSV todo es texto: <code>59.9</code>, <code>true</code> y una celda vacía son solo caracteres. JSON distingue números, booleanos, nulo y cadenas, y tu código probablemente también. Con la detección de tipos activada, la herramienta convierte los valores que son inequívocamente números, <code>true</code>/<code>false</code> y celdas vacías o <code>null</code> — y deja en paz los que se les parecen: un código postal como <code>00701</code> sigue siendo la cadena <code>"00701"</code>, porque convertirlo en el número 701 destruiría información.</p>
+    <h2>Cómo usarlo</h2>
+<ol>
+<li>Pega tu CSV. El delimitador se detecta desde la primera línea (coma, punto y coma o tabulación); cámbialo a mano si la detección se equivoca. Ojo en español: Excel en español exporta con <strong>punto y coma</strong>, porque la coma es su separador decimal.</li>
+<li>Deja activado <strong>La primera fila es el encabezado</strong> cuando la primera línea nombra las columnas: esos nombres se convierten en las claves del JSON. Desactívalo y obtendrás un array de arrays.</li>
+<li>Elige si se detectan los tipos o todo queda como cadena, y si el resultado va con formato legible o minificado para pegarlo en código.</li>
+<li>Copia el JSON o descárgalo como archivo .json.</li>
+</ol>
+    <h2>Ejemplo resuelto</h2>
+<div class="example"><p>Pulsa <strong>Probar un ejemplo</strong>. La entrada tiene tres pedidos; el nombre de la primera clienta lleva una coma entre comillas, el segundo tiene la nota vacía y la tercera nota contiene un salto de línea real, una coma y comillas escapadas. Con encabezado y detección de tipos, el resultado es 3 registros × 5 columnas:</p>
+<p><code>[</code><br>
+<code>&nbsp;&nbsp;{ "id": 101, "cliente": "Smith, Ana", "total": 59.9, "pagado": true, "nota": "Primer pedido" },</code><br>
+<code>&nbsp;&nbsp;{ "id": 102, "cliente": "Bob Lee", "total": 120, "pagado": false, "nota": null },</code><br>
+<code>&nbsp;&nbsp;{ "id": 103, "cliente": "Ana Ruiz", "total": 7.5, "pagado": true, "nota": "Varias\nlíneas, dijo \"hola\"" }</code><br>
+<code>]</code></p>
+<p>Fíjate en lo que hizo el analizador: <code>"Smith, Ana"</code> siguió siendo un solo valor pese a su coma; la nota vacía se convirtió en <code>null</code> y no en <code>""</code>; el campo de dos líneas se convirtió en una cadena con un escape <code>\n</code>; y <code>""hola""</code> volvió a ser <code>"hola"</code>.</p></div>
+    <h2>La trampa del decimal con coma</h2>
+<p>Si tu CSV viene de Excel en español, los importes llegan como <code>59,9</code> con coma decimal y las columnas separadas por punto y coma. El delimitador se detecta bien, pero <code>59,9</code> <strong>no</strong> es un número JSON válido, así que la detección de tipos lo deja como la cadena <code>"59,9"</code> en vez de adivinar. Es la decisión honesta: convertir a ciegas rompería los valores que de verdad llevan comas. Si necesitas números, sustituye la coma decimal por punto en la hoja de cálculo antes de exportar, o procesa las cadenas en tu código.</p>
+    <h2>Errores que conviene evitar</h2>
+<ul>
+<li><strong>Encabezados duplicados o vacíos.</strong> Dos columnas llamadas <code>nombre</code> se sobrescriben en JSON, porque un objeto no puede tener dos veces la misma clave. Renombra los duplicados en la hoja primero.</li>
+<li><strong>Filas desiguales.</strong> Una fila con menos celdas que el encabezado recibe <code>null</code> en las claves que faltan; las celdas extra más allá del encabezado se descartan. Compara los contadores con tu fuente si algo no cuadra.</li>
+<li><strong>Esperar JSON anidado de vuelta.</strong> Si el CSV salió de un JSON aplanado con encabezados como <code>address.city</code>, quedan como claves literales con puntos: esta herramienta no adivina cómo volver a anidarlas. Para el camino contrario está el <a href="../json-a-csv/">Conversor de JSON a CSV</a>.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Cómo convierto un CSV a JSON?</h3><p>Pega el CSV en el cuadro de arriba. La primera fila se convierte en las claves, cada fila siguiente en un objeto JSON, y el resultado es un array listo para copiar o descargar. Los campos entrecomillados con comas, comillas o saltos de línea se analizan correctamente y el delimitador se detecta solo.</p></div>
+<div class="faq"><h3>¿Los números seguirán siendo números o pasarán a cadenas?</h3><p>Con la detección de tipos activada (por defecto), valores como 59.9 y 120 se convierten en números JSON, true/false en booleanos y las celdas vacías en null. Los valores con ceros a la izquierda, como 00701, quedan como cadenas para que los códigos postales sobrevivan. Desactiva la detección para que todo quede como cadena.</p></div>
+<div class="faq"><h3>¿Y si mi CSV usa punto y coma o tabulaciones?</h3><p>La detección automática lee la primera línea y elige coma, punto y coma o tabulación — el punto y coma es lo habitual en las exportaciones de Excel en español. También puedes elegir el delimitador a mano si la detección se equivoca.</p></div>
+<div class="faq"><h3>¿Por qué mi importe 59,9 queda como cadena?</h3><p>Porque en JSON el separador decimal es el punto: 59,9 no es un número JSON válido, así que la herramienta lo deja como cadena en vez de adivinar. Cambia la coma decimal por punto en tu hoja de cálculo antes de exportar si necesitas números.</p></div>
+<div class="faq"><h3>¿Y si no hay fila de encabezado?</h3><p>Desmarca «La primera fila es el encabezado» y el resultado será un array de arrays, un array interior por fila, con la detección de tipos aplicada si la quieres.</p></div>
+<div class="faq"><h3>¿Se suben mis datos a algún servidor?</h3><p>No. El análisis y la conversión ocurren enteramente en tu navegador, así que es seguro para listas de clientes y exportaciones internas. No se guarda nada.</p></div>
+    <h2>Herramientas relacionadas</h2>
+    <div class="related"><a href="../json-a-csv/">Conversor de JSON a CSV</a><a href="../formateador-json/">Formateador de JSON</a><a href="../codificador-decodificador-base64/">Codificador y decodificador Base64</a><a href="../generador-uuid/">Generador de UUID</a><a href="../eliminar-lineas-duplicadas/">Eliminar líneas duplicadas</a><a href="../ordenar-lineas-alfabeticamente/">Ordenar líneas alfabéticamente</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Herramientas online gratuitas para tareas de todos los días. Rápidas, privadas y sin registro.</p></div>
+    <div><h4>Herramientas en español</h4><a href="../contador-de-palabras/">Contador de palabras</a><a href="../generador-de-contrasenas/">Generador de contraseñas</a><a href="../generador-codigo-qr/">Generador de código QR</a><a href="../eliminar-lineas-duplicadas/">Eliminar líneas duplicadas</a><a href="../conversor-mayusculas-minusculas/">Conversor de mayúsculas y minúsculas</a></div>
+    <div><h4>Guías</h4><a href="../../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../../guides/bmi-explained/">BMI Explained</a><a href="../../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a></div>
+    <div><h4>Sitio</h4><a href="../acerca-de/">Acerca de</a><a href="../contacto/">Contacto</a><a href="../privacidad/">Privacidad</a><a href="../terminos/">Términos</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. Todos los derechos reservados.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg');
+function parseCsv(text,delim){var rows=[],row=[],field='',i=0,inQ=false;
+ while(i<text.length){var c=text[i];
+  if(inQ){if(c==='"'){if(text[i+1]==='"'){field+='"';i+=2;continue;}inQ=false;i++;continue;}field+=c;i++;continue;}
+  if(c==='"'&&field===''){inQ=true;i++;continue;}
+  if(c===delim){row.push(field);field='';i++;continue;}
+  if(c==='\r'){i++;continue;}
+  if(c==='\n'){row.push(field);field='';rows.push(row);row=[];i++;continue;}
+  field+=c;i++;}
+ row.push(field);rows.push(row);
+ return rows.filter(function(r){return !(r.length===1&&r[0]==='');});}
+function infer(s){if(s==='')return null;var l=s.toLowerCase();
+ if(l==='true')return true;if(l==='false')return false;if(l==='null')return null;
+ if(/^-?(0|[1-9]\d*)(\.\d+)?([eE][+-]?\d+)?$/.test(s))return Number(s);return s;}
+function detect(text){var first=text.split('\n')[0],best=',',bestN=-1;
+ [',',';','\t'].forEach(function(d){var n=first.split(d).length-1;if(n>bestN){bestN=n;best=d;}});return best;}
+function run(){
+ var text=inp.value;
+ document.getElementById('rRows').textContent=0;document.getElementById('rCols').textContent=0;document.getElementById('rDelim').textContent='—';
+ if(!text.trim()){out.value='';msg.innerHTML='';return;}
+ var sel=document.getElementById('delim').value;
+ var delim=sel==='auto'?detect(text):(sel==='tab'?'\t':sel);
+ var rows=parseCsv(text,delim);
+ if(rows.length===0){out.value='';msg.innerHTML='<span class="err">No se encontraron filas: pega primero un CSV.</span>';return;}
+ var types=document.getElementById('optTypes').checked;
+ function val(s){return types?infer(s):s;}
+ var result,records,cols;
+ if(document.getElementById('optHeaders').checked){
+  var headers=rows[0];cols=headers.length;
+  result=rows.slice(1).map(function(r){var o={};headers.forEach(function(h,i){o[h]=val(r[i]===undefined?'':r[i]);});return o;});
+  records=result.length;
+ }else{
+  cols=Math.max.apply(null,rows.map(function(r){return r.length;}));
+  result=rows.map(function(r){return r.map(val);});records=result.length;
+ }
+ out.value=document.getElementById('optPretty').checked?JSON.stringify(result,null,2):JSON.stringify(result);
+ document.getElementById('rRows').textContent=records;
+ document.getElementById('rCols').textContent=cols;
+ document.getElementById('rDelim').textContent=delim==='\t'?'Tabulación':(delim===';'?'Punto y coma':'Coma');
+ msg.innerHTML='<span class="ok">Convertidos '+records+' registro'+(records===1?'':'s')+' × '+cols+' columnas ✔</span>';
+}
+['input','delim','optHeaders','optTypes','optPretty'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',run);document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ inp.value='id,cliente,total,pagado,nota\n101,"Smith, Ana",59.9,true,"Primer pedido"\n102,Bob Lee,120,false,\n103,Ana Ruiz,7.5,true,"Varias\nlíneas, dijo ""hola"""';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','JSON copiado ✔','Nada que copiar todavía: pega primero un CSV.');});
+document.getElementById('downloadBtn').addEventListener('click',function(){
+ if(!out.value){msg.innerHTML='<span class="err">Nada que descargar todavía: pega primero un CSV.</span>';return;}
+ var blob=new Blob([out.value],{type:'application/json'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='toolnova-export.json';a.click();URL.revokeObjectURL(a.href);});
+run();
+
+
+</script>
+</body>
+</html>

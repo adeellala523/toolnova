@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHA-256 Hash Generator Online Free — SHA-512 & SHA-1 | ToolNova</title>
+<meta name="description" content="Free SHA-256 hash generator: type text and get its SHA-256, SHA-384, SHA-512 or SHA-1 fingerprint instantly in your browser. Nothing is uploaded.">
+<link rel="canonical" href="https://trytoolnova.com/sha256-hash-generator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SHA-256 Hash Generator — ToolNova", "url": "https://trytoolnova.com/sha256-hash-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free SHA-256 hash generator: type text and get its SHA-256, SHA-384, SHA-512 or SHA-1 fingerprint instantly in your browser. Nothing is uploaded."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "SHA-256 Hash Generator", "item": "https://trytoolnova.com/sha256-hash-generator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › SHA-256 Hash Generator</p>
+  <div class="pagehead"><h1>SHA-256 Hash Generator</h1><p class="lead">Type or paste any text and its cryptographic fingerprint appears instantly — SHA-256 by default, with SHA-384, SHA-512 and SHA-1 one click away. The hashing happens on your device, so even sensitive strings never leave it.</p></div>
+  <div class="toolbox">
+    <label for="input">Text to hash</label>
+    <textarea id="input" placeholder="Type or paste text, e.g. hello" style="min-height:100px">hello</textarea>
+    <label for="algo">Algorithm</label>
+    <select id="algo"><option value="SHA-256" selected>SHA-256 — the standard choice (64 hex characters)</option><option value="SHA-384">SHA-384 (96 hex characters)</option><option value="SHA-512">SHA-512 (128 hex characters)</option><option value="SHA-1">SHA-1 — legacy only, broken for security (40 hex characters)</option></select>
+    <div class="checks"><label><input type="checkbox" id="optUpper"> UPPERCASE hex</label></div>
+    <button class="btn teal" id="copyBtn">📋 Copy Hash</button>
+    <button class="btn alt" id="sampleBtn">Try “Hello” vs “hello”</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rBytes">5</b><span>Input bytes (UTF-8)</span></div>
+      <div class="stat"><b id="rBits">256</b><span>Hash bits</span></div>
+      <div class="stat"><b id="rHex">64</b><span>Hex characters</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Hash (hex)</label>
+    <textarea id="output" readonly style="min-height:80px;word-break:break-all"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>What a Hash Is — and What It Is Not</h2>
+<p>A hash function turns any input, from one letter to a whole book, into a fixed-size fingerprint. SHA-256 always produces 256 bits, written as 64 hexadecimal characters, whether you hash <code>hello</code> or a million words. The same input always gives the same fingerprint, on every computer, forever — that determinism is the point. It lets you verify that a downloaded file matches the publisher's fingerprint, check whether two records are identical without comparing them in full, or store a password verifier without storing the password itself.</p>
+<p>A hash is <strong>not encryption</strong>. There is no key and no reverse operation: you cannot turn a SHA-256 fingerprint back into the original text. The only way to “crack” one is to guess inputs, hash each guess, and compare — which is exactly why a hash of a weak, guessable password is weak protection, and why real password storage uses slow, salted functions (bcrypt, scrypt, Argon2) rather than a single fast SHA-256 pass. This tool is for fingerprints and checksums, not for storing passwords.</p>
+    <h2>Worked Examples</h2>
+<div class="example"><p>The word <strong>hello</strong> (loaded above) hashes to:</p>
+<p><code>2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824</code></p>
+<p>Capitalise one letter and everything changes. <strong>Hello</strong> hashes to <code>185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969</code> — not one character in common at the start, even though the inputs differ by a single bit of case. That avalanche effect is deliberate: a fingerprint that changed only slightly for similar inputs would leak how close a guess was. Click <strong>Try “Hello” vs “hello”</strong> to see it happen live.</p>
+<p>Even the empty string has a fingerprint: SHA-256 of nothing is <code>e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>. Clear the box and you will see exactly that — a useful sanity check that the tool is computing, not remembering.</p></div>
+    <h2>Choosing an Algorithm</h2>
+<ul>
+<li><strong>SHA-256</strong> is the default for a reason: it is what Bitcoin, TLS certificates, Git's newer object format and most file-checksum pages use. If a site publishes a “SHA256” value next to a download, this is the one to compare.</li>
+<li><strong>SHA-512</strong> gives a longer fingerprint (128 hex characters) and is faster than SHA-256 on some 64-bit hardware. Choose it when a system asks for it by name, not because longer automatically means safer for everyday checksums.</li>
+<li><strong>SHA-384</strong> is a truncated SHA-512, common in TLS and government standards that want a 384-bit output.</li>
+<li><strong>SHA-1 is broken.</strong> Practical collisions — two different inputs with the same SHA-1 fingerprint — have been demonstrated since 2017. It is included only for matching legacy values you may be handed, never for new security decisions. MD5 is broken even harder and is deliberately not offered.</li>
+</ul>
+    <h2>Mistakes Worth Avoiding</h2>
+<ul>
+<li><strong>Hashing the wrong bytes.</strong> A trailing newline, a trailing space, or Windows line endings (CRLF) instead of Unix (LF) all produce a different fingerprint. If your hash does not match a published one, check for invisible characters first — the byte counter above helps.</li>
+<li><strong>Expecting the hash to hide a short secret.</strong> Hashing a 4-digit PIN gives a fingerprint anyone can reverse by trying all 10,000 PINs. Fingerprints prove sameness; they do not create secrecy.</li>
+<li><strong>Comparing hashes by eye.</strong> Compare the full string programmatically, or at minimum check the first and last eight characters. Attackers craft look-alike beginnings precisely because people skim.</li>
+<li><strong>Using SHA-256 to store passwords.</strong> It is far too fast — billions of guesses per second on a GPU. Use a password hashing function with a salt; generate the password itself with our <a href="../password-generator/">Password Generator</a>.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>What is a SHA-256 hash?</h3><p>A 256-bit fingerprint of any input, written as 64 hexadecimal characters. The same input always produces the same hash, and even a one-letter change produces a completely different one. It is used to verify files, compare records and detect tampering.</p></div>
+<div class="faq"><h3>Can a SHA-256 hash be reversed or decrypted?</h3><p>No. Hashing is one-way by design; there is no key and no decrypt operation. The only attack is guessing inputs and hashing each guess, which is why short or common inputs (like a PIN or the word password) can still be found by brute force.</p></div>
+<div class="faq"><h3>Why does “Hello” hash so differently from “hello”?</h3><p>Because of the avalanche effect: SHA-256 is built so that flipping even one input bit scrambles roughly half the output bits. hello gives 2cf24dba… and Hello gives 185f8db3… — that sensitivity is what makes the fingerprint trustworthy.</p></div>
+<div class="faq"><h3>SHA-256 vs SHA-512 — which should I use?</h3><p>SHA-256 unless a system specifically asks for SHA-512. Both are secure; SHA-512's fingerprint is longer (128 hex characters vs 64) and it can be faster on 64-bit machines, but for checksums and verification SHA-256 is the universal default.</p></div>
+<div class="faq"><h3>Why is there no MD5 option?</h3><p>MD5 has been practically broken since 2004 — collisions are trivial to produce — so offering it would invite unsafe use. SHA-1 is included only for matching legacy values, with the same warning: never use it for new security decisions.</p></div>
+<div class="faq"><h3>Is my text uploaded anywhere?</h3><p>No. Hashing uses your browser's built-in WebCrypto engine on your device. Nothing you type is sent to a server, which is exactly how a hashing tool should behave.</p></div>
+<div class="faq"><h3>Does an empty input have a hash?</h3><p>Yes. SHA-256 of the empty string is e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855. Clear the box above and that is what you will see.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../password-generator/">Password Generator</a><a href="../memorable-password-generator/">Memorable Password Generator</a><a href="../uuid-generator/">UUID Generator</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../url-encoder-decoder/">URL Encoder / Decoder</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg'),seq=0;
+function run(){
+ var my=++seq,algo=document.getElementById('algo').value;
+ var bytes=new TextEncoder().encode(inp.value);
+ document.getElementById('rBytes').textContent=bytes.length;
+ if(!(window.crypto&&crypto.subtle)){msg.innerHTML='<span class="err">WebCrypto is not available in this browser context — hashing needs a secure (https) page.</span>';return;}
+ crypto.subtle.digest(algo,bytes).then(function(buf){
+  if(my!==seq)return;
+  var hex=Array.prototype.map.call(new Uint8Array(buf),function(b){return ('0'+b.toString(16)).slice(-2);}).join('');
+  if(document.getElementById('optUpper').checked)hex=hex.toUpperCase();
+  out.value=hex;
+  document.getElementById('rBits').textContent=buf.byteLength*8;
+  document.getElementById('rHex').textContent=hex.length;
+  msg.innerHTML='<span class="ok">'+algo+' fingerprint ready ✔</span>';
+ },function(){if(my===seq)msg.innerHTML='<span class="err">Hashing failed in this browser.</span>';});
+}
+['input','algo','optUpper'].forEach(function(id){document.getElementById(id).addEventListener('input',run);document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){inp.value=inp.value==='Hello'?'hello':'Hello';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','Hash copied ✔','Nothing to copy yet.');});
+run();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reverse Text Generator — Flip Words, Lines & Letters | ToolNova</title>
+<meta name="description" content="Free reverse text generator: reverse a whole text, each word, word order or each line instantly — emoji-safe, with a palindrome check. No sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/reverse-text-generator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Reverse Text Generator — ToolNova", "url": "https://trytoolnova.com/reverse-text-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free reverse text generator: reverse a whole text, each word, word order or each line instantly — emoji-safe, with a palindrome check. No sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Reverse Text Generator", "item": "https://trytoolnova.com/reverse-text-generator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Reverse Text Generator</p>
+  <div class="pagehead"><h1>Reverse Text Generator</h1><p class="lead">Flip text backwards four different ways — whole text, each word in place, word order, or line by line — with emoji and accented letters kept intact instead of shattered into replacement characters.</p></div>
+  <div class="toolbox">
+    <label for="input">Your text</label>
+    <textarea id="input" placeholder="Type or paste text, e.g. hello world" style="min-height:110px">hello world</textarea>
+    <label for="mode">What to reverse</label>
+    <select id="mode"><option value="whole" selected>Whole text — every character, end to start</option><option value="words">Each word — letters flip, word order stays</option><option value="order">Word order — words flip, letters stay</option><option value="lines">Each line — lines flip internally, line order stays</option></select>
+    <button class="btn teal" id="copyBtn">📋 Copy Reversed Text</button>
+    <button class="btn alt" id="sampleBtn">Try a Sample</button>
+    <button class="btn alt" id="clearBtn">Clear</button>
+    <div class="stats">
+      <div class="stat"><b id="rChars">0</b><span>Characters</span></div>
+      <div class="stat"><b id="rWords">0</b><span>Words</span></div>
+      <div class="stat"><b id="rLines">0</b><span>Lines</span></div>
+      <div class="stat"><b id="rPal">—</b><span>Palindrome?</span></div>
+    </div>
+    <label for="output" style="margin-top:16px">Reversed text</label>
+    <textarea id="output" readonly placeholder="Your reversed text will appear here…" style="min-height:110px"></textarea>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Four Different Things “Reverse” Can Mean</h2>
+<p>Reversing text sounds like one operation, but there are at least four, and they give four different answers. Take <code>hello world</code>, loaded above. Reverse the <strong>whole text</strong> and you get <code>dlrow olleh</code> — the last letter first, spaces and all. Reverse <strong>each word</strong> and word order survives: <code>olleh dlrow</code>. Reverse the <strong>word order</strong> and the letters survive instead: <code>world hello</code>. With several lines, reversing <strong>each line</strong> keeps your list in the same order while flipping every entry — handy for checking suffixes, file extensions or rhyming endings. Pick the mode that matches what you actually mean; the tool updates live as you switch.</p>
+    <h2>Worked Examples</h2>
+<div class="example"><p><strong>ToolNova</strong> reversed whole is <code>avoNlooT</code> — note the capital N travels with its letter and lands mid-word. Case is never normalised here; what you type is what gets flipped.</p>
+<p><strong>Palindromes</strong> read the same both ways, and the counter above checks for them (ignoring case, spaces and punctuation). <code>racecar</code> is one; so is the sentence <code>Never odd or even</code> — strip the spaces and capitals and it reads <code>neveroddoreven</code> in both directions. Type either and watch the Palindrome counter say Yes.</p>
+<p><strong>Emoji survive.</strong> Many naive reversers split text into UTF-16 code units and tear emoji apart into � replacement characters. This tool splits into grapheme clusters — what a reader counts as one character — so <code>a👩‍💻b</code> reverses to <code>b👩‍💻a</code> with the woman-at-laptop emoji, itself several code points joined together, kept whole. Accented letters written as a base letter plus a combining accent stay glued to their accent for the same reason.</p></div>
+    <h2>What People Use It For</h2>
+<ul>
+<li><strong>Mirror writing and puzzles:</strong> reversed text for treasure hunts, classroom activities, escape-room clues and social posts that make readers work a little.</li>
+<li><strong>Checking endings:</strong> reverse a list of words or filenames line by line and sort them, and everything sharing a suffix (‑ing words, .png files) groups together.</li>
+<li><strong>Palindrome hunting:</strong> names, number plates and phrases — the live check tells you instantly whether you found one.</li>
+<li><strong>Right-to-left sanity checks:</strong> developers testing how an interface handles flipped strings, long words and mixed-direction text.</li>
+</ul>
+    <h2>Mistakes Worth Avoiding</h2>
+<ul>
+<li><strong>Expecting reversed text to be encryption.</strong> It is a party trick, not protection — anyone can flip it back in one click, including with this page. For real fingerprints use the <a href="../sha256-hash-generator/">SHA-256 Hash Generator</a>; for real secrecy use proper encryption.</li>
+<li><strong>Reversing a whole document when you meant each line.</strong> Whole-text mode also reverses line order, putting your last line first. If the list order matters, use Each line mode.</li>
+<li><strong>Assuming punctuation moves sensibly.</strong> It flips like everything else: <code>Hello, world!</code> whole-reversed is <code>!dlrow ,olleH</code>. That is correct reversal, even if it looks odd.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I reverse text online?</h3><p>Type or paste your text above and the reversed version appears instantly. Choose whole text, each word, word order or each line from the mode selector, then copy the result. Nothing is uploaded.</p></div>
+<div class="faq"><h3>What is the difference between reversing words and reversing word order?</h3><p>Reversing each word flips the letters inside every word but keeps the words in place: hello world becomes olleh dlrow. Reversing word order keeps every word spelled normally but flips their sequence: world hello.</p></div>
+<div class="faq"><h3>Will emoji and accented letters break?</h3><p>No. The tool reverses by grapheme clusters — the characters as a reader sees them — so emoji like 👩‍💻 and letters with combining accents stay intact instead of splitting into replacement characters.</p></div>
+<div class="faq"><h3>What is a palindrome?</h3><p>A word or phrase that reads the same forwards and backwards, like racecar or “Never odd or even” once spaces and capitals are ignored. The counter above checks your text live and tells you Yes or No.</p></div>
+<div class="faq"><h3>Can I reverse a list line by line?</h3><p>Yes — choose “Each line” mode. Every line is flipped internally while the lines themselves stay in their original order, which is the mode to use for word lists and filenames.</p></div>
+<div class="faq"><h3>Is reversed text a safe way to hide a message?</h3><p>No. Reversal is trivially undone by anyone, so it hides nothing. Use it for puzzles and fun, not for secrets or passwords.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../word-counter/">Word Counter</a><a href="../case-converter/">Case Converter</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../sort-lines-alphabetically/">Sort Lines Alphabetically</a><a href="../text-diff-checker/">Text Diff Checker</a><a href="../slug-generator/">Slug Generator</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var inp=document.getElementById('input'),out=document.getElementById('output'),msg=document.getElementById('msg');
+function clusters(s){
+ if(window.Intl&&Intl.Segmenter){return Array.prototype.map.call(new Intl.Segmenter(undefined,{granularity:'grapheme'}).segment(s),function(x){return x.segment;});}
+ return Array.from(s);
+}
+function rev(s){return clusters(s).reverse().join('');}
+function run(){
+ var t=inp.value,mode=document.getElementById('mode').value,r='';
+ if(mode==='whole')r=rev(t);
+ else if(mode==='words')r=t.replace(/\S+/g,function(w){return rev(w);});
+ else if(mode==='order')r=t.split(/\s+/).filter(Boolean).reverse().join(' ');
+ else r=t.split('\n').map(rev).join('\n');
+ out.value=r;
+ var words=t.trim()?t.trim().split(/\s+/).length:0;
+ document.getElementById('rChars').textContent=clusters(t).length;
+ document.getElementById('rWords').textContent=words;
+ document.getElementById('rLines').textContent=t?t.split('\n').length:0;
+ var clean=t.toLowerCase().replace(/[^a-z0-9]/g,'');
+ document.getElementById('rPal').textContent=clean.length>1?(clean===clean.split('').reverse().join('')?'Yes ✔':'No'):'—';
+ msg.innerHTML=t?'<span class="ok">Reversed ✔</span>':'';
+}
+['input','mode'].forEach(function(id){document.getElementById(id).addEventListener('input',run);document.getElementById(id).addEventListener('change',run);});
+document.getElementById('sampleBtn').addEventListener('click',function(){inp.value='Never odd or even';run();});
+document.getElementById('clearBtn').addEventListener('click',function(){inp.value='';run();inp.focus();});
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','Reversed text copied ✔','Nothing to copy yet — type some text first.');});
+run();
+
+</script>
+</body>
+</html>

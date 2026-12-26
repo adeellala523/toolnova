@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traductor de código Morse — texto a Morse con audio | ToolNova</title>
+<meta name="description" content="Traductor gratuito de código Morse: convierte texto a Morse y al revés al instante, con la Ñ incluida, y escúchalo en audio a la velocidad que elijas.">
+<link rel="canonical" href="https://trytoolnova.com/es/traductor-codigo-morse/">
+<link rel="alternate" hreflang="es" href="https://trytoolnova.com/es/traductor-codigo-morse/">
+<link rel="alternate" hreflang="en" href="https://trytoolnova.com/morse-code-translator/">
+<link rel="alternate" hreflang="x-default" href="https://trytoolnova.com/morse-code-translator/">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Traductor de código Morse — ToolNova", "url": "https://trytoolnova.com/es/traductor-codigo-morse/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Traductor gratuito de código Morse: convierte texto a Morse y al revés al instante, con la Ñ incluida, y escúchalo en audio a la velocidad que elijas."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://trytoolnova.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Traductor de código Morse", "item": "https://trytoolnova.com/es/traductor-codigo-morse/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../../">ToolNova</a> › <a href="../">Español</a> › Traductor de código Morse</p>
+  <div class="pagehead"><h1>Traductor de código Morse</h1><p class="lead">Traduce texto a código Morse — o pega puntos y rayas para decodificarlos — y pulsa reproducir para oírlo a la velocidad que elijas. Letras, números, puntuación común y la Ñ, todo en tu navegador.</p></div>
+  <div class="toolbox">
+    <label for="textInput">Texto</label>
+    <textarea id="textInput" placeholder="Escribe un mensaje, p. ej. HOLA MUNDO" style="min-height:90px"></textarea>
+    <label for="morseInput">Código Morse (letras separadas por espacios, palabras por / )</label>
+    <textarea id="morseInput" placeholder=".... --- .-.. .- / -- ..- -. -.. ---" style="min-height:90px"></textarea>
+    <label for="wpm">Velocidad de reproducción</label>
+    <select id="wpm"><option value="8">8 PPM — muy lento, para aprender</option><option value="12">12 PPM — lento</option><option value="20" selected>20 PPM — estándar</option><option value="30">30 PPM — rápido</option></select>
+    <button class="btn teal" id="playBtn">🔊 Reproducir audio Morse</button>
+    <button class="btn alt" id="copyMorseBtn">📋 Copiar Morse</button>
+    <button class="btn alt" id="copyTextBtn">📋 Copiar texto</button>
+    <button class="btn alt" id="sampleBtn">Probar SOS + una frase</button>
+    <div class="stats">
+      <div class="stat"><b id="rChars">0</b><span>Caracteres</span></div>
+      <div class="stat"><b id="rWords">0</b><span>Palabras</span></div>
+      <div class="stat"><b id="rSymbols">0</b><span>Puntos y rayas</span></div>
+      <div class="stat"><b id="rSeconds">0</b><span>Segundos de audio</span></div>
+    </div>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Cómo funciona el código Morse</h2>
+<p>El código Morse convierte cada letra, dígito y signo de puntuación en un patrón corto de dos señales: el <strong>punto</strong> y la <strong>raya</strong>. Se diseñó en los años 1830–40 para el telégrafo eléctrico, donde lo único que podía viajar por un cable eran impulsos de corriente, y las letras más comunes recibieron los códigos más cortos. La <strong>E</strong>, la letra más frecuente, es un solo punto; la <strong>T</strong> es una sola raya; letras raras como la <strong>Q</strong> (<code>--.-</code>) o la <strong>Z</strong> (<code>--..</code>) necesitan cuatro símbolos. Ese truco de frecuencias es lo que hace que el Morse siga pareciendo rápido en manos entrenadas, mucho después de que desaparecieran los cables del telégrafo.</p>
+<p>Los silencios son tan parte del código como los símbolos: una unidad de silencio separa símbolos dentro de una letra, tres unidades separan letras y siete separan palabras. Escrito, eso se convierte en un espacio entre letras y <code>/</code> entre palabras, el formato que este traductor lee y escribe. Sin los espacios el código se vuelve genuinamente ambiguo: <code>.-</code> es la A, pero también es una E seguida de una T.</p>
+    <h2>Ejemplos resueltos</h2>
+<div class="example"><p><strong>SOS</strong> — la señal internacional de socorro, elegida porque es inconfundible y no porque signifique nada — es <code>... --- ...</code>: tres puntos, tres rayas, tres puntos. A los 20 palabras por minuto estándar, una unidad dura 60 milisegundos y el SOS suma 27 unidades con sus silencios internos, así que suena en <strong>1,62 segundos</strong>. A 12 PPM la misma señal tarda 2,7 segundos: prueba ambas con el selector de velocidad.</p>
+<p><strong>HOLA MUNDO</strong> es <code>.... --- .-.. .- / -- ..- -. -.. ---</code>, con la <code>/</code> marcando el hueco entre palabras. Y la <strong>Ñ</strong> tiene código propio en el Morse español, <code>--.--</code>, así que <strong>NIÑO</strong> se escribe <code>-. .. --.-- ---</code>. Las vocales con tilde se transmiten como su vocal sin tilde — Á como A, É como E — porque el código internacional no distingue acentos; este traductor hace esa normalización por ti. Los dígitos son siempre cinco símbolos: <strong>2026</strong> es <code>..--- ----- ..--- -....</code>.</p></div>
+    <h2>Reglas de tiempos y velocidad</h2>
+<ul>
+<li><strong>Punto = 1 unidad, raya = 3 unidades.</strong> El hueco dentro de una letra es 1 unidad, entre letras 3 y entre palabras 7.</li>
+<li><strong>La velocidad se mide en palabras por minuto (PPM)</strong>, usando la palabra PARIS como patrón: una unidad dura 1200 ÷ PPM milisegundos. A 20 PPM un punto dura 60 ms y una raya 180 ms; a 12 PPM el punto dura 100 ms.</li>
+<li><strong>20 PPM</strong> es una velocidad cómoda para un operador entrenado; quien aprende de oído suele empezar a 8–12 PPM. El audio aquí es un tono limpio de 600 Hz, parecido al que escuchan los radioaficionados.</li>
+<li>El contador de <strong>segundos de audio</strong> suma símbolos y silencios a tu velocidad elegida, para que sepas cuánto durará el mensaje antes de pulsar reproducir.</li>
+</ul>
+    <h2>Errores comunes</h2>
+<ul>
+<li><strong>Sin espacios entre letras.</strong> <code>...---...</code> todo junto no se puede decodificar con fiabilidad: los límites entre letras son información. Separa siempre las letras con un espacio y las palabras con <code>/</code>.</li>
+<li><strong>Confundir rayas con guiones bajos.</strong> Al pegar Morse de otros sitios, este traductor acepta <code>-</code>, <code>–</code> y <code>_</code> como rayas y <code>.</code> o <code>•</code> como puntos, pero los puntos y guiones simples son lo que mejor viaja.</li>
+<li><strong>Esperar que las tildes se conserven.</strong> No lo hacen: Á viaja como A. La única letra española con código propio es la Ñ (<code>--.--</code>), y este traductor la incluye en ambos sentidos.</li>
+<li><strong>Tratar SOS como una abreviatura.</strong> «Save Our Souls» es un retroacrónimo inventado después. La señal se adoptó en 1906 solo porque tres-puntos-tres-rayas-tres-puntos es fácil de enviar e imposible de confundir.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Preguntas frecuentes</h2>
+<div class="faq"><h3>¿Cómo traduzco texto a código Morse?</h3><p>Escribe o pega tu mensaje en el cuadro de texto y el Morse aparece al instante debajo, con un espacio entre letras y / entre palabras. Pulsa reproducir para oírlo o Copiar Morse para llevarte los puntos y las rayas.</p></div>
+<div class="faq"><h3>¿Cómo decodifico código Morse a texto?</h3><p>Pega los puntos y las rayas en el cuadro de Morse manteniendo un espacio entre letras y / entre palabras — por ejemplo .... --- .-.. .- decodifica HOLA. El texto se actualiza mientras escribes.</p></div>
+<div class="faq"><h3>¿Cómo se escribe la Ñ en Morse?</h3><p>La Ñ tiene código propio en el Morse español: --.-- (raya, raya, punto, raya, raya). Así, NIÑO es -. .. --.-- ---. Este traductor la codifica y la decodifica; las vocales con tilde se transmiten sin tilde.</p></div>
+<div class="faq"><h3>¿Qué es SOS en código Morse?</h3><p>SOS es ... --- ... — tres puntos, tres rayas, tres puntos. Se eligió como señal de socorro porque el patrón es simple e inconfundible, no como abreviatura de ninguna frase.</p></div>
+<div class="faq"><h3>¿Qué significan las barras y los espacios?</h3><p>Marcan silencio: un espacio es el hueco de tres unidades entre letras y / es el hueco de siete unidades entre palabras. Sin ellos el código es ambiguo, porque los límites entre letras llevan información.</p></div>
+<div class="faq"><h3>¿A qué velocidad se envía el Morse?</h3><p>Se mide en palabras por minuto usando PARIS como palabra patrón. 20 PPM es una velocidad típica de operador entrenado (un punto dura 60 ms); quien aprende empieza a 8–12 PPM. Puedes elegir la velocidad arriba y el contador muestra la duración total del audio.</p></div>
+<div class="faq"><h3>¿Se sube algo a un servidor?</h3><p>No. La traducción y la reproducción de audio ocurren enteramente en tu navegador.</p></div>
+    <h2>Herramientas relacionadas</h2>
+    <div class="related"><a href="../binario-a-texto/">Binario a texto</a><a href="../codificador-decodificador-base64/">Codificador y decodificador Base64</a><a href="../codificador-decodificador-url/">Codificador y decodificador de URL</a><a href="../conversor-mayusculas-minusculas/">Conversor de mayúsculas y minúsculas</a><a href="../contador-de-palabras/">Contador de palabras</a><a href="../generador-de-slugs/">Generador de slugs</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Herramientas online gratuitas para tareas de todos los días. Rápidas, privadas y sin registro.</p></div>
+    <div><h4>Herramientas en español</h4><a href="../contador-de-palabras/">Contador de palabras</a><a href="../generador-de-contrasenas/">Generador de contraseñas</a><a href="../generador-codigo-qr/">Generador de código QR</a><a href="../eliminar-lineas-duplicadas/">Eliminar líneas duplicadas</a><a href="../conversor-mayusculas-minusculas/">Conversor de mayúsculas y minúsculas</a></div>
+    <div><h4>Guías</h4><a href="../../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../../guides/bmi-explained/">BMI Explained</a><a href="../../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a></div>
+    <div><h4>Sitio</h4><a href="../acerca-de/">Acerca de</a><a href="../contacto/">Contacto</a><a href="../privacidad/">Privacidad</a><a href="../terminos/">Términos</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. Todos los derechos reservados.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var MAP={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..','Ñ':'--.--','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','_':'..--.-','"':'.-..-.','$':'...-..-','@':'.--.-.'};
+var REV={};for(var k in MAP)REV[MAP[k]]=k;
+var textIn=document.getElementById('textInput'),morseIn=document.getElementById('morseInput'),msg=document.getElementById('msg');
+function toMorse(t){return t.toUpperCase().replace(/[ÁÀ]/g,'A').replace(/[ÉÈ]/g,'E').replace(/[ÍÌ]/g,'I').replace(/[ÓÒ]/g,'O').replace(/[ÚÙÜ]/g,'U').split(/\s+/).filter(Boolean).map(function(w){
+ return w.split('').map(function(c){return MAP[c]||'';}).filter(Boolean).join(' ');}).filter(Boolean).join(' / ');}
+function fromMorse(m){
+ m=m.replace(/[–—_]/g,'-').replace(/•/g,'.');
+ return m.split('/').map(function(w){return w.trim().split(/\s+/).filter(Boolean).map(function(code){return REV[code]||'';}).join('');}).filter(Boolean).join(' ');}
+function units(code){var u=0;if(!code)return 0;
+ code.split(' / ').forEach(function(w,wi){if(wi)u+=7;w.split(' ').forEach(function(l,li){if(li)u+=3;
+  l.split('').forEach(function(s,si){if(si)u+=1;u+=s==='.'?1:3;});});});return u;}
+function stats(){
+ var t=textIn.value.trim(),code=morseIn.value.trim(),wpm=parseInt(document.getElementById('wpm').value,10);
+ document.getElementById('rChars').textContent=t.replace(/\s/g,'').length;
+ document.getElementById('rWords').textContent=t?t.split(/\s+/).length:0;
+ document.getElementById('rSymbols').textContent=(code.match(/[.-]/g)||[]).length;
+ document.getElementById('rSeconds').textContent=(units(code)*1200/wpm/1000).toFixed(2);
+}
+textIn.addEventListener('input',function(){morseIn.value=toMorse(textIn.value);msg.innerHTML='';stats();});
+morseIn.addEventListener('input',function(){textIn.value=fromMorse(morseIn.value);msg.innerHTML='';stats();});
+document.getElementById('wpm').addEventListener('change',stats);
+document.getElementById('sampleBtn').addEventListener('click',function(){
+ textIn.value='SOS HOLA MUNDO';morseIn.value=toMorse(textIn.value);stats();
+ msg.innerHTML='<span class="ok">SOS es ... --- ... — pulsa Reproducir para oír todo el mensaje ✔</span>';});
+document.getElementById('copyMorseBtn').addEventListener('click',function(){copyOut('morseInput','msg','Código Morse copiado ✔','Nada que copiar todavía: escribe primero un texto.');});
+document.getElementById('copyTextBtn').addEventListener('click',function(){copyOut('textInput','msg','Texto copiado ✔','Nada que copiar todavía: pega primero un código Morse.');});
+var audioCtx=null,playing=false;
+document.getElementById('playBtn').addEventListener('click',function(){
+ var code=morseIn.value.trim(),btn=this;
+ if(playing&&audioCtx){audioCtx.close();audioCtx=null;playing=false;btn.textContent='🔊 Reproducir audio Morse';return;}
+ if(!code){msg.innerHTML='<span class="err">Nada que reproducir todavía: escribe primero un texto.</span>';return;}
+ var AC=window.AudioContext||window.webkitAudioContext;
+ if(!AC){msg.innerHTML='<span class="err">Tu navegador no admite la reproducción de audio WebAudio.</span>';return;}
+ audioCtx=new AC();playing=true;btn.textContent='⏹ Stop';
+ var unit=1200/parseInt(document.getElementById('wpm').value,10)/1000,t=audioCtx.currentTime+0.05;
+ code.split(' / ').forEach(function(w,wi){if(wi)t+=7*unit;w.split(' ').forEach(function(l,li){if(li)t+=3*unit;
+  l.split('').forEach(function(s,si){if(si)t+=unit;var dur=(s==='.'?1:3)*unit;
+   var osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+   osc.frequency.value=600;osc.connect(gain);gain.connect(audioCtx.destination);
+   gain.gain.setValueAtTime(0.0001,t);gain.gain.exponentialRampToValueAtTime(0.25,t+0.005);
+   gain.gain.setValueAtTime(0.25,t+dur-0.005);gain.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+   osc.start(t);osc.stop(t+dur);t+=dur;});});});
+ var totalMs=(t-audioCtx.currentTime)*1000;
+ setTimeout(function(){if(audioCtx){audioCtx.close();audioCtx=null;}playing=false;btn.textContent='🔊 Reproducir audio Morse';},totalMs+100);
+ msg.innerHTML='<span class="ok">Reproduciendo a '+document.getElementById('wpm').value+' PPM…</span>';
+});
+stats();
+
+
+</script>
+</body>
+</html>
