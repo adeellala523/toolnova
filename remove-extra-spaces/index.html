@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remove Extra Spaces Online — Clean Up Text Spacing | ToolNova</title>
+<meta name="description" content="Free tool to remove extra spaces from text: collapse double spaces and tabs, trim line ends and blank lines, with a before/after character count. No sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/remove-extra-spaces/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Remove Extra Spaces — ToolNova", "url": "https://trytoolnova.com/remove-extra-spaces/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free tool to remove extra spaces from text: collapse double spaces and tabs, trim line ends and blank lines, with a before/after character count. No sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Remove Extra Spaces", "item": "https://trytoolnova.com/remove-extra-spaces/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Remove Extra Spaces</p>
+  <div class="pagehead"><h1>Remove Extra Spaces</h1><p class="lead">Paste messy text and get it back with single spaces, clean line ends and no runaway blank lines — with an exact count of the characters removed. Copied PDFs, OCR output, spreadsheet exports.</p></div>
+  <div class="toolbox">
+    <label for="input">Your text</label>
+    <textarea id="input" placeholder="Paste text with  double   spaces here…" style="min-height:130px">The  quick   brown fox
+
+
+jumps    over  the lazy dog.  
+  Pack   my box.</textarea>
+    <label for="mode">Cleaning level</label>
+    <select id="mode">
+      <option value="full" selected>Full clean — spaces, tabs, line ends, extra blank lines</option>
+      <option value="spaces">Spaces only — collapse runs, keep line breaks as they are</option>
+      <option value="all">One line — also replace every line break with a space</option>
+    </select>
+    <label for="output">Cleaned text</label>
+    <textarea id="output" readonly style="min-height:130px"></textarea>
+    <div class="stats">
+      <div class="stat"><b id="rBefore">—</b><span>Characters before</span></div>
+      <div class="stat"><b id="rAfter">—</b><span>Characters after</span></div>
+      <div class="stat"><b id="rRemoved">—</b><span>Removed</span></div>
+      <div class="stat"><b id="rWords">—</b><span>Words</span></div>
+    </div>
+    <button class="btn teal" id="copyBtn">📋 Copy cleaned text</button>
+    <button class="btn alt" id="sampleBtn">Try the sample again</button>
+    <p class="result" id="msg"></p>
+  </div>
+  <section class="block">
+    <h2>Where Extra Spaces Come From</h2>
+<p>Almost never from typing. Copying out of a <strong>PDF</strong> inserts a space wherever the layout had a gap; <strong>OCR</strong> guesses word boundaries and doubles some; <strong>spreadsheet and database exports</strong> pad fields to fixed widths; and text pasted from a web page can carry non-breaking spaces that look identical to normal ones but break searches and formulas. The result reads fine and behaves badly: a name with two spaces will not match the same name with one in a spreadsheet lookup.</p>
+<div class="example"><p>The sample loaded above is <strong>72 characters</strong>. After a full clean it is <strong>58 characters</strong> — <strong>14 removed</strong>: the doubled and tripled spaces collapsed, the trailing spaces after “dog.” trimmed, the leading spaces before “Pack” removed, and three blank lines reduced to one paragraph break.</p></div>
+    <h2>What Each Cleaning Level Does</h2>
+<ul>
+<li><strong>Full clean</strong> (the default): every run of spaces or tabs becomes one space, each line is trimmed at both ends, and three or more line breaks in a row become a single blank line — paragraphs survive, gaping holes do not.</li>
+<li><strong>Spaces only:</strong> collapses space and tab runs inside lines but leaves every line break and blank line exactly as pasted. Use it when the line structure is meaningful — a list, an address, verse.</li>
+<li><strong>One line:</strong> everything in full clean, plus every line break becomes a space. This is the fix for PDF text where each printed line arrives as its own paragraph.</li>
+</ul>
+<p>Non-breaking spaces (the kind web pages use to keep words together) are treated as ordinary spaces and collapsed the same way — they are the usual reason a “clean-looking” paste still fails to match in a search.</p>
+    <h2>Worked Example: The Spreadsheet Lookup That Failed</h2>
+<p>A price list exported from an old system has the product name <code>USB  Cable   1m</code> — two spaces after USB, three before 1m. A lookup for <code>USB Cable 1m</code> returns “not found” even though the row is visibly there, because the strings differ character by character. Running the column through a full clean makes every name single-spaced, and the lookup matches. The character counter is the tell: if “removed” is more than zero on text that looked clean, invisible padding was the problem.</p>
+    <h2>What This Tool Deliberately Does Not Do</h2>
+<ul>
+<li><strong>It does not touch spacing inside code or tables you mean to keep.</strong> Indented code and aligned columns depend on repeated spaces — clean prose, not source files.</li>
+<li><strong>It does not remove duplicate lines or sort anything.</strong> Those are separate jobs; see Remove Duplicate Lines and Sort Lines Alphabetically below.</li>
+<li><strong>It keeps one blank line between paragraphs.</strong> Removing paragraph breaks entirely is the “one line” level — choose it on purpose, not by accident.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I remove extra spaces from text?</h3><p>Paste the text above. Every run of two or more spaces or tabs becomes a single space, line ends are trimmed, and extra blank lines are reduced to one paragraph break. Copy the cleaned result with the button.</p></div>
+<div class="faq"><h3>Why does my copied PDF text have spaces everywhere?</h3><p>A PDF stores positioned glyphs, not words, so copying inserts a space wherever the layout had a gap — and a line break at every printed line. The “one line” level fixes both: breaks become spaces, then all runs collapse to one.</p></div>
+<div class="faq"><h3>What is a non-breaking space and why does it matter?</h3><p>It looks like a space but is a different character, used on web pages to keep words together. Searches and spreadsheet lookups treat it as different from a normal space, so pasted text can fail to match. This tool converts and collapses them like ordinary spaces.</p></div>
+<div class="faq"><h3>Will this remove the blank lines between my paragraphs?</h3><p>No — full clean keeps exactly one blank line between paragraphs and only removes the extras. If you want no line breaks at all, choose the “one line” level.</p></div>
+<div class="faq"><h3>Can I clean a list without joining the lines?</h3><p>Yes. “Spaces only” collapses repeated spaces inside each line and leaves every line break untouched, so one-item-per-line lists stay intact.</p></div>
+<div class="faq"><h3>How do I know it actually changed anything?</h3><p>The counters show characters before, after, and removed. The sample above goes from 72 to 58 characters — 14 removed — even though it reads almost the same.</p></div>
+<div class="faq"><h3>Is my text uploaded anywhere?</h3><p>No. The cleaning happens entirely in your browser; nothing you paste leaves your device.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../remove-line-breaks/">Remove Line Breaks</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../find-and-replace-text/">Find and Replace Text</a><a href="../word-counter/">Word Counter</a><a href="../case-converter/">Case Converter</a><a href="../sort-lines-alphabetically/">Sort Lines Alphabetically</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var inp=document.getElementById('input'),out=document.getElementById('output'),mode=document.getElementById('mode');
+var SAMPLE=inp.value;
+function clean(){
+ var s=inp.value,before=s.length;
+ s=s.replace(/\u00a0/g,' ');
+ if(mode.value==='all'){s=s.replace(/\s+/g,' ').trim();}
+ else{
+  s=s.replace(/[ \t]+/g,' ');
+  if(mode.value==='full'){
+   s=s.split('\n').map(function(l){return l.trim();}).join('\n');
+   s=s.replace(/\n{3,}/g,'\n\n').replace(/^\n+|\n+$/g,'');
+  }
+ }
+ out.value=s;
+ var words=s.trim()?s.trim().split(/\s+/).length:0;
+ document.getElementById('rBefore').textContent=before;
+ document.getElementById('rAfter').textContent=s.length;
+ document.getElementById('rRemoved').textContent=before-s.length;
+ document.getElementById('rWords').textContent=words;
+}
+inp.addEventListener('input',clean);
+mode.addEventListener('change',clean);
+document.getElementById('copyBtn').addEventListener('click',function(){copyOut('output','msg','Cleaned text copied.','Nothing to copy yet — paste some text first.');});
+document.getElementById('sampleBtn').addEventListener('click',function(){inp.value=SAMPLE;clean();});
+clean();
+
+</script>
+</body>
+</html>

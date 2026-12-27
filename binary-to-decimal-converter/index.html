@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binary to Decimal Converter — Base 2 to Base 10 & Back | ToolNova</title>
+<meta name="description" content="Free binary to decimal converter: paste 101101, get 45 instantly (and back), with the place-value breakdown for every bit. No sign-up, nothing uploaded.">
+<link rel="canonical" href="https://trytoolnova.com/binary-to-decimal-converter/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Binary to Decimal Converter — ToolNova", "url": "https://trytoolnova.com/binary-to-decimal-converter/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free binary to decimal converter: paste 101101, get 45 instantly (and back), with the place-value breakdown for every bit. No sign-up, nothing uploaded."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Binary to Decimal Converter", "item": "https://trytoolnova.com/binary-to-decimal-converter/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Binary to Decimal Converter</p>
+  <div class="pagehead"><h1>Binary to Decimal Converter</h1><p class="lead">Type a binary number and get its decimal value — or type decimal and get binary back — with a place-value breakdown showing exactly what each 1 contributes. Homework, subnet masks, flags and registers.</p></div>
+  <div class="toolbox">
+    <div class="row">
+      <div><label for="binInput">Binary (base 2)</label><input type="text" id="binInput" value="101101" autocomplete="off" spellcheck="false"></div>
+      <div><label for="decInput">Decimal (base 10)</label><input type="text" id="decInput" value="45" autocomplete="off" spellcheck="false"></div>
+    </div>
+    <div class="tchips" style="margin-top:14px">
+      <button class="tchip preset" data-b="101101">101101 = 45</button>
+      <button class="tchip preset" data-b="11111111">11111111 = 255</button>
+      <button class="tchip preset" data-b="101010">101010 = 42</button>
+      <button class="tchip preset" data-b="10000000">10000000 = 128</button>
+      <button class="tchip preset" data-b="11111101010">2026 in binary</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="rDec">45</b><span>Decimal</span></div>
+      <div class="stat"><b id="rBin">101101</b><span>Binary</span></div>
+      <div class="stat"><b id="rBits">6</b><span>Bits</span></div>
+      <div class="stat"><b id="rHex">2D</b><span>Hexadecimal</span></div>
+    </div>
+    <p class="result" id="breakdown"></p>
+  </div>
+  <section class="block">
+    <h2>How Binary Place Values Work</h2>
+<p>Decimal digits are worth powers of ten (1, 10, 100…). Binary digits — bits — are worth powers of two, doubling at every step leftwards: 1, 2, 4, 8, 16, 32, 64, 128… Converting is just adding up the places where a <strong>1</strong> sits; the 0s contribute nothing. That is the whole method, and the breakdown under the tool shows it for your number:</p>
+<div class="example"><p><strong>101101</strong> = 32 + 0 + 8 + 4 + 0 + 1 = <strong>45</strong></p>
+<p>Reading the places from the right: 1, 2, 4, 8, 16, 32. The 1s sit on 32, 8, 4 and 1, and 32 + 8 + 4 + 1 = 45 — the value loaded above.</p></div>
+    <h2>Worked Examples</h2>
+<ul>
+<li><strong>A full byte, 11111111:</strong> 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = <strong>255</strong>. That is why a byte holds 0–255, and why each part of an IP address stops at 255.</li>
+<li><strong>Alternating bits, 101010:</strong> 32 + 8 + 2 = <strong>42</strong>. The pattern looks like it should be “half of 63”, and it nearly is — the missing 21 is exactly the places the 0s occupy (16 + 4 + 1).</li>
+<li><strong>One bit set, 10000000:</strong> a single 1 on the 128 place = <strong>128</strong>. In a subnet mask or a permission flag, one bit is one switch — this is the top switch of a byte.</li>
+<li><strong>Backwards, 2026:</strong> the largest power of two inside 2026 is 1024, leaving 1002; then 512, 256, 128, 64, 32, 8 and 2 — giving <strong>11111101010</strong>, eleven bits. Type 2026 in the decimal box and the breakdown lists the same places.</li>
+</ul>
+    <h2>Going Backwards: Decimal to Binary</h2>
+<p>Two ways. The <strong>powers method</strong> above (subtract the largest power of two that fits, repeat) is fastest by hand for big numbers. The <strong>divide-by-two method</strong> suits small ones: 45 ÷ 2 = 22 rem <strong>1</strong>, 22 ÷ 2 = 11 rem <strong>0</strong>, 11 ÷ 2 = 5 rem <strong>1</strong>, 5 ÷ 2 = 2 rem <strong>1</strong>, 2 ÷ 2 = 1 rem <strong>0</strong>, 1 ÷ 2 = 0 rem <strong>1</strong> — read the remainders bottom-up: <strong>101101</strong>. Both give the same answer; the tool uses exact big-integer arithmetic, so long values (a 64-bit register, say) convert without the rounding a normal calculator would introduce.</p>
+    <h2>Common Mix-Ups</h2>
+<ul>
+<li><strong>Leading zeros change nothing.</strong> 00101101 is still 45 — but in a fixed-width byte those zeros are real positions, which is why 00101101 (a byte) and 101101 (six bits) are written differently even though the value matches. The bit counter above counts what you typed.</li>
+<li><strong>Binary text is not a binary number.</strong> The eight bits 01001000 are the number 72 — and also the letter “H” in ASCII. If you have a string of bytes to decode into text, use the Binary to Text Converter below instead.</li>
+<li><strong>Negative numbers need a convention.</strong> Computers store negatives in two's complement, where the top bit carries negative weight. This converter handles ordinary non-negative values; a leading minus sign is rejected rather than guessed at.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I convert binary to decimal?</h3><p>Write the place values (1, 2, 4, 8, 16…) under the bits from right to left and add the places that hold a 1. For 101101 the 1s sit on 32, 8, 4 and 1, so 32 + 8 + 4 + 1 = 45. Paste any binary number above and the breakdown shows the same addition.</p></div>
+<div class="faq"><h3>What is 11111111 in decimal?</h3><p>255 — every place in a byte switched on: 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1. It is the largest value one byte can hold, which is why IP address parts and colour channels stop at 255.</p></div>
+<div class="faq"><h3>How do I convert decimal back to binary?</h3><p>Repeatedly divide by 2 and read the remainders bottom-up, or subtract the largest power of two that fits and repeat. 45 gives remainders 1, 0, 1, 1, 0, 1 from first to last, which read upwards is 101101. The decimal box above does it live.</p></div>
+<div class="faq"><h3>How many bits do I need for a number?</h3><p>Each extra bit doubles the range: 8 bits cover 0–255, 16 bits 0–65,535, 32 bits about 4.3 billion. 2026 needs 11 bits because 2¹⁰ = 1024 is too small and 2¹¹ = 2048 covers it. The bit counter above shows the length of your value.</p></div>
+<div class="faq"><h3>Can it handle very large binary numbers?</h3><p>Yes. The conversion uses exact big-integer arithmetic, so a 64-bit or even 256-bit value converts precisely instead of being rounded the way a floating-point calculator would round it.</p></div>
+<div class="faq"><h3>What is the hexadecimal value shown for?</h3><p>Programmers group binary into fours because each group of four bits is exactly one hex digit: 101101 pads to 0010 1101, which is 2D. The hex counter lets you check a value against code or a colour without converting again.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. Both directions convert entirely in your browser; nothing you type leaves your device.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../binary-to-text-converter/">Binary to Text Converter</a><a href="../hex-to-rgb/">Hex to RGB Converter</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../roman-numeral-converter/">Roman Numeral Converter</a><a href="../sha256-hash-generator/">SHA-256 Hash Generator</a><a href="../json-formatter/">JSON Formatter</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var binIn=document.getElementById('binInput'),decIn=document.getElementById('decInput');
+function show(bits,val){
+ document.getElementById('rDec').textContent=val.toString();
+ document.getElementById('rBin').textContent=bits;
+ document.getElementById('rBits').textContent=bits.length;
+ document.getElementById('rHex').textContent=val.toString(16).toUpperCase();
+ var parts=[];
+ for(var i=0;i<bits.length;i++){if(bits[i]==='1'){var p=BigInt(bits.length-1-i);parts.push((2n**p).toString());}}
+ document.getElementById('breakdown').innerHTML='<span class="ok">'+bits+' = '+(parts.length?parts.join(' + '):'0')+' = '+val.toString()+'</span>';
+}
+function err(t){document.getElementById('breakdown').innerHTML='<span class="err">'+t+'</span>';}
+function fromBin(){
+ var s=binIn.value.replace(/[\s_]/g,'');
+ if(!s){err('Type a binary number using only 0 and 1.');return;}
+ if(/[^01]/.test(s)){err('Binary uses only the digits 0 and 1 — remove anything else.');return;}
+ var val=BigInt('0b'+s);decIn.value=val.toString();show(s,val);
+}
+function fromDec(){
+ var s=decIn.value.trim();
+ if(!/^\d+$/.test(s)){err('Type a whole decimal number, 0 or larger.');return;}
+ var val=BigInt(s),bits=val.toString(2);binIn.value=bits;show(bits,val);
+}
+binIn.addEventListener('input',fromBin);
+decIn.addEventListener('input',fromDec);
+Array.prototype.forEach.call(document.querySelectorAll('.preset'),function(b){
+ b.addEventListener('click',function(){binIn.value=b.getAttribute('data-b');fromBin();});});
+fromBin();
+
+</script>
+</body>
+</html>

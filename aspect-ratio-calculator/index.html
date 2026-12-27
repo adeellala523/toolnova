@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZFCP6M1MEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZFCP6M1MEB');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspect Ratio Calculator — 16:9, 4:5 & Resize Dimensions | ToolNova</title>
+<meta name="description" content="Free aspect ratio calculator: enter width and height to get the simplified ratio (16:9, 4:5…), then find the matching height or width for any resize. No sign-up.">
+<link rel="canonical" href="https://trytoolnova.com/aspect-ratio-calculator/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Aspect Ratio Calculator — ToolNova", "url": "https://trytoolnova.com/aspect-ratio-calculator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript. Requires HTML5.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free aspect ratio calculator: enter width and height to get the simplified ratio (16:9, 4:5…), then find the matching height or width for any resize. No sign-up."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://trytoolnova.com/"}, {"@type": "ListItem", "position": 2, "name": "Aspect Ratio Calculator", "item": "https://trytoolnova.com/aspect-ratio-calculator/"}]}</script>
+<meta name="google-adsense-account" content="ca-pub-6536173144627720">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6536173144627720" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <p class="crumb"><a href="../">Home</a> › Aspect Ratio Calculator</p>
+  <div class="pagehead"><h1>Aspect Ratio Calculator</h1><p class="lead">Enter a width and height to get the simplified ratio — then type a new width or height and get the matching dimension that keeps the shape exact. Video frames, photos, thumbnails, embeds.</p></div>
+  <div class="toolbox">
+    <div class="row">
+      <div><label for="wInput">Width (px)</label><input type="number" id="wInput" value="1920" min="1" step="any"></div>
+      <div><label for="hInput">Height (px)</label><input type="number" id="hInput" value="1080" min="1" step="any"></div>
+    </div>
+    <div class="tchips" style="margin-top:14px">
+      <button class="tchip preset" data-w="1920" data-h="1080">1920×1080 video</button>
+      <button class="tchip preset" data-w="1080" data-h="1350">1080×1350 portrait post</button>
+      <button class="tchip preset" data-w="1080" data-h="1920">1080×1920 story</button>
+      <button class="tchip preset" data-w="1600" data-h="1200">1600×1200 photo</button>
+      <button class="tchip preset" data-w="1200" data-h="628">1200×628 link preview</button>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <div><label for="newW">New width → matching height</label><input type="number" id="newW" value="1280" min="1" step="any"></div>
+      <div><label for="newH">New height → matching width</label><input type="number" id="newH" value="720" min="1" step="any"></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="rRatio">16:9</b><span>Simplified ratio</span></div>
+      <div class="stat"><b id="rDecimal">1.7778</b><span>Width ÷ height</span></div>
+      <div class="stat"><b id="rMatchH">720</b><span>Height for new width</span></div>
+      <div class="stat"><b id="rMatchW">1280</b><span>Width for new height</span></div>
+    </div>
+    <p class="result" id="formula"></p>
+  </div>
+  <section class="block">
+    <h2>What an Aspect Ratio Actually Is</h2>
+<p>An aspect ratio is the shape of a rectangle with the size divided out: width and height reduced by their greatest common divisor. <strong>1920 × 1080</strong> divides by 120 on both sides to give <strong>16:9</strong> — the same shape as 1280 × 720 or 640 × 360, which is why all three fill a TV screen with no bars and no stretching. The decimal beside it, width ÷ height, is the same fact as a single number: 16 ÷ 9 = <strong>1.7778</strong>. Anything above 1 is landscape, below 1 is portrait, exactly 1 is square.</p>
+<div class="example"><p><strong>Matching height = new width × (original height ÷ original width)</strong></p>
+<p>Resizing 1920 × 1080 down to 1280 wide: 1280 × (1080 ÷ 1920) = 1280 × 0.5625 = <strong>720</strong>. The two resize boxes above run this in both directions with your numbers.</p></div>
+    <h2>Worked Examples</h2>
+<ul>
+<li><strong>Portrait post, 1080 × 1350:</strong> both divide by 270 → <strong>4:5</strong>, decimal 0.8. This is the tallest shape most feeds show without cropping, which is why it earns more screen than a square.</li>
+<li><strong>Classic photo, 1600 × 1200:</strong> divides by 400 → <strong>4:3</strong>. Older phone and compact-camera photos are 4:3; putting one in a 16:9 frame means cropping top and bottom or accepting side bars.</li>
+<li><strong>Link preview, 1200 × 628:</strong> the greatest common divisor is only 4, giving <strong>300:157</strong> — a ratio nobody would choose on purpose. It exists because the size was picked in pixels first. The calculator shows the honest reduction instead of pretending it is a neat ratio.</li>
+<li><strong>Resizing up:</strong> a 4:5 image that must be 800 px wide needs height 800 × (5 ÷ 4) = <strong>1000 px</strong>. Type 1080 × 1350 above, set new width 800, and the matching height reads 1000.</li>
+</ul>
+    <h2>Ratios You Will Meet Constantly</h2>
+<ul>
+<li><strong>16:9</strong> — video, TVs, presentations (1920 × 1080, 1280 × 720).</li>
+<li><strong>9:16</strong> — stories and vertical video (1080 × 1920), exactly 16:9 turned sideways.</li>
+<li><strong>4:5</strong> — portrait feed posts (1080 × 1350). <strong>1:1</strong> — square posts (1080 × 1080).</li>
+<li><strong>3:2</strong> — most camera sensors (6000 × 4000). <strong>21:9</strong> — ultrawide monitors and cinema crops.</li>
+</ul>
+    <h2>Common Mix-Ups</h2>
+<ul>
+<li><strong>Ratio is not resolution.</strong> 640 × 360 and 3840 × 2160 are both 16:9; one is blurry on a TV and the other is not. Match the ratio to avoid distortion, then pick enough pixels for the screen.</li>
+<li><strong>Rounding breaks exactness by a pixel.</strong> A matching height of 719.6 must become 720 actual pixels — a 0.4-pixel error nobody can see, but it means chained resizes should always start from the original dimensions.</li>
+<li><strong>Width:height order matters.</strong> 4:5 and 5:4 are different shapes (portrait vs landscape). If a platform asks for 4:5 and you upload 5:4, it will crop or pad.</li>
+</ul>
+  </section>
+  <section class="block">
+    <h2>Frequently Asked Questions</h2>
+<div class="faq"><h3>How do I calculate an aspect ratio?</h3><p>Divide width and height by their greatest common divisor. 1920 and 1080 share 120, giving 16:9. Enter any dimensions above and the simplified ratio and decimal appear instantly.</p></div>
+<div class="faq"><h3>What height matches a 1280 width at 16:9?</h3><p>720. The formula is new width × (9 ÷ 16) = 1280 × 0.5625 = 720 — the familiar 1280 × 720 HD frame.</p></div>
+<div class="faq"><h3>What is the aspect ratio of 1080 × 1350?</h3><p>4:5. Both numbers divide by 270. It is the standard portrait-post shape, with a decimal value of 0.8.</p></div>
+<div class="faq"><h3>How do I resize an image without stretching it?</h3><p>Keep the ratio fixed and calculate the other side: matching height = new width × (original height ÷ original width). The resize boxes above do this in both directions so faces and circles stay undistorted.</p></div>
+<div class="faq"><h3>Why does 1200 × 628 give an ugly ratio?</h3><p>Because that size was chosen in pixels, not as a ratio: 1200 and 628 share only a factor of 4, so the true reduction is 300:157 (about 1.91:1). The decimal, 1.9108, is the useful form for such sizes.</p></div>
+<div class="faq"><h3>Is 9:16 the same as 16:9?</h3><p>No — it is 16:9 rotated. 16:9 is landscape (1920 × 1080); 9:16 is portrait (1080 × 1920), the story and vertical-video shape. Swapping them means heavy cropping.</p></div>
+<div class="faq"><h3>Is anything uploaded or stored?</h3><p>No. The calculation happens entirely in your browser; no image is involved at all, just the numbers you type.</p></div>
+    <h2>Related Tools</h2>
+    <div class="related"><a href="../image-compressor/">Image Compressor</a><a href="../jpg-to-png/">JPG to PNG Converter</a><a href="../unit-converter/">Unit Converter</a><a href="../percentage-calculator/">Percentage Calculator</a><a href="../inches-to-cm-converter/">Inches to Cm Converter</a><a href="../color-converter/">Color Converter</a></div>
+  </section>
+</div>
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><h4>⚡ ToolNova</h4><p style="color:var(--muted);font-size:.92rem;max-width:260px">Free online tools for everyday tasks. Fast, private and no sign-up required.</p></div>
+    <div><h4>Popular Tools</h4><a href="../word-counter/">Word Counter</a><a href="../password-generator/">Password Generator</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../emi-calculator/">EMI Calculator</a></div>
+    <div><h4>Guides</h4><a href="../guides/strong-password-you-can-remember/">Strong Passwords You Can Remember</a><a href="../guides/bmi-explained/">BMI Explained</a><a href="../guides/compress-images-without-losing-quality/">Compress Images Without Losing Quality</a><a href="../guides/how-to-remove-duplicate-lines-in-excel/">How to Remove Duplicates in Excel</a></div>
+    <div><h4>Site</h4><a href="../about/">About Us</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Service</a><a href="../disclaimer/">Disclaimer</a></div>
+  </div>
+  <p class="copy">© 2026 ToolNova. All rights reserved.</p>
+</div></footer>
+<script>
+function copyOut(id,msgId,okText,emptyText){var o=document.getElementById(id),m=document.getElementById(msgId);if(!o.value){m.innerHTML='<span class="err">'+emptyText+'</span>';return;}function done(){m.innerHTML='<span class="ok">'+okText+'</span>';}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(o.value).then(done,function(){o.select();document.execCommand('copy');done();});}else{o.select();document.execCommand('copy');done();}}
+var wIn=document.getElementById('wInput'),hIn=document.getElementById('hInput'),nwIn=document.getElementById('newW'),nhIn=document.getElementById('newH');
+function gcd(a,b){a=Math.abs(Math.round(a));b=Math.abs(Math.round(b));while(b){var t=a%b;a=b;b=t;}return a||1;}
+function fmt(n){var r=Math.round(n*100)/100;return String(r);}
+function calc(){
+ var w=parseFloat(wIn.value),h=parseFloat(hIn.value);
+ if(!isFinite(w)||!isFinite(h)||w<=0||h<=0){document.getElementById('formula').innerHTML='<span class="err">Enter a width and height above zero.</span>';return;}
+ var g=gcd(w,h),rw=Math.round(w)/g,rh=Math.round(h)/g;
+ var exact=(Math.abs(w-Math.round(w))<1e-9&&Math.abs(h-Math.round(h))<1e-9);
+ document.getElementById('rRatio').textContent=exact?(rw+':'+rh):fmt(w/h)+':1';
+ document.getElementById('rDecimal').textContent=(Math.round(w/h*10000)/10000).toString();
+ var nw=parseFloat(nwIn.value),nh=parseFloat(nhIn.value);
+ var mh=isFinite(nw)&&nw>0?nw*h/w:NaN, mw=isFinite(nh)&&nh>0?nh*w/h:NaN;
+ document.getElementById('rMatchH').textContent=isFinite(mh)?fmt(mh):'—';
+ document.getElementById('rMatchW').textContent=isFinite(mw)?fmt(mw):'—';
+ document.getElementById('formula').innerHTML='<span class="ok">'+fmt(w)+' × '+fmt(h)+' → '+(exact?rw+':'+rh:fmt(w/h)+':1')+(isFinite(mh)?' &nbsp;·&nbsp; '+fmt(nw)+' wide → '+fmt(mh)+' tall':'')+(isFinite(mw)?' &nbsp;·&nbsp; '+fmt(nh)+' tall → '+fmt(mw)+' wide':'')+'</span>';
+}
+[wIn,hIn,nwIn,nhIn].forEach(function(el){el.addEventListener('input',calc);});
+Array.prototype.forEach.call(document.querySelectorAll('.preset'),function(b){
+ b.addEventListener('click',function(){wIn.value=b.getAttribute('data-w');hIn.value=b.getAttribute('data-h');calc();});});
+calc();
+
+</script>
+</body>
+</html>
