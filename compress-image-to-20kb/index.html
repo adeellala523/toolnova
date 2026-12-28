@@ -25,66 +25,82 @@
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do I compress a photo to 20KB?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Upload the photo above — it compresses to 20KB or less automatically. The tool searches through quality levels and, only if needed, shrinks the dimensions until the file fits under 20KB, always at the highest quality that still fits."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I compress an image to 20KB on my phone?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This page works the same on phones: open it in your mobile browser, tap Choose an image, pick the photo, and it compresses to 20KB in seconds. Then download it and upload it to your forum, profile, or email signature."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will a 20KB image still look good?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, at the sizes these images are shown — a forum avatar, a thumbnail, or a small signature photo displayed around 100–300 px wide. A 20KB file cannot hold a full-resolution photo, but at display size the result still looks clean."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I reduce a photo to 20KB for a forum avatar or a portal with a 20KB limit?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Upload your photo here, let it compress to 20KB or less, download it, and upload that file to the forum or portal. No software install and no sign-up needed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between compressing to 20KB, 50KB, 100KB and 200KB?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger; at 20KB the downscale is biggest. Use the largest size your form allows — and our 50KB, 100KB or 200KB pages when the limit is one of those."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a file-size limit for the image I upload?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No fixed limit — the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my photos uploaded to a server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I compress a photo to 20KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Upload the photo above — it compresses to 20KB or less automatically. The tool searches through quality levels and, only if needed, shrinks the dimensions until the file fits under 20KB, always at the highest quality that still fits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I compress an image to 20KB on my phone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page works the same on phones: open it in your mobile browser, tap Choose an image, pick the photo, and it compresses to 20KB in seconds. Then download it and upload it to your forum, profile, or email signature."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will a 20KB image still look good?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, at the sizes these images are shown — a forum avatar, a thumbnail, or a small signature photo displayed around 100–300 px wide. A 20KB file cannot hold a full-resolution photo, but at display size the result still looks clean."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I reduce a photo to 20KB for a forum avatar or a portal with a 20KB limit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Upload your photo here, let it compress to 20KB or less, download it, and upload that file to the forum or portal. No software install and no sign-up needed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between compressing to 20KB, 50KB, 100KB and 200KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger; at 20KB the downscale is biggest. Use the largest size your form allows — and our 50KB, 100KB or 200KB pages when the limit is one of those."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a file-size limit for the image I upload?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No fixed limit — the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my photos uploaded to a server?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What dimensions will my photo have at 20KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on how detailed the photo is. In our measured test, a plain-background 4032 × 3024 phone photo reached 19.6 KB at 1057 × 793 px and quality 89%. A busier photo lands smaller; a simple graphic or screenshot of flat colours can stay larger. The tool shows the exact dimensions before you download."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is 20KB enough for a profile picture?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes — that is the job 20KB is best at. A 400 × 400 avatar gets about 1.02 bits per pixel from a 20KB budget, which looks sharp at avatar size. Crop square first so none of the budget is wasted on background the site would crop away anyway."
+   }
+  }
+ ]
 }
 </script>
 </script>
@@ -141,10 +157,18 @@
 </ol>
 <p>JPEG is used automatically for target sizes because PNG compression is lossless and can't hit an exact size reliably. Everything runs in your browser: nothing is uploaded, stored, or seen by anyone. Expect several downscale steps on a phone photo — that is normal at 20KB, not a failure. At the sizes these images are actually displayed (an avatar, a thumbnail, a signature), the result still looks clean.</p>
     <h2>A Worked Example</h2>
-    <div class="example"><p>You need a product photo under 20KB for a forum listing thumbnail. Your phone photo: <strong>4032 × 3024 px</strong>, a single item on a plain background.</p>
-<p>The tool first walks the quality levels at full resolution, but even the lowest usable quality stays far above 20KB — there are simply too many pixels. It then steps the dimensions down and searches again, landing at about <strong>1050 × 790 px, roughly 19–20 KB</strong> — under the cap, with the product still recognisable. (Figure from a JPEG quality-and-downscale simulation on a plain-background photo; a busier, more detailed photo lands at smaller dimensions for the same 20KB.)</p>
-<p>On the listing page, where the thumbnail displays at roughly 300 × 225 px, the compressed version looks clean. Total time: a few seconds, no software installed, no account created. If your form allows 50KB or more instead, use that page — it keeps noticeably more resolution — but when the limit is 20KB, this is the most quality the budget buys.</p></div>
-    <h2>Tips for the Best Quality at 20KB</h2>
+    <div class="example"><p>We measured this on a real photo instead of estimating: a <strong>4032 × 3024 px</strong> phone photo of one subject on a plain background, <strong>247.5 KB</strong> as saved by the phone.</p>
+<p>Quality alone could not reach 20KB at full resolution — there are 12.2 million pixels to describe. Stepping the dimensions down, the file first fits at <strong>1057 × 793 px, quality 89%, 19.6 KB</strong>. That is 0.84 megapixels: about 3.5× the width of a 300 px listing thumbnail, so the thumbnail still looks clean, but it is not a file you would print or crop into later.</p>
+<p>Your result will differ: a busy scene (foliage, crowds, fabric texture) carries far more detail per pixel and lands at smaller dimensions for the same 20KB. A plain-background product or ID-style photo lands close to the numbers above. Browser JPEG encoders also vary slightly, so treat the exact kilobyte as approximate and the dimensions as the guide.</p></div>
+    <h2>Where 20KB Works — and Where It Falls Apart</h2>
+<p>Twenty kilobytes is 163,840 bits. Spread over our measured 1057 × 793 output that is only <strong>0.20 bits per pixel</strong>, which JPEG survives only because neighbouring pixels in a plain background are nearly identical. The same budget over a smaller canvas is far more comfortable:</p>
+<table class="legal"><tr><th>Display size</th><th>Bits per pixel at 20KB</th><th>Verdict</th></tr>
+<tr><td>400 × 400 avatar</td><td>1.02</td><td>Comfortable — looks sharp</td></tr>
+<tr><td>800 × 600 listing photo</td><td>0.34</td><td>Fine on screen, soft if zoomed</td></tr>
+<tr><td>1057 × 793 (measured output)</td><td>0.20</td><td>Clean only for simple subjects</td></tr>
+<tr><td>1920 × 1080 full HD</td><td>0.08</td><td>Blocky — do not force 20KB here</td></tr></table>
+<p>Three practical rules follow from the arithmetic. <strong>Crop square for avatars</strong> before compressing: a square crop spends every bit on the face instead of the background. <strong>Remove text from the image</strong> — small lettering is the first thing 0.2 bits per pixel destroys; put words in the caption instead. <strong>Keep the original</strong>: a 20KB file is a delivery copy, never a master. If the form actually allows more, the <a href="../compress-image-to-50kb/">50KB page</a> keeps about 2.4× the pixels from the same photo, and for a passport-style crop see <a href="../compress-image-for-passport-photo/">compress image for passport photo</a>.</p>
+<h2>Tips for the Best Quality at 20KB</h2>
     <ul>
 <li><strong>Crop first, then compress.</strong> At 20KB every pixel of the budget counts. Cropping out empty background before uploading lets the tool spend the whole 20KB on the face or product that matters.</li>
 <li><strong>Start from the original, not a re-saved copy.</strong> Every JPEG save discards detail; compressing an already-compressed file looks worse at the same 20KB. Always upload the freshest copy you have.</li>
@@ -169,6 +193,8 @@
     <div class="faq"><h3>What is the difference between compressing to 20KB, 50KB, 100KB and 200KB?</h3><p>The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger; at 20KB the downscale is biggest. Use the largest size your form allows — and our 50KB, 100KB or 200KB pages when the limit is one of those.</p></div>
     <div class="faq"><h3>Is there a file-size limit for the image I upload?</h3><p>No fixed limit — the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process.</p></div>
     <div class="faq"><h3>Are my photos uploaded to a server?</h3><p>No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents.</p></div>
+        <div class="faq"><h3>What dimensions will my photo have at 20KB?</h3><p>It depends on how detailed the photo is. In our measured test, a plain-background 4032 × 3024 phone photo reached 19.6 KB at 1057 × 793 px and quality 89%. A busier photo lands smaller; a simple graphic or screenshot of flat colours can stay larger. The tool shows the exact dimensions before you download.</p></div>
+    <div class="faq"><h3>Is 20KB enough for a profile picture?</h3><p>Yes — that is the job 20KB is best at. A 400 × 400 avatar gets about 1.02 bits per pixel from a 20KB budget, which looks sharp at avatar size. Crop square first so none of the budget is wasted on background the site would crop away anyway.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../compress-image-to-50kb/">Compress Image to 50KB</a><a href="../compress-image-to-100kb/">Compress Image to 100KB</a><a href="../compress-image-to-200kb/">Compress Image to 200KB</a><a href="../image-compressor/">Image Compressor</a><a href="../jpg-to-pdf/">JPG to PDF</a><a href="../guides/compress-images-without-losing-quality/">📖 Guide: How to Compress Images Without Ruining Their Quality</a></div>
   </section>

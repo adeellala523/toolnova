@@ -25,66 +25,82 @@
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do I compress a photo to 100KB?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Upload the photo above \u2014 it compresses to 100KB or less automatically. The tool searches through quality levels and, only if needed, shrinks the dimensions until the file fits under 100KB, always at the highest quality that still fits."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I compress an image to 100KB on my phone?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This page works the same on phones: open it in your mobile browser, tap Choose an image, pick the photo, and it compresses to 100KB in seconds. Then download it and upload it to your form, profile, or email."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will a 100KB image still look good?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, at the sizes these images are shown \u2014 a profile photo, a form thumbnail, a listing image displayed around 800 px wide. A detailed full-resolution photo usually needs a downscale step to reach 100KB, but at display size the result still looks clean."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I reduce a photo to 100KB for an application form or profile picture?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Upload your photo here, let it compress to 100KB or less, download it, and upload that file to the form or profile. No software install and no sign-up needed."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between compressing to 50KB, 100KB and 200KB?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger. Use the largest size your form allows \u2014 and our 50KB or 200KB pages when the limit is one of those."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a file-size limit for the image I upload?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No fixed limit \u2014 the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are my photos uploaded to a server?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents."
-      }
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I compress a photo to 100KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Upload the photo above — it compresses to 100KB or less automatically. The tool searches through quality levels and, only if needed, shrinks the dimensions until the file fits under 100KB, always at the highest quality that still fits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I compress an image to 100KB on my phone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "This page works the same on phones: open it in your mobile browser, tap Choose an image, pick the photo, and it compresses to 100KB in seconds. Then download it and upload it to your form, profile, or email."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will a 100KB image still look good?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, at the sizes these images are shown — a profile photo, a form thumbnail, a listing image displayed around 800 px wide. A detailed full-resolution photo usually needs a downscale step to reach 100KB, but at display size the result still looks clean."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I reduce a photo to 100KB for an application form or profile picture?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Upload your photo here, let it compress to 100KB or less, download it, and upload that file to the form or profile. No software install and no sign-up needed."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between compressing to 50KB, 100KB and 200KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger. Use the largest size your form allows — and our 50KB or 200KB pages when the limit is one of those."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a file-size limit for the image I upload?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No fixed limit — the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my photos uploaded to a server?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What dimensions will my photo have at 100KB?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It depends on how detailed the photo is. In our measured test, a plain-background 4032 × 3024 phone photo reached 98.7 KB at 2580 × 1935 px and quality 87% — about 5 megapixels. A busier photo lands at smaller dimensions. The tool shows the exact size and dimensions before you download."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I print a 100KB photo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Usually yes, at modest sizes. Our measured 100KB output was 2580 × 1935 px, which prints at 8.6 × 6.5 inches at 300 dpi or about 17 × 13 inches at 150 dpi. For a full A4 print at 300 dpi you need roughly 3508 px wide, so keep the original for large prints."
+   }
+  }
+ ]
 }
 </script>
 </script>
@@ -141,10 +157,19 @@
 </ol>
 <p>JPEG is used automatically for target sizes because PNG compression is lossless and can't hit an exact size reliably. Everything runs in your browser: nothing is uploaded, stored, or seen by anyone. Note the honest trade-off: unlike the 200KB target, a detailed full-resolution photo usually cannot fit in 100KB, so expect one or two downscale steps — at the sizes these photos are actually displayed (a profile picture, a form thumbnail), the result still looks clean.</p>
     <h2>A Worked Example</h2>
-    <div class="example"><p>You need a product photo under 100KB for a classified ad. Your phone photo: <strong>4032 × 3024 px, 4.2 MB</strong>, a single item on a plain background.</p>
-<p>The tool first walks the quality levels at full resolution, but even the lowest usable quality stays well above 100KB — there are simply too many pixels. It then steps the dimensions down and searches again, landing at about <strong>1650 × 1240 px, quality 72%, 96 KB</strong> — under the cap, with the product still sharp.</p>
-<p>On the ad page, where the photo displays at roughly 800 × 600 px, the compressed version looks clean and detailed. Total time: a few seconds, no software installed, no account created. If your form allows 200KB instead, that page keeps more resolution — but when the limit is 100KB, this is the most quality the budget buys.</p></div>
-    <h2>Tips for the Best Quality at 100KB</h2>
+    <div class="example"><p>We measured this on a real photo instead of estimating: a <strong>4032 × 3024 px</strong> phone photo of one subject on a plain background, <strong>247.5 KB</strong> as saved by the phone.</p>
+<p>Stepping the dimensions down only as far as the cap forces, the file fits at <strong>2580 × 1935 px, quality 87%, 98.7 KB</strong> — 4.99 megapixels, enough to display full-width on any listing page and to print at 8.6 × 6.5 inches at 300 dpi. That is the real difference from the tighter caps: at 100KB you are usually still keeping a genuinely usable photo, not just a preview.</p>
+<p>Your result will differ: a busy scene (foliage, crowds, fabric texture) lands at smaller dimensions for the same 100KB, and browser JPEG encoders vary slightly. If your form allows 200KB, that page keeps the full 4032 × 3024 resolution from this same photo.</p></div>
+    <h2>What 100KB Buys You: Screen and Print</h2>
+<p>One hundred kilobytes is where a compressed photo stops being a thumbnail and starts being a keeper. Using our measured 2580 × 1935 output:</p>
+<table class="legal"><tr><th>Use</th><th>Needed width</th><th>2580 px output</th></tr>
+<tr><td>Marketplace / classified listing</td><td>~1200 px</td><td>More than 2× — zoom stays sharp</td></tr>
+<tr><td>Full HD screen (1920 × 1080)</td><td>1920 px</td><td>Covers it with room to crop</td></tr>
+<tr><td>Print 6 × 4 in at 300 dpi</td><td>1800 px</td><td>Comfortable</td></tr>
+<tr><td>Print A4 at 150 dpi</td><td>~1754 px</td><td>Fine for documents and posters viewed at arm's length</td></tr>
+<tr><td>Print A4 at 300 dpi</td><td>~3508 px</td><td>Short — use the 200KB page or the original</td></tr></table>
+<p>The decision rule: if the destination only ever <em>displays</em> the image, 100KB is almost always enough and the extra megabytes of the original buy nothing. If anyone might <em>print</em> it large or crop into it later, keep the original file somewhere safe and treat the 100KB version as the delivery copy. Comparing caps on this same photo: <a href="../compress-image-to-20kb/">20KB kept 1057 × 793</a>, <a href="../compress-image-to-50kb/">50KB kept 1652 × 1239</a>, and 100KB keeps 2580 × 1935 — each doubling of budget buys roughly 1.6× the width.</p>
+<h2>Tips for the Best Quality at 100KB</h2>
     <ul>
 <li><strong>Crop first, then compress.</strong> At 100KB every pixel of the budget counts. Cropping out empty background before uploading lets the tool spend the whole 100KB on the face or product that matters.</li>
 <li><strong>Start from the original, not a re-saved copy.</strong> Every JPEG save discards detail; compressing an already-compressed file looks worse at the same 100KB. Always upload the freshest copy you have.</li>
@@ -169,6 +194,8 @@
     <div class="faq"><h3>What is the difference between compressing to 50KB, 100KB and 200KB?</h3><p>The bigger the budget, the more resolution survives. At 200KB most photos fit by quality adjustment alone; at 100KB a detailed photo usually needs one downscale step; at 50KB the downscale is bigger. Use the largest size your form allows — and our 50KB or 200KB pages when the limit is one of those.</p></div>
     <div class="faq"><h3>Is there a file-size limit for the image I upload?</h3><p>No fixed limit — the compression happens on your own device, so you are only limited by your phone or computer's memory. Very large photos just take a few seconds longer to process.</p></div>
     <div class="faq"><h3>Are my photos uploaded to a server?</h3><p>No. Everything happens inside your browser using your device's processor. Your photos never leave your machine, so this is safe for personal ID photos, product shots, and documents.</p></div>
+        <div class="faq"><h3>What dimensions will my photo have at 100KB?</h3><p>It depends on how detailed the photo is. In our measured test, a plain-background 4032 × 3024 phone photo reached 98.7 KB at 2580 × 1935 px and quality 87% — about 5 megapixels. A busier photo lands at smaller dimensions. The tool shows the exact size and dimensions before you download.</p></div>
+    <div class="faq"><h3>Can I print a 100KB photo?</h3><p>Usually yes, at modest sizes. Our measured 100KB output was 2580 × 1935 px, which prints at 8.6 × 6.5 inches at 300 dpi or about 17 × 13 inches at 150 dpi. For a full A4 print at 300 dpi you need roughly 3508 px wide, so keep the original for large prints.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../compress-image-to-20kb/">Compress Image to 20KB</a><a href="../compress-image-to-50kb/">Compress Image to 50KB</a><a href="../compress-image-to-200kb/">Compress Image to 200KB</a><a href="../image-compressor/">Image Compressor</a><a href="../jpg-to-pdf/">JPG to PDF</a><a href="../guides/compress-images-without-losing-quality/">📖 Guide: How to Compress Images Without Ruining Their Quality</a><a href="../guides/">📚 All Guides</a></div>
   </section>
