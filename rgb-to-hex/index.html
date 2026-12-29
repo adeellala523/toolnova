@@ -62,6 +62,16 @@
 "@type": "Question",
 "name": "Is my color data uploaded or stored anywhere?",
 "acceptedAnswer": {"@type": "Answer","text": "No. The conversion happens entirely in your browser and nothing you type leaves your device. You can convert brand colors or unreleased palette codes here without anything being sent or saved anywhere."}
+},
+{
+"@type": "Question",
+"name": "How do I convert percentage RGB like rgb(100%, 34%, 20%) to HEX?",
+"acceptedAnswer": {"@type": "Answer","text": "First turn each percentage into a 0-255 number with round(percent x 255 / 100): 100% is 255, 34% is 87 and 20% is 51. Then convert each number to two hex digits: 255=FF, 87=57, 51=33, giving #FF5733. The converter above accepts the 0-255 numbers directly."}
+},
+{
+"@type": "Question",
+"name": "Why is rgb(50%, 50%, 50%) equal to #808080 and not #7F7F7F?",
+"acceptedAnswer": {"@type": "Answer","text": "Because 50% of 255 is 127.5, and channel values must be whole numbers, so it rounds up to 128. 128 in hex is 80, hence #808080. 127 (#7F7F7F) is 49.8%, slightly darker than true half."}
 }
 ]
 }
@@ -166,6 +176,20 @@
   </section>
 
   <section class="block">
+    <h2>Percentage RGB vs 0–255 RGB: Why 50% Becomes 128</h2>
+    <p>CSS accepts RGB two ways: <code>rgb(255, 87, 51)</code> with numbers from 0 to 255, and <code>rgb(100%, 34%, 20%)</code> with percentages. They look interchangeable, but the percentage form has to be rounded onto the 0–255 scale before it can become hex, and that rounding is where colors quietly shift by one step. The conversion is <strong>value = round(percent × 255 ÷ 100)</strong>. Worked through for the common stops:</p>
+    <table>
+      <tr><th>Percentage</th><th>× 255 ÷ 100</th><th>Rounds to</th><th>In hex</th><th>Percentage</th><th>Rounds to</th><th>In hex</th></tr>
+      <tr><td>0%</td><td>0</td><td>0</td><td>00</td><td>50%</td><td>128</td><td>80</td></tr>
+      <tr><td>10%</td><td>25.5</td><td>26</td><td>1A</td><td>67%</td><td>171</td><td>AB</td></tr>
+      <tr><td>25%</td><td>63.75</td><td>64</td><td>40</td><td>75%</td><td>191</td><td>BF</td></tr>
+      <tr><td>33%</td><td>84.15</td><td>84</td><td>54</td><td>90%</td><td>230</td><td>E6</td></tr>
+      <tr><td>100%</td><td>255</td><td>255</td><td>FF</td><td></td><td></td><td></td></tr>
+    </table>
+    <p>So <code>rgb(50%, 50%, 50%)</code> is not #7F7F7F (127) as many people guess — 50% of 255 is 127.5, which rounds up to 128, giving <strong>#808080</strong>, the named color "gray". The same trap works in reverse: #808080 back to percentages is 50.2%, not 50%. If a brand guideline gives you percentages and a developer asks for hex, convert with the formula above rather than halving 255 in your head. Modern CSS also allows the space-separated form <code>rgb(255 87 51 / 0.5)</code>; the numbers convert to hex exactly as the comma form does. To go from a hex code back to numbers, use the <a href="/hex-to-rgb/">HEX to RGB converter</a>; for hue-based editing of the same color, see <a href="/rgb-to-hsl/">RGB to HSL</a>.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert RGB to HEX?</h3><p>Convert each RGB number (0–255) to a two-digit hexadecimal number, then join the three pairs with a # in front. For example, rgb(255, 87, 51) becomes #FF5733, because 255 is FF, 87 is 57 and 51 is 33 in hex. The converter above does this instantly for any RGB values you type in.</p></div>
     <div class="faq"><h3>What is the HEX code for rgb(14, 124, 134)?</h3><p>#0E7C86. The three channels convert as 14 → 0E, 124 → 7C and 134 → 86, giving the deep teal used across this site. Type 14, 124, 134 into the converter above to see it with its RGBA and HSL values and a live swatch.</p></div>
@@ -174,6 +198,8 @@
     <div class="faq"><h3>Why would I need HEX when I already have the RGB values?</h3><p>Because HEX is the shorthand almost every design tool and style guide uses. Brand guides list #0E7C86, not rgb(14, 124, 134); color pickers, CSS variables and design files all accept hex directly, and it is shorter to store and share. RGB is the form you need for transparency (rgba), hex is the form you keep in the style guide.</p></div>
     <div class="faq"><h3>Can I convert RGBA (with transparency) to HEX?</h3><p>Yes, with 8-digit hex: convert the alpha value the same way as a color channel, 0 to 1 becoming 00 to FF. rgba(14, 124, 134, 0.5) is #0E7C8680, because 0.5 × 255 rounds to 128, which is 80 in hex. Modern browsers accept 8-digit hex in CSS, but older ones do not — rgba() is still the safer choice for transparency.</p></div>
     <div class="faq"><h3>Is my color data uploaded or stored anywhere?</h3><p>No. The conversion happens entirely in your browser and nothing you type leaves your device. You can convert brand colors or unreleased palette codes here without anything being sent or saved anywhere.</p></div>
+    <div class="faq"><h3>How do I convert percentage RGB like rgb(100%, 34%, 20%) to HEX?</h3><p>First turn each percentage into a 0-255 number with round(percent x 255 / 100): 100% is 255, 34% is 87 and 20% is 51. Then convert each number to two hex digits: 255=FF, 87=57, 51=33, giving #FF5733. The converter above accepts the 0-255 numbers directly.</p></div>
+    <div class="faq"><h3>Why is rgb(50%, 50%, 50%) equal to #808080 and not #7F7F7F?</h3><p>Because 50% of 255 is 127.5, and channel values must be whole numbers, so it rounds up to 128. 128 in hex is 80, hence #808080. 127 (#7F7F7F) is 49.8%, slightly darker than true half.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../color-converter/">Color Converter</a><a href="../hex-to-rgb/">HEX to RGB Converter</a><a href="../rgb-to-hsl/">RGB to HSL Converter</a><a href="../image-compressor/">Image Compressor</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a></div>
   </section>

@@ -67,6 +67,16 @@
 "@type": "Question",
 "name": "What are the RGB values of black and white?",
 "acceptedAnswer": {"@type": "Answer","text": "White is #FFFFFF, which is rgb(255, 255, 255) \u2014 full red, green and blue light at once. Black is #000000, which is rgb(0, 0, 0) \u2014 no light in any channel. Every other color sits between those two extremes."}
+},
+{
+"@type": "Question",
+"name": "What does the last pair in an 8-digit hex code mean?",
+"acceptedAnswer": {"@type": "Answer","text": "It is the alpha (opacity) channel. In #FF573380 the pairs are FF=255 red, 57=87 green, 33=51 blue and 80=128 alpha; 128 divided by 255 is 50.2% opacity, so the CSS equivalent is rgba(255, 87, 51, 0.502). 00 is fully transparent and FF is fully solid."}
+},
+{
+"@type": "Question",
+"name": "Is there a hex alpha value for exactly 50% opacity?",
+"acceptedAnswer": {"@type": "Answer","text": "No. Alpha runs 0-255, and half of 255 is 127.5, which is not a whole number. The closest pairs are 7F (127, 49.8%) and 80 (128, 50.2%). Exact round opacities exist only at multiples of 51: 33=20%, 66=40%, 99=60% and CC=80%."}
 }
 ]
 }
@@ -162,6 +172,21 @@
   </section>
 
   <section class="block">
+    <h2>8-Digit HEX and Transparency: The Alpha Pair Explained</h2>
+    <p>A normal hex code has three pairs (red, green, blue). An 8-digit code adds a fourth pair at the end for <strong>alpha</strong> — how opaque the color is. The alpha pair converts exactly like the others: <code>#FF573380</code> is rgb(255, 87, 51) at alpha 0x80 = 128, and 128 ÷ 255 = <strong>50.2% opaque</strong>, written in CSS as <code>rgba(255, 87, 51, 0.502)</code>. Note it is 50.2%, not exactly 50% — there is no hex pair for exactly half, because 255 is odd. The table below is computed pair by pair (alpha ÷ 255), so you can read any opacity straight off it:</p>
+    <table>
+      <tr><th>Alpha pair</th><th>Decimal</th><th>Opacity</th><th>Alpha pair</th><th>Decimal</th><th>Opacity</th></tr>
+      <tr><td>00</td><td>0</td><td>0% (invisible)</td><td>80</td><td>128</td><td>50.2%</td></tr>
+      <tr><td>0D</td><td>13</td><td>5.1%</td><td>99</td><td>153</td><td>60.0%</td></tr>
+      <tr><td>1A</td><td>26</td><td>10.2%</td><td>B3</td><td>179</td><td>70.2%</td></tr>
+      <tr><td>33</td><td>51</td><td>20.0%</td><td>CC</td><td>204</td><td>80.0%</td></tr>
+      <tr><td>40</td><td>64</td><td>25.1%</td><td>E6</td><td>230</td><td>90.2%</td></tr>
+      <tr><td>66</td><td>102</td><td>40.0%</td><td>FF</td><td>255</td><td>100% (solid)</td></tr>
+    </table>
+    <p>Two practical consequences. First, the neat opacities are the ones where the decimal is a multiple of 51 — 33 (20%), 66 (40%), 99 (60%) and CC (80%) are exact, while 25%, 50% and 75% can only be approximated (40 = 25.1%, 80 = 50.2%, BF = 74.9%). Second, 4-digit shorthand works the same way as 3-digit: <code>#F538</code> doubles every digit to <code>#FF553388</code>, which is rgb(255, 85, 51) at 53.3% opacity. If a design tool hands you an 8-digit code and your target only accepts rgba(), convert the first three pairs with the tool above and divide the last pair by 255. Going the other way, our <a href="/rgb-to-hex/">RGB to HEX converter</a> turns plain rgb() values back into 6-digit codes, and the <a href="/color-converter/">color converter</a> shows HEX, RGB and HSL side by side.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert HEX to RGB?</h3><p>Split the hex code into three pairs of digits — one pair each for red, green and blue — and convert each pair from hexadecimal (base 16) to decimal (base 10). For example, #FF5733 splits into FF, 57 and 33, which are 255, 87 and 51 in decimal, so the RGB value is rgb(255, 87, 51). The converter above does this instantly for any code you paste in.</p></div>
     <div class="faq"><h3>What is the RGB value of #0e7c86?</h3><p>rgb(14, 124, 134). The hex pairs 0e, 7c and 86 convert to 14, 124 and 134 in decimal — a deep teal. Paste #0e7c86 into the converter above to see it with its RGBA and HSL values and a live swatch.</p></div>
@@ -171,6 +196,8 @@
     <div class="faq"><h3>How do I convert RGB back to HEX?</h3><p>Convert each RGB number (0–255) to a two-digit hexadecimal number and join them with a # in front. For example, rgb(255, 87, 51) becomes #FF5733, because 255 is FF, 87 is 57 and 51 is 33 in hex. The converter above has an RGB-to-HEX section that does this for you.</p></div>
     <div class="faq"><h3>Is my color data uploaded or stored anywhere?</h3><p>No. The conversion happens entirely in your browser and nothing you type leaves your device. You can convert brand colors or unreleased palette codes here without anything being sent or saved anywhere.</p></div>
     <div class="faq"><h3>What are the RGB values of black and white?</h3><p>White is #FFFFFF, which is rgb(255, 255, 255) — full red, green and blue light at once. Black is #000000, which is rgb(0, 0, 0) — no light in any channel. Every other color sits between those two extremes.</p></div>
+    <div class="faq"><h3>What does the last pair in an 8-digit hex code mean?</h3><p>It is the alpha (opacity) channel. In #FF573380 the pairs are FF=255 red, 57=87 green, 33=51 blue and 80=128 alpha; 128 divided by 255 is 50.2% opacity, so the CSS equivalent is rgba(255, 87, 51, 0.502). 00 is fully transparent and FF is fully solid.</p></div>
+    <div class="faq"><h3>Is there a hex alpha value for exactly 50% opacity?</h3><p>No. Alpha runs 0-255, and half of 255 is 127.5, which is not a whole number. The closest pairs are 7F (127, 49.8%) and 80 (128, 50.2%). Exact round opacities exist only at multiples of 51: 33=20%, 66=40%, 99=60% and CC=80%.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../color-converter/">Color Converter</a><a href="../image-compressor/">Image Compressor</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../base64-encoder-decoder/">Base64 Encoder / Decoder</a><a href="../case-converter/">Case Converter</a><a href="../rgb-to-hex/">RGB to HEX Converter</a></div>
   </section>
