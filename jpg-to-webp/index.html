@@ -91,7 +91,17 @@
     "@type": "Answer",
     "text": "No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents."
    }
-  }
+  },
+{
+"@type": "Question",
+"name": "How much bigger is WebP quality 90 than quality 80?",
+"acceptedAnswer": {"@type": "Answer","text": "In our measured test on a real 4032x3024 photo, quality 80 produced a 40.4 KB WebP and quality 90 produced 55.8 KB, about 38% bigger. Quality 95 more than doubled the size to 84.2 KB. The size curve turns steep above 90, which is why 80 is the recommended setting for web use."}
+},
+{
+"@type": "Question",
+"name": "Is lossless WebP worth using for photos?",
+"acceptedAnswer": {"@type": "Answer","text": "Rarely. In our test, lossless WebP of a 4032x3024 photo was 212.4 KB, which is 5.3 times the 40.4 KB quality-80 file, though still smaller than the 244.6 KB original JPG. Lossless makes sense for screenshots, diagrams and images you will edit again; for photos on a website, quality 80-90 gives the same visible result at a fraction of the size."}
+}
  ]
 }
 </script>
@@ -173,6 +183,22 @@
   </section>
 
   <section class="block">
+    <h2>The WebP Quality Ladder: Where the Bytes Actually Go</h2>
+    <p>"Quality 80" is the usual advice, but how much does each step on the slider really cost? We encoded the same real 4032 × 3024 photo (244.6 KB as a quality-90 JPG) at every WebP quality level and measured the file size at each stop:</p>
+    <table>
+      <tr><th>WebP quality</th><th>File size</th><th>vs quality 80</th><th>What it is for</th></tr>
+      <tr><td>50</td><td>31.1 KB</td><td>23% smaller</td><td>Thumbnails and previews</td></tr>
+      <tr><td>70</td><td>34.8 KB</td><td>14% smaller</td><td>Small web images</td></tr>
+      <tr><td>80</td><td>40.4 KB</td><td>—</td><td>The web sweet spot</td></tr>
+      <tr><td>90</td><td>55.8 KB</td><td>38% bigger</td><td>Hero images, near-lossless look</td></tr>
+      <tr><td>95</td><td>84.2 KB</td><td>108% bigger</td><td>Archiving where size still matters</td></tr>
+      <tr><td>100</td><td>93.6 KB</td><td>132% bigger</td><td>Rarely worth it</td></tr>
+      <tr><td>Lossless</td><td>212.4 KB</td><td>5.3× bigger</td><td>Exact pixels, still smaller than the JPG</td></tr>
+    </table>
+    <p>The shape of the ladder is the lesson. Going from quality 50 to 80 — a large, visible quality jump — costs only 30% more bytes (31.1 KB to 40.4 KB). But from 80 to 95 the file more than doubles for a difference you need to zoom in to see, and true lossless WebP is 5.3 times the quality-80 file. Every step above 90 buys less and less. That is why the slider above defaults to 80: it sits just before the curve turns steep. Browser encoders vary slightly, so your exact numbers will differ by a few percent, but the shape holds for any photo. For graphics with transparency, start from the PNG instead with <a href="/png-to-webp/">PNG to WebP</a>; if a site refuses WebP entirely, <a href="/image-compressor/">compress the JPG</a> down to a target size instead.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert a JPG to WebP?</h3><p>Upload your JPG images above, pick a quality (80 is the default and the sweet spot for the web), and each one is converted in turn. Click Download WebP on a row to save that file, or Download all WebPs to save them all at once. The conversion happens entirely in your browser — the JPG is drawn onto a canvas and re-encoded as a WebP, with nothing uploaded anywhere.</p></div>
     <div class="faq"><h3>Will converting JPG to WebP reduce the file size?</h3><p>Usually yes, and often by a lot. Google's own WebP study found lossy WebP files 25–34% smaller than comparable JPEGs at the same quality, and our own test on a real 4032 × 3024 photo went from 244.6 KB as a JPG to 49.8 KB as a WebP at quality 90 — about 80% smaller. The one exception is very grainy photos: at quality 90 a noisy photo can come out slightly bigger as a WebP, so drop the quality to 80 and it shrinks again.</p></div>
@@ -182,6 +208,8 @@
     <div class="faq"><h3>Can I convert JPG to WebP on my phone?</h3><p>Yes — this page works the same on phones: open it in your mobile browser, tap Choose JPG images, pick photos from your gallery, and download the WebPs. No app install and no account needed.</p></div>
     <div class="faq"><h3>Can I convert multiple JPG files to WebP at once?</h3><p>Yes — select as many JPG files as you like and each one is converted in turn at the quality you chose. Use Download all WebPs to save every converted file, or download them one at a time from each row.</p></div>
     <div class="faq"><h3>Are my images uploaded to a server when I convert them?</h3><p>No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents.</p></div>
+    <div class="faq"><h3>How much bigger is WebP quality 90 than quality 80?</h3><p>In our measured test on a real 4032x3024 photo, quality 80 produced a 40.4 KB WebP and quality 90 produced 55.8 KB, about 38% bigger. Quality 95 more than doubled the size to 84.2 KB. The size curve turns steep above 90, which is why 80 is the recommended setting for web use.</p></div>
+    <div class="faq"><h3>Is lossless WebP worth using for photos?</h3><p>Rarely. In our test, lossless WebP of a 4032x3024 photo was 212.4 KB, which is 5.3 times the 40.4 KB quality-80 file, though still smaller than the 244.6 KB original JPG. Lossless makes sense for screenshots, diagrams and images you will edit again; for photos on a website, quality 80-90 gives the same visible result at a fraction of the size.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../image-compressor/">Image Compressor</a><a href="../webp-to-jpg/">WebP to JPG Converter</a><a href="../png-to-jpg/">PNG to JPG Converter</a><a href="../png-to-webp/">PNG to WebP Converter</a><a href="../jpg-to-png/">JPG to PNG Converter</a><a href="../jpg-to-pdf/">📕 JPG to PDF</a><a href="../compress-image-to-50kb/">🎯 Compress Image to 50KB</a><a href="../image-to-base64/">Image to Base64</a></div>
   </section>

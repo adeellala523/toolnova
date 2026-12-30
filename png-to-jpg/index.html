@@ -83,6 +83,16 @@
 "@type": "Answer",
 "text": "No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents."
 }
+},
+{
+"@type": "Question",
+"name": "What happens to semi-transparent pixels when converting PNG to JPG?",
+"acceptedAnswer": {"@type": "Answer","text": "Each semi-transparent pixel is blended with your chosen background colour: result = colour x opacity + background x (1 - opacity). For example, pure red at 50% opacity becomes #FF7F7F soft pink on a white background but #800000 dark maroon on black. The blend is permanent in the JPG, so choose a background that matches where the image will be used."}
+},
+{
+"@type": "Question",
+"name": "Why does my logo's drop shadow look wrong after converting to JPG?",
+"acceptedAnswer": {"@type": "Answer","text": "A typical drop shadow is black at about 25% opacity. Flattened onto white it becomes light grey #BFBFBF, which looks like a smudge if the JPG is then placed on a coloured or dark background; flattened onto black it disappears completely. Convert with the background set to the exact colour the JPG will sit on, or keep the PNG if the background may change."}
 }
 ]
 }
@@ -169,6 +179,19 @@
   </section>
 
   <section class="block">
+    <h2>Semi-Transparent Pixels: The Exact Colour You Get</h2>
+    <p>Everyone knows JPG has no transparency, but the interesting case is <em>semi</em>-transparent pixels — the soft shadow under a logo, the anti-aliased edge of text, a 50%-opacity watermark. Those pixels do not just "become the background colour". Each one is blended with the background using the formula <strong>result = colour × opacity + background × (1 − opacity)</strong>, channel by channel. Worked through for real pixels:</p>
+    <table>
+      <tr><th>Original PNG pixel</th><th>On white background</th><th>On black background</th></tr>
+      <tr><td>Pure red, 50% opacity — rgba(255, 0, 0, 0.5)</td><td>#FF7F7F (soft pink)</td><td>#800000 (dark maroon)</td></tr>
+      <tr><td>Teal, 50% opacity — rgba(14, 124, 134, 0.5)</td><td>#86BDC2 (pale teal)</td><td>#073E43 (deep teal)</td></tr>
+      <tr><td>Black shadow, 25% opacity — rgba(0, 0, 0, 0.25)</td><td>#BFBFBF (light grey)</td><td>#000000 (invisible — merges with black)</td></tr>
+      <tr><td>White glow, 25% opacity — rgba(255, 255, 255, 0.25)</td><td>#FFFFFF (invisible — merges with white)</td><td>#404040 (dark grey)</td></tr>
+    </table>
+    <p>Two traps hide in that table. A drop shadow designed for a light page becomes a grey smudge on white and vanishes entirely on black; a white glow does the opposite. And because the blend is baked into the JPG permanently, converting on the wrong background cannot be undone later — the original opacity information is gone. So pick the background in the tool above to match where the JPG will actually live: white for documents and most web pages, black for dark-mode designs, or the custom colour picker for a brand background. If the image might sit on different backgrounds in future, keep the PNG and convert a copy each time — or use <a href="/png-to-webp/">PNG to WebP</a>, which keeps transparency while still shrinking the file.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert a PNG to JPG?</h3><p>Upload your PNG images above, pick a quality (90 is the default and looks identical to the original for photos), choose a background colour for any transparent areas, and click Download JPG. Each image downloads as its own JPG file, and the conversion happens entirely in your browser.</p></div>
     <div class="faq"><h3>Will converting PNG to JPG reduce the file size?</h3><p>For photos, yes — usually by a lot. A 1920 × 1080 photo that is 2.99 MB as a PNG becomes about 922 KB as a JPG at quality 90, roughly 70% smaller. For flat graphics, screenshots and logos the opposite is true: a detailed screenshot that is 6.0 KB as a PNG becomes about 151 KB as a JPG, so keep those as PNG.</p></div>
@@ -177,6 +200,8 @@
     <div class="faq"><h3>Is PNG or JPG better quality?</h3><p>PNG is lossless, so it keeps every pixel exactly; JPG is lossy, so it throws away detail your eye barely notices. For a photo at quality 90 the difference is invisible in normal viewing, and the JPG is a third of the size. For text, line art and sharp edges, PNG stays visibly cleaner because JPG blurs hard edges.</p></div>
     <div class="faq"><h3>Can I convert multiple PNG files to JPG at once?</h3><p>Yes — select as many PNG files as you like and each one is converted in turn. Use Download all JPGs to save every converted file, or download them one at a time from each row.</p></div>
     <div class="faq"><h3>Are my images uploaded to a server when I convert them?</h3><p>No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents.</p></div>
+    <div class="faq"><h3>What happens to semi-transparent pixels when converting PNG to JPG?</h3><p>Each semi-transparent pixel is blended with your chosen background colour: result = colour x opacity + background x (1 - opacity). For example, pure red at 50% opacity becomes #FF7F7F soft pink on a white background but #800000 dark maroon on black. The blend is permanent in the JPG, so choose a background that matches where the image will be used.</p></div>
+    <div class="faq"><h3>Why does my logo's drop shadow look wrong after converting to JPG?</h3><p>A typical drop shadow is black at about 25% opacity. Flattened onto white it becomes light grey #BFBFBF, which looks like a smudge if the JPG is then placed on a coloured or dark background; flattened onto black it disappears completely. Convert with the background set to the exact colour the JPG will sit on, or keep the PNG if the background may change.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../image-compressor/">Image Compressor</a><a href="../webp-to-jpg/">WebP to JPG Converter</a><a href="../jpg-to-pdf/">📕 JPG to PDF</a><a href="../jpg-to-webp/">JPG to WebP Converter</a><a href="../png-to-webp/">PNG to WebP Converter</a><a href="../webp-to-png/">WebP to PNG Converter</a><a href="../image-to-base64/">Image to Base64</a><a href="../base64-to-image/">Base64 to Image</a><a href="../compress-image-to-50kb/">🎯 Compress Image to 50KB</a><a href="../compress-image-to-100kb/">🎯 Compress Image to 100KB</a></div>
   </section>

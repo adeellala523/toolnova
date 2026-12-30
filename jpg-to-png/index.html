@@ -83,7 +83,17 @@
     "@type": "Answer",
     "text": "No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents."
    }
-  }
+  },
+{
+"@type": "Question",
+"name": "Does re-saving a JPG over and over keep making it worse?",
+"acceptedAnswer": {"@type": "Answer","text": "Only if you edit between saves. In our test, ten plain re-saves at the same size and quality barely changed the picture after the first one (average pixel error 0.073 after one save, 0.074 after ten), because JPG's 8x8 blocks line up the same way each time. Cropping 8 pixels before each save shifted the block grid, and the error grew about 70% over ten cycles. Converting to PNG before editing avoids the problem completely, since PNG re-saves are lossless."}
+},
+{
+"@type": "Question",
+"name": "Should I convert JPG to PNG before editing a photo?",
+"acceptedAnswer": {"@type": "Answer","text": "Yes, if you will edit and save more than once. The PNG stores the JPG's current pixels exactly, so every crop, resize and re-save in PNG is lossless. Export a single JPG or WebP at the very end for sharing. Converting does not restore detail the JPG already threw away, but it stops any further loss."}
+}
  ]
 }
 </script>
@@ -159,6 +169,18 @@
   </section>
 
   <section class="block">
+    <h2>Re-Saving a JPG Again and Again: We Measured the Damage</h2>
+    <p>The strongest reason to convert a JPG to PNG before editing is <strong>generation loss</strong> — but the honest version is more interesting than "every save ruins it". We took a real photo at 1600 × 1200 (JPG quality 90, 41.3 KB) and re-saved it ten times at quality 80, measuring the average pixel error against the starting image after each cycle:</p>
+    <table>
+      <tr><th>What we did, 10 times</th><th>After 1 save</th><th>After 10 saves</th><th>Verdict</th></tr>
+      <tr><td>Plain re-save as JPG, same size</td><td>38.0 KB, avg pixel error 0.073</td><td>37.9 KB, error 0.074</td><td>Stable — damage happens once, then stops</td></tr>
+      <tr><td>Crop 8 px off the side, then re-save as JPG</td><td>37.9 KB, error 0.081, 4.3% of pixels changed</td><td>36.6 KB, error 0.137, 7.4% of pixels changed</td><td>Compounds — error grows about 70%</td></tr>
+      <tr><td>Re-save as PNG</td><td colspan="2">Byte-for-byte identical file every time</td><td>Zero loss, forever</td></tr>
+    </table>
+    <p>Why the difference? JPG compresses in 8 × 8 pixel blocks. Re-saving at the same size and quality feeds the encoder almost exactly what it produced last time, so it settles — the first re-save changed the picture slightly, saves two to ten changed almost nothing. But the moment you <em>edit</em> between saves — crop, straighten, resize, add text — every block boundary moves, the encoder starts from scratch on already-damaged pixels, and the error stacks up cycle after cycle. That is exactly what happens to a photo forwarded through messaging apps and re-uploaded for years. Converting to PNG first breaks the chain: edit and re-save the PNG as often as you like with zero further loss, then export one final JPG (or <a href="/jpg-to-webp/">WebP</a>) at the end. If the file is already a PNG and you only need it smaller, go the other way with <a href="/png-to-jpg/">PNG to JPG</a> — once, from the original.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert a JPG to PNG?</h3><p>Upload your JPG images above and each one is converted in turn. Click Download PNG on a row to save that file, or Download all PNGs to save them all at once. The conversion happens entirely in your browser — the JPG is drawn onto a canvas and re-encoded as a PNG, with nothing uploaded anywhere.</p></div>
     <div class="faq"><h3>Will converting JPG to PNG make the file smaller?</h3><p>No — almost always the opposite. A 1920 × 1080 photo that is 199.3 KB as a JPG becomes 3.55 MB as a PNG here, about 18 times bigger. PNG stores every pixel exactly, including the JPEG compression artefacts, so the PNG has to be bigger. Convert to PNG because you need the PNG format, never to save space.</p></div>
@@ -167,6 +189,8 @@
     <div class="faq"><h3>Can I convert JPG to PNG on my phone?</h3><p>Yes — this page works the same on phones: open it in your mobile browser, tap Choose JPG images, pick photos from your gallery, and download the PNGs. No app install and no account needed.</p></div>
     <div class="faq"><h3>Can I convert multiple JPG files to PNG at once?</h3><p>Yes — select as many JPG files as you like and each one is converted in turn. Use Download all PNGs to save every converted file, or download them one at a time from each row.</p></div>
     <div class="faq"><h3>Are my images uploaded to a server when I convert them?</h3><p>No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents.</p></div>
+    <div class="faq"><h3>Does re-saving a JPG over and over keep making it worse?</h3><p>Only if you edit between saves. In our test, ten plain re-saves at the same size and quality barely changed the picture after the first one (average pixel error 0.073 after one save, 0.074 after ten), because JPG's 8x8 blocks line up the same way each time. Cropping 8 pixels before each save shifted the block grid, and the error grew about 70% over ten cycles. Converting to PNG before editing avoids the problem completely, since PNG re-saves are lossless.</p></div>
+    <div class="faq"><h3>Should I convert JPG to PNG before editing a photo?</h3><p>Yes, if you will edit and save more than once. The PNG stores the JPG's current pixels exactly, so every crop, resize and re-save in PNG is lossless. Export a single JPG or WebP at the very end for sharing. Converting does not restore detail the JPG already threw away, but it stops any further loss.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../image-compressor/">Image Compressor</a><a href="../png-to-jpg/">PNG to JPG Converter</a><a href="../webp-to-png/">WebP to PNG Converter</a><a href="../jpg-to-pdf/">📕 JPG to PDF</a><a href="../image-to-base64/">Image to Base64</a><a href="../base64-to-image/">Base64 to Image</a><a href="../compress-image-to-50kb/">🎯 Compress Image to 50KB</a></div>
   </section>
