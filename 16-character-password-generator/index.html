@@ -79,6 +79,16 @@
 "@type": "Answer",
 "text": "No. Generation happens entirely on your device using your browser's cryptographically secure random generator. The password is never transmitted, logged or stored — close the tab and it exists only where you saved it."
 }
+},
+{
+"@type": "Question",
+"name": "Is a 16-character lowercase-only password strong enough?",
+"acceptedAnswer": {"@type": "Answer","text": "Yes, if it is truly random. Sixteen random lowercase letters carry about 75.2 bits of entropy, which would take an offline rig testing 1 trillion guesses a second roughly 690 years on average to crack. Adding digits and symbols raises that to about 104.9 bits, so use the full character set when the site allows it, but never shorten the password to make room for symbols."}
+},
+{
+"@type": "Question",
+"name": "What if a website limits passwords to 16 characters or bans symbols?",
+"acceptedAnswer": {"@type": "Answer","text": "Use all 16 characters the site allows. If symbols are banned, 16 random letters and digits still give about 95.3 bits of entropy, far beyond realistic guessing. If the site allows fewer than 16 characters, use the maximum length with the widest character set it accepts, and protect that account with two-factor authentication."}
 }
 ]
 }
@@ -155,6 +165,18 @@
   </section>
 
   <section class="block">
+    <h2>Same 16 Characters, Very Different Strength: The Character Set Decides</h2>
+    <p>Length alone does not set a password's strength — the size of the character set it is drawn from matters almost as much. Entropy is simply <strong>length × log2(character set size)</strong>, so three passwords that are all exactly 16 characters can be worlds apart:</p>
+    <table>
+      <tr><th>16 characters drawn from</th><th>Entropy</th><th>Possible combinations</th><th>Average time to crack at 1 trillion guesses/sec</th></tr>
+      <tr><td>Lowercase only (26 letters)</td><td>75.2 bits</td><td>about 10^22.6</td><td>about 690 years</td></tr>
+      <tr><td>Letters + digits (62 characters)</td><td>95.3 bits</td><td>about 10^28.7</td><td>about 755 million years</td></tr>
+      <tr><td>All printable ASCII (94 characters)</td><td>104.9 bits</td><td>about 10^31.6</td><td>about 589 billion years</td></tr>
+    </table>
+    <p>Two honest readings of that table. First, even the weakest row — 16 random lowercase letters — is far beyond realistic guessing, which is why length beats cleverness: a long password you did not invent outperforms a short one full of symbols. Second, symbols still earn their place when a site allows them: widening the set from 62 to 94 characters multiplies the combinations by roughly 780, for free. This generator uses all four classes by default and guarantees at least one of each, so you get the bottom row unless a site's rules force you up the table. If a site bans symbols, keep all 16 characters from letters and digits (95.3 bits) rather than shortening — and if a site caps length below 16, use every character it allows. For passwords you must type from memory instead of storing, a passphrase from the <a href="/memorable-password-generator/">Memorable Password Generator</a> trades a little entropy for typeability; for everything else, generate here and save it in a password manager. The general <a href="/password-generator/">Password Generator</a> covers other lengths.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>What is a 16-character password?</h3><p>A 16-character password is a password exactly 16 characters long. This tool builds one from all four character classes — uppercase letters, lowercase letters, digits and symbols — and guarantees at least one character from each class, so it satisfies the complexity rules almost every site enforces.</p></div>
     <div class="faq"><h3>How strong is a 16-character password?</h3><p>With all 94 printable ASCII characters available, a 16-character password has about 105 bits of entropy — 3.72 x 10^31 possible combinations. Against an offline cracking rig testing 10 billion guesses a second, trying every combination would take about 120 trillion years. Against a rate-limited login form allowing 100 guesses a second, it would take about 1.2 x 10^22 years. The honest limit is not guessing: it is reuse and phishing.</p></div>
@@ -163,6 +185,8 @@
     <div class="faq"><h3>Can I use the example password shown on this page?</h3><p>No. Any password printed on a web page, in a book, or in a video is already in attackers' wordlists — including the illustrative example on this page. The example exists only to show the format. Always click Generate and use a fresh password that has never appeared anywhere.</p></div>
     <div class="faq"><h3>Should I include symbols in my password?</h3><p>Yes, when the site allows them. Symbols widen the character set from 62 to 94, which adds about 9.6 bits at 16 characters — from 95.3 bits to 104.9 bits. If a site rejects symbols, a 16-character password of letters and digits is still strong at about 95 bits, so do not shorten the password to compensate; keep all 16 characters.</p></div>
     <div class="faq"><h3>Does ToolNova see or store my password?</h3><p>No. Generation happens entirely on your device using your browser's cryptographically secure random generator. The password is never transmitted, logged or stored — close the tab and it exists only where you saved it.</p></div>
+    <div class="faq"><h3>Is a 16-character lowercase-only password strong enough?</h3><p>Yes, if it is truly random. Sixteen random lowercase letters carry about 75.2 bits of entropy, which would take an offline rig testing 1 trillion guesses a second roughly 690 years on average to crack. Adding digits and symbols raises that to about 104.9 bits, so use the full character set when the site allows it, but never shorten the password to make room for symbols.</p></div>
+    <div class="faq"><h3>What if a website limits passwords to 16 characters or bans symbols?</h3><p>Use all 16 characters the site allows. If symbols are banned, 16 random letters and digits still give about 95.3 bits of entropy, far beyond realistic guessing. If the site allows fewer than 16 characters, use the maximum length with the widest character set it accepts, and protect that account with two-factor authentication.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../password-generator/">Password Generator</a><a href="../memorable-password-generator/">Memorable Password Generator</a><a href="../word-counter/">Word Counter</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../guides/how-to-create-strong-memorable-passwords/">📖 Guide: How to Create Strong Memorable Passwords</a><a href="../guides/strong-password-you-can-remember/">📖 Guide: Strong Passwords You Can Remember</a></div>
   </section>

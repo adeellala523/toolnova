@@ -84,6 +84,16 @@
 "@type": "Answer",
 "text": "Use the 10:1 rule — a code scanned from 1 metre away should be at least 10 cm wide. For close scanning (a business card or product label held in the hand) about 2 cm / 1 inch is the practical minimum. Download at 1024 × 1024 for anything you will print, so the squares stay sharp."
 }
+},
+{
+"@type": "Question",
+"name": "Can I put a transparent QR code on a dark background?",
+"acceptedAnswer": {"@type": "Answer","text": "Carefully. Black squares on dark navy have a contrast ratio of only about 1.6:1 and will not scan. White squares on navy give about 13.3:1 contrast, but that makes an inverted code, which some scanner apps refuse to read. The safer design is a light panel behind black squares on the dark background. On light backgrounds such as white or gold, keep the squares black and aim for at least about 4.5:1 contrast."}
+},
+{
+"@type": "Question",
+"name": "What is the smallest size I can print a transparent QR code?",
+"acceptedAnswer": {"@type": "Answer","text": "About 33 mm wide is the practical floor for a typical code: it is 33 modules across including the quiet zone, so at 33 mm each module is 1 mm, roughly the smallest most phone cameras resolve at arm's length. Printing at 50 mm makes each module 1.5 mm and scanning much more forgiving. Always test-scan the finished design at its real size before printing."}
 }
 ]
 }
@@ -174,6 +184,20 @@
   </section>
 
   <section class="block">
+    <h2>Will It Scan on Your Background? Contrast Numbers, Not Guesses</h2>
+    <p>A transparent QR code hands the background decision to you, so the honest question is how much contrast the scanner actually gets. Contrast ratio runs from 1:1 (invisible) to 21:1 (black on white). We computed it for the backgrounds people most often put transparent codes on:</p>
+    <table>
+      <tr><th>Background behind the code</th><th>Black squares</th><th>White squares</th><th>Verdict</th></tr>
+      <tr><td>White</td><td>21.0 : 1</td><td>1.0 : 1</td><td>Black — the reference case</td></tr>
+      <tr><td>Gold / amber (#F5B81D)</td><td>11.8 : 1</td><td>1.8 : 1</td><td>Black scans easily; white fails</td></tr>
+      <tr><td>Mid grey (#808080)</td><td>5.3 : 1</td><td>4.0 : 1</td><td>Black, and test before printing</td></tr>
+      <tr><td>Red (#C81E1E)</td><td>3.7 : 1</td><td>5.7 : 1</td><td>White squares are the safer choice</td></tr>
+      <tr><td>Dark navy (#082F5F)</td><td>1.6 : 1</td><td>13.3 : 1</td><td>White only, and see the warning below</td></tr>
+    </table>
+    <p>As a working rule, aim for a contrast ratio of at least about 4.5:1, and remember the quiet zone — the blank border around the code — is transparent too, so whatever sits behind it becomes part of the code. A photo background is the risky case: a busy area behind the quiet zone can break scanning even when the squares themselves have enough contrast, so place the code over a plain patch of the photo or add a soft light panel behind it in your design tool. Print size matters the same way: a typical code is 25 modules wide, 33 including the quiet zone, so printed 33 mm wide each module is exactly 1 mm — about the smallest most phone cameras resolve reliably at arm's length. At 50 mm the modules are 1.5 mm and scanning gets forgiving; at 25 mm they shrink to 0.76 mm and failures start. One warning the table cannot show: white squares on a dark background make an <strong>inverted</strong> code, and some scanner apps refuse inverted codes no matter how high the contrast is. On a dark design the safer route is a light panel or badge behind black squares, keeping the code in its normal dark-on-light form. Download the largest PNG, place it at 33 mm or wider, and test-scan the finished design — not the bare code — before printing a run. For a code with its own white background instead, use the standard <a href="/qr-code-generator/">QR Code Generator</a>.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>What is a transparent QR code?</h3><p>A standard QR code saved as a PNG with an alpha channel: the dark squares are fully opaque and everything else — including the quiet zone around the code — is see-through. Place it on a coloured background, a photo or packaging and the design shows through instead of a white box.</p></div>
     <div class="faq"><h3>Will a transparent QR code still scan?</h3><p>Yes, as long as the surface behind it is light enough. Scanners read dark squares against a light background — the background can be a colour or a photo, it does not have to be white. Test-scan the code on the actual background before you print it, because a dark or busy background behind the squares will make it fail.</p></div>
@@ -182,6 +206,8 @@
     <div class="faq"><h3>Why can't I download it as a JPG?</h3><p>JPEG has no alpha channel, so it cannot store transparency — saving a transparent image as JPG would fill the background white (or black). PNG is the format that keeps the see-through areas, which is why this tool downloads a PNG.</p></div>
     <div class="faq"><h3>Do transparent QR codes expire?</h3><p>No. The code is static — it encodes your text or URL directly into the squares, with no service in the middle. It works forever, provided the page it points to stays live. There is no subscription, no scan limit and nothing to renew.</p></div>
     <div class="faq"><h3>How big should I print a transparent QR code?</h3><p>Use the 10:1 rule — a code scanned from 1 metre away should be at least 10 cm wide. For close scanning (a business card or product label held in the hand) about 2 cm / 1 inch is the practical minimum. Download at 1024 × 1024 for anything you will print, so the squares stay sharp.</p></div>
+    <div class="faq"><h3>Can I put a transparent QR code on a dark background?</h3><p>Carefully. Black squares on dark navy have a contrast ratio of only about 1.6:1 and will not scan. White squares on navy give about 13.3:1 contrast, but that makes an inverted code, which some scanner apps refuse to read. The safer design is a light panel behind black squares on the dark background. On light backgrounds such as white or gold, keep the squares black and aim for at least about 4.5:1 contrast.</p></div>
+    <div class="faq"><h3>What is the smallest size I can print a transparent QR code?</h3><p>About 33 mm wide is the practical floor for a typical code: it is 33 modules across including the quiet zone, so at 33 mm each module is 1 mm, roughly the smallest most phone cameras resolve at arm's length. Printing at 50 mm makes each module 1.5 mm and scanning much more forgiving. Always test-scan the finished design at its real size before printing.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../qr-code-generator/">QR Code Generator</a><a href="../wifi-qr-code-generator/">WiFi QR Code Generator</a><a href="../vcard-qr-code-generator/">vCard QR Code Generator</a><a href="../image-compressor/">Image Compressor</a><a href="../jpg-to-pdf/">JPG to PDF</a><a href="../base64-to-image/">Base64 to Image</a></div>
   </section>

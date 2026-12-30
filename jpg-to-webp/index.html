@@ -101,6 +101,16 @@
 "@type": "Question",
 "name": "Is lossless WebP worth using for photos?",
 "acceptedAnswer": {"@type": "Answer","text": "Rarely. In our test, lossless WebP of a 4032x3024 photo was 212.4 KB, which is 5.3 times the 40.4 KB quality-80 file, though still smaller than the 244.6 KB original JPG. Lossless makes sense for screenshots, diagrams and images you will edit again; for photos on a website, quality 80-90 gives the same visible result at a fraction of the size."}
+},
+{
+"@type": "Question",
+"name": "Should I resize a photo before converting it to WebP?",
+"acceptedAnswer": {"@type": "Answer","text": "Yes, if it will be displayed smaller than its original size. In our measured test, a 4032-pixel photo converted to WebP quality 80 was 37.1 KB, but resized to 1600 pixels first it was 5.5 KB, and at 800 pixels only 1.8 KB, with no visible difference at display size. Resize to about twice the display width for retina screens, then convert, and keep the original JPG as your archive."}
+},
+{
+"@type": "Question",
+"name": "How much smaller is WebP than JPG at the same size?",
+"acceptedAnswer": {"@type": "Answer","text": "In our measured test on a real 4032x3024 photo, WebP at quality 80 was 84-86% smaller than JPG at quality 85 at every width tested, from 37.1 KB versus 237.8 KB at full size down to 1.8 KB versus 11.8 KB at 800 pixels wide. Exact savings vary with the photo, but WebP at quality 80 typically looks the same as JPG at quality 85-90 while using a fraction of the bytes."}
 }
  ]
 }
@@ -199,6 +209,20 @@
   </section>
 
   <section class="block">
+    <h2>Resize First, Then Convert: The Measured Difference</h2>
+    <p>Converting format is only half the saving — the other half is not shipping pixels nobody sees. We measured both on the same real 4032 × 3024 photo (247 KB as supplied), converting to WebP at quality 80 and to JPG at quality 85 at five widths:</p>
+    <table>
+      <tr><th>Image width</th><th>WebP quality 80</th><th>JPG quality 85</th><th>WebP saving</th></tr>
+      <tr><td>4032 px (original size)</td><td>37.1 KB</td><td>237.8 KB</td><td>84% smaller</td></tr>
+      <tr><td>2048 px</td><td>9.0 KB</td><td>61.7 KB</td><td>85% smaller</td></tr>
+      <tr><td>1600 px</td><td>5.5 KB</td><td>38.7 KB</td><td>86% smaller</td></tr>
+      <tr><td>1200 px</td><td>3.3 KB</td><td>23.4 KB</td><td>86% smaller</td></tr>
+      <tr><td>800 px</td><td>1.8 KB</td><td>11.8 KB</td><td>85% smaller</td></tr>
+    </table>
+    <p>Read the table down, not just across: dropping from the original 4032 px to 1600 px — still wider than almost any web page column — shrinks the WebP from 37.1 KB to 5.5 KB, a further 85% cut on top of the format saving. A phone photo displayed at 800 px wide on a blog needs the 1.8 KB file, not the 247 KB original; that is a 99% reduction with no visible difference at display size. The practical order is: decide the widest the image will ever be shown (twice that for retina screens), resize to that width with the <a href="/image-compressor/">Image Compressor</a> if needed, then convert here at quality 80. Conversion through the browser canvas also strips EXIF metadata — GPS location, camera model and capture date do not carry into the WebP — which is a privacy bonus for photos you publish, and one more reason to keep the untouched original JPG as your archive copy — conversion is for publishing, not for replacing the master. If the image needs transparency instead, start from PNG with <a href="/png-to-webp/">PNG to WebP</a>; if a site refuses WebP uploads, <a href="/webp-to-jpg/">WebP to JPG</a> converts back.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How do I convert a JPG to WebP?</h3><p>Upload your JPG images above, pick a quality (80 is the default and the sweet spot for the web), and each one is converted in turn. Click Download WebP on a row to save that file, or Download all WebPs to save them all at once. The conversion happens entirely in your browser — the JPG is drawn onto a canvas and re-encoded as a WebP, with nothing uploaded anywhere.</p></div>
     <div class="faq"><h3>Will converting JPG to WebP reduce the file size?</h3><p>Usually yes, and often by a lot. Google's own WebP study found lossy WebP files 25–34% smaller than comparable JPEGs at the same quality, and our own test on a real 4032 × 3024 photo went from 244.6 KB as a JPG to 49.8 KB as a WebP at quality 90 — about 80% smaller. The one exception is very grainy photos: at quality 90 a noisy photo can come out slightly bigger as a WebP, so drop the quality to 80 and it shrinks again.</p></div>
@@ -210,6 +234,8 @@
     <div class="faq"><h3>Are my images uploaded to a server when I convert them?</h3><p>No. The conversion runs inside your browser on your own device using the canvas element. Your images never leave your machine, which makes this safe for personal photos, screenshots and documents.</p></div>
     <div class="faq"><h3>How much bigger is WebP quality 90 than quality 80?</h3><p>In our measured test on a real 4032x3024 photo, quality 80 produced a 40.4 KB WebP and quality 90 produced 55.8 KB, about 38% bigger. Quality 95 more than doubled the size to 84.2 KB. The size curve turns steep above 90, which is why 80 is the recommended setting for web use.</p></div>
     <div class="faq"><h3>Is lossless WebP worth using for photos?</h3><p>Rarely. In our test, lossless WebP of a 4032x3024 photo was 212.4 KB, which is 5.3 times the 40.4 KB quality-80 file, though still smaller than the 244.6 KB original JPG. Lossless makes sense for screenshots, diagrams and images you will edit again; for photos on a website, quality 80-90 gives the same visible result at a fraction of the size.</p></div>
+    <div class="faq"><h3>Should I resize a photo before converting it to WebP?</h3><p>Yes, if it will be displayed smaller than its original size. In our measured test, a 4032-pixel photo converted to WebP quality 80 was 37.1 KB, but resized to 1600 pixels first it was 5.5 KB, and at 800 pixels only 1.8 KB, with no visible difference at display size. Resize to about twice the display width for retina screens, then convert, and keep the original JPG as your archive.</p></div>
+    <div class="faq"><h3>How much smaller is WebP than JPG at the same size?</h3><p>In our measured test on a real 4032x3024 photo, WebP at quality 80 was 84-86% smaller than JPG at quality 85 at every width tested, from 37.1 KB versus 237.8 KB at full size down to 1.8 KB versus 11.8 KB at 800 pixels wide. Exact savings vary with the photo, but WebP at quality 80 typically looks the same as JPG at quality 85-90 while using a fraction of the bytes.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../image-compressor/">Image Compressor</a><a href="../webp-to-jpg/">WebP to JPG Converter</a><a href="../png-to-jpg/">PNG to JPG Converter</a><a href="../png-to-webp/">PNG to WebP Converter</a><a href="../jpg-to-png/">JPG to PNG Converter</a><a href="../jpg-to-pdf/">📕 JPG to PDF</a><a href="../compress-image-to-50kb/">🎯 Compress Image to 50KB</a><a href="../image-to-base64/">Image to Base64</a></div>
   </section>
