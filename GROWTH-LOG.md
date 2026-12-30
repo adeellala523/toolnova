@@ -987,3 +987,4 @@
 - Transparent QR: +computed contrast table (black/white on white/gold/grey/red/navy), inverted-code warning, module print-size math (33mm=1mm/module), +2 FAQs (9 total).
 - JPG-to-WebP: +measured resize-then-convert table (PIL, 4032px photo: WebP q80 37.1KB full -> 5.5KB at 1600px -> 1.8KB at 800px; 84-86% smaller than JPG q85), EXIF-strip note, +2 FAQs (12 total).
 - Build script: build_20261230b.py. No new pages, no AdSense submission.
+- Reel workflow applied (Haider Khan SEO prompt, safe parts only): competitor H2 gap analysis, PAA-style FAQs, title trimmed to 46-51 chars, meta 130-134 chars, one external authority link per page (BLS, NIST SP 800-63B, DENSO WAVE, Google WebP docs), duplicate check Jaccard 0.20-0.25 between the 4 pages (shared nav/footer only). Google Trends 30/90d direct data not retrievable via search this run — not invented. No backlinks, no WordPress, no video.
