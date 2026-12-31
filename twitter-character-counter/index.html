@@ -62,6 +62,16 @@
 "@type": "Question",
 "name": "Is my draft uploaded or stored anywhere?",
 "acceptedAnswer": {"@type": "Answer","text": "No. The counting happens entirely in your browser and your draft never leaves your device. You can paste a half-finished post here, check it, and close the page — nothing is saved or sent anywhere."}
+},
+{
+"@type": "Question",
+"name": "How many characters does a second link cost on X?",
+"acceptedAnswer": {"@type": "Answer","text": "The same as the first: 23 characters for the link plus 1 for the space before it, so 24 in total. One link leaves 256 characters for your words, two links leave 232, and three leave 208. Link length does not matter, because X wraps every URL into a 23-character t.co link."}
+},
+{
+"@type": "Question",
+"name": "Do thread numbers like 1/ count toward the 280 limit?",
+"acceptedAnswer": {"@type": "Answer","text": "Yes. The numbering is ordinary text, so '1/ ' costs 3 characters of that post's 280, and '10/ ' costs 4. A 5-part thread spends 15 characters on numbering in total. The thread splitter on this page reserves that room automatically so no part exceeds 280 once numbered."}
 }
 ]
 }
@@ -132,14 +142,29 @@
   </section>
 
   <section class="block">
+    <h2>The Link Budget: What Each URL Really Leaves You</h2>
+    <p>Because every link costs a flat 23 characters on X, the useful planning number is not 280 — it is what remains for your actual words once the links (and the space before each one) are paid for:</p>
+    <table>
+      <tr><th>Links in the post</th><th>Characters the links cost</th><th>Left for your words</th><th>Roughly how many words that is</th></tr>
+      <tr><td>None</td><td>0</td><td>280</td><td>About 50 average words</td></tr>
+      <tr><td>1 link</td><td>24 (23 + 1 space)</td><td>256</td><td>About 45 words</td></tr>
+      <tr><td>2 links</td><td>48</td><td>232</td><td>About 41 words</td></tr>
+      <tr><td>3 links</td><td>72</td><td>208</td><td>About 37 words</td></tr>
+    </table>
+    <p>Two practical consequences follow. First, a second link is never "free" just because it is short — it costs the same 24 characters as a 150-character tracking URL, so if two sources say the same thing, link one and spend the saved 24 characters on a stronger hook. Second, the same overhead logic applies to threads: numbering each part "1/ ", "2/ " costs 3 characters per post, so a 5-part thread spends 15 characters on numbering alone, and a 12-part thread spends 39 (parts 10 and up cost 4 each). That is why the thread splitter above breaks your draft at word boundaries with room reserved for the numbering — a part that measures exactly 280 before its "3/ " prefix would be rejected by X. Drafting a longer piece first? Count it in the <a href="/word-counter/">word counter</a>, then adapt it here; writing for Instagram instead, the budget works completely differently — see the <a href="/instagram-character-counter/">Instagram character counter</a>.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How many characters can a tweet be in 2026?</h3><p>280 characters for a standard post on X (formerly Twitter). That limit has held since late 2017, when it doubled from the original 140. Longer posts exist for paying subscribers, but the free limit everyone plans around is still 280.</p></div>
     <div class="faq"><h3>Do links count toward the 280-character limit?</h3><p>Yes — but not by their real length. X shortens every link to a t.co URL and counts it as 23 characters, no matter how long the original link is. So a 90-character link costs you only 23 characters of your limit, which is why this counter counts each URL as 23.</p></div>
     <div class="faq"><h3>Is the character counter for X different from a normal character counter?</h3><p>Yes. A normal counter just counts the characters you typed, so a post with two long links looks far over the limit when it is not. An X counter applies X's own rule — links count as 23 characters each — and shows how much of the 280 limit is actually left.</p></div>
     <div class="faq"><h3>Do spaces and line breaks count on X?</h3><p>Yes, spaces count as characters on X, and each line break counts too. A post that looks short because it is spread over several lines can still be near the limit — the counter above counts spaces and line breaks exactly as typed.</p></div>
     <div class="faq"><h3>Do hashtags and mentions count toward the limit?</h3><p>Yes. Hashtags and @mentions count character by character, just like ordinary words — the # and @ symbols included. The counter above also totals your hashtags and mentions separately so you can see how many you used.</p></div>
-    <div class="faq"><h3>What should I do if my tweet is over 280 characters?</h3><p>Cut filler words first, then shorten the link text around your URL (the URL itself still costs 23), and finally split what is left into a thread. Click "Split into a thread" above and the tool breaks your draft at word boundaries into 280-character posts, each numbered 1/, 2/, and so on.</p></div>
+    <div class="faq"><h3>What should I do if my tweet is over 280 characters?</h3><p>Cut filler words first, then shorten the link text around your URL (the URL itself still costs 23), and finally split what is left into a thread. Click 'Split into a thread' above and the tool breaks your draft at word boundaries into 280-character posts, each numbered 1/, 2/, and so on.</p></div>
     <div class="faq"><h3>Is my draft uploaded or stored anywhere?</h3><p>No. The counting happens entirely in your browser and your draft never leaves your device. You can paste a half-finished post here, check it, and close the page — nothing is saved or sent anywhere.</p></div>
+    <div class="faq"><h3>How many characters does a second link cost on X?</h3><p>The same as the first: 23 characters for the link plus 1 for the space before it, so 24 in total. One link leaves 256 characters for your words, two links leave 232, and three leave 208. Link length does not matter, because X wraps every URL into a 23-character t.co link.</p></div>
+    <div class="faq"><h3>Do thread numbers like 1/ count toward the 280 limit?</h3><p>Yes. The numbering is ordinary text, so '1/ ' costs 3 characters of that post's 280, and '10/ ' costs 4. A 5-part thread spends 15 characters on numbering in total. The thread splitter on this page reserves that room automatically so no part exceeds 280 once numbered.</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../word-counter/">Word Counter</a><a href="../case-converter/">Case Converter</a><a href="../remove-duplicate-lines/">Remove Duplicate Lines</a><a href="../qr-code-generator/">QR Code Generator</a><a href="../lorem-ipsum-generator/">Lorem Ipsum Generator</a><a href="../vcard-qr-code-generator/">vCard QR Code Generator</a></div>
   </section>
