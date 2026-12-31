@@ -988,3 +988,13 @@
 - JPG-to-WebP: +measured resize-then-convert table (PIL, 4032px photo: WebP q80 37.1KB full -> 5.5KB at 1600px -> 1.8KB at 800px; 84-86% smaller than JPG q85), EXIF-strip note, +2 FAQs (12 total).
 - Build script: build_20261230b.py. No new pages, no AdSense submission.
 - Reel workflow applied (Haider Khan SEO prompt, safe parts only): competitor H2 gap analysis, PAA-style FAQs, title trimmed to 46-51 chars, meta 130-134 chars, one external authority link per page (BLS, NIST SP 800-63B, DENSO WAVE, Google WebP docs), duplicate check Jaccard 0.20-0.25 between the 4 pages (shared nav/footer only). Google Trends 30/90d direct data not retrievable via search this run — not invented. No backlinks, no WordPress, no video.
+
+## 2026-12-31 ~19:20 PKT — ADSENSE OVERRIDE DAY 4: deepened character-counter cluster (NO new pages)
+- The X/Instagram counters shared an identical section skeleton and the word counter is their parent page. Each got a distinct computed section + 2 distinct FAQs (visible = FAQ schema, JSON-LD validated; 9/9/10 FAQs). Build script: build_20261231.py. All figures computed exactly, none estimated.
+- twitter-character-counter = link-budget table (1 link leaves 256 chars for words, 2 links 232, 3 links 208) + thread-numbering overhead (5 parts = 15 chars, 12 parts = 39). Also fixed a pre-existing visible/schema FAQ quote mismatch.
+- instagram-character-counter = hashtag-budget table (30 typical 12-char tags = 389 chars, 17.7% of the 2,200 caption, 1,809 left) + bio line-break cost (4-line bio = 147 visible chars of 150).
+- word-counter = word-count to time/pages conversion table (100–10,000 words; 1,000 words = 5 min reading / ~7.7 min speaking / 4 double-spaced pages). Cross-links between the three pages added in the new sections.
+- Pushed via GitHub connector push-files — commit d5b24c11e96081575b763f43eda25c31c4b3c5f2 (4 files incl. build script), remote head verified = ce7d2ea before pushing; sync record appended.
+- LIVE VERIFIED: all 3 URLs HTTP 200, byte sizes match local exactly (22755/22741/22042), new sections present (Pages deploy lag ~20s).
+- IndexNow: 4 URLs (3 pages + sitemap) → HTTP 200. Google Indexing API: 3 URLs → all HTTP 200 accepted.
+- NEXT RUN: deepen next variant cluster (password variants / QR variants / unit converters) or one deep guide (twice-weekly guide slot); AdSense reapply gated on ~3–4 weeks + ~80 indexed + daily organic clicks + Adeel's explicit yes. No traffic numbers invented (GSC not checked this run).
