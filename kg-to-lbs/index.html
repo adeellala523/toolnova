@@ -62,6 +62,16 @@
 "@type": "Question",
 "name": "Is my weight data uploaded or stored anywhere?",
 "acceptedAnswer": {"@type": "Answer","text": "No. The conversion happens entirely in your browser and nothing you type leaves your device. You can convert your own body weight here without anything being sent or saved anywhere."}
+},
+{
+"@type": "Question",
+"name": "How many pounds is a 23 kg checked bag?",
+"acceptedAnswer": {"@type": "Answer","text": "50.71 lb, which is over the 50 lb limit many airlines set. That limit is 22.68 kg, so a 23 kg bag is about 0.71 lb (roughly 320 g) too heavy. The 2.2 shortcut gives 50.6 lb and hides part of the overage, so use the exact conversion when a limit is involved."}
+},
+{
+"@type": "Question",
+"name": "How do I convert decimal pounds to pounds and ounces?",
+"acceptedAnswer": {"@type": "Answer","text": "Multiply the decimal part by 16. For example, 0.5 lb is 8 oz, 0.25 lb is 4 oz, and 0.1 lb is 1.6 oz. So 154.32 lb is 154 lb and about 5.2 oz (0.32 \u00d7 16 = 5.12, rounded)."}
 }
 ]
 }
@@ -135,6 +145,21 @@
   </section>
 
   <section class="block">
+    <h2>Where the 2.2 Shortcut Starts to Cost You</h2>
+    <p>Multiplying by 2.2 is the mental-math shortcut almost everyone uses, but the exact factor is 2.20462 — so the shortcut always reads low, and the gap grows with the weight. Worked out exactly:</p>
+    <table>
+      <tr><th>Weight</th><th>Exact (× 2.20462)</th><th>Shortcut (× 2.2)</th><th>Shortcut is short by</th></tr>
+      <tr><td>1 kg</td><td>2.205 lb</td><td>2.20 lb</td><td>0.005 lb (about 2 g)</td></tr>
+      <tr><td>10 kg</td><td>22.046 lb</td><td>22.00 lb</td><td>0.046 lb (about 21 g)</td></tr>
+      <tr><td>23 kg (checked bag)</td><td>50.706 lb</td><td>50.60 lb</td><td>0.106 lb (about 48 g)</td></tr>
+      <tr><td>70 kg (a person)</td><td>154.324 lb</td><td>154.00 lb</td><td>0.324 lb (about 147 g)</td></tr>
+      <tr><td>100 kg</td><td>220.462 lb</td><td>220.00 lb</td><td>0.462 lb (about 210 g)</td></tr>
+      <tr><td>1,000 kg (a tonne)</td><td>2,204.623 lb</td><td>2,200.00 lb</td><td>4.623 lb (about 2.1 kg)</td></tr>
+    </table>
+    <p>The checked-bag row is the one that bites in real life: many airlines set the limit at 50 lb, which is 22.68 kg — so a bag that weighs exactly 23 kg is already 0.71 lb over, even though "23 kilos is about 50 pounds" sounds safe. The shortcut hides almost half of that overage. For body weight the error is harmless (a third of a pound at 70 kg), but for shipping, freight or anything priced by the pound, use the converter above, which multiplies by the exact factor. Converting a length instead? See the <a href="/inches-to-cm-converter/">inches to cm converter</a>, or temperatures in the <a href="/celsius-to-fahrenheit-converter/">Celsius to Fahrenheit converter</a>.</p>
+  </section>
+
+  <section class="block">
     <h2>Frequently Asked Questions</h2>
     <div class="faq"><h3>How many lbs is 1 kg?</h3><p>1 kilogram is 2.20462 pounds. For everyday use, 2.2 is close enough — 70 kg is about 154 lbs — but for luggage limits and precise records, use the full 2.20462: 70 kg is exactly 154.32 lbs.</p></div>
     <div class="faq"><h3>How do I convert kg to lbs?</h3><p>Multiply the kilograms by 2.20462. For example, 70 kg × 2.20462 = 154.32 lbs. The converter above does this instantly for any weight you type in, and it also shows the result in stones.</p></div>
@@ -143,6 +168,8 @@
     <div class="faq"><h3>Is multiplying by 2.2 accurate enough?</h3><p>For everyday estimates, yes — the error is about 0.2%. But it adds up: 100 kg × 2.2 gives 220 lbs, while the true value is 220.46 lbs, nearly half a pound off. For airline luggage, gym records and medical forms, use 2.20462.</p></div>
     <div class="faq"><h3>Why do the US and UK use different weight units?</h3><p>The US still uses the imperial pound for body weight, food and luggage, while most of the world — including the UK for official and medical use — uses kilograms. The UK adds a third unit for body weight: the stone (14 lbs). That is why the same person can be 70 kg, 154 lbs, or 11 stone depending on who is asking.</p></div>
     <div class="faq"><h3>Is my weight data uploaded or stored anywhere?</h3><p>No. The conversion happens entirely in your browser and nothing you type leaves your device. You can convert your own body weight here without anything being sent or saved anywhere.</p></div>
+    <div class="faq"><h3>How many pounds is a 23 kg checked bag?</h3><p>50.71 lb, which is over the 50 lb limit many airlines set. That limit is 22.68 kg, so a 23 kg bag is about 0.71 lb (roughly 320 g) too heavy. The 2.2 shortcut gives 50.6 lb and hides part of the overage, so use the exact conversion when a limit is involved.</p></div>
+    <div class="faq"><h3>How do I convert decimal pounds to pounds and ounces?</h3><p>Multiply the decimal part by 16. For example, 0.5 lb is 8 oz, 0.25 lb is 4 oz, and 0.1 lb is 1.6 oz. So 154.32 lb is 154 lb and about 5.2 oz (0.32 × 16 = 5.12, rounded).</p></div>
     <h2>Related Tools</h2>
     <div class="related"><a href="../unit-converter/">Unit Converter</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../percentage-calculator/">Percentage Calculator</a><a href="../age-calculator/">Age Calculator</a><a href="../emi-calculator/">EMI Calculator</a><a href="../word-counter/">Word Counter</a></div>
   </section>
