@@ -998,3 +998,13 @@
 - LIVE VERIFIED: all 3 URLs HTTP 200, byte sizes match local exactly (22755/22741/22042), new sections present (Pages deploy lag ~20s).
 - IndexNow: 4 URLs (3 pages + sitemap) → HTTP 200. Google Indexing API: 3 URLs → all HTTP 200 accepted.
 - NEXT RUN: deepen next variant cluster (password variants / QR variants / unit converters) or one deep guide (twice-weekly guide slot); AdSense reapply gated on ~3–4 weeks + ~80 indexed + daily organic clicks + Adeel's explicit yes. No traffic numbers invented (GSC not checked this run).
+
+## 2027-01-01 ~19:20 PKT — ADSENSE OVERRIDE DAY 5: deepened unit-converter cluster (NO new pages)
+- The kg/inches/celsius converters shared the same skeleton. Each got a distinct computed section + 2 distinct FAQs (9 FAQs each; kg visible = FAQ schema, JSON-LD validated; inches/celsius have no FAQ schema, per playbook). Build script: build_20270101.py. All figures computed exactly, none estimated.
+- kg-to-lbs = 2.2-shortcut error table (23 kg exact 50.706 lb vs shortcut 50.60; 50 lb airline limit = 22.68 kg, so a 23 kg bag is 0.71 lb over; tonne error 4.623 lb) + bag-limit and lb/oz FAQs.
+- inches-to-cm = fraction-inch workshop table (1/16–1 in in mm/cm/decimal; 1/4 in = 6.35 mm not 6 mm; 3/8 in = 9.53 mm) + 3/8-in and closest-fraction-to-6mm FAQs.
+- celsius-to-fahrenheit = oven Gas Mark chart vs exact conversion (Gas Mark 4 = 180 °C, chart 350 °F vs exact 356 °F; 200 °C exact 392 °F, chart 400 °F) + Gas Mark 4 and 200 °C oven FAQs. Cross-links between the three pages added.
+- Pushed via GitHub connector push-files — commit 21bf50cb57cedf2a4164081deb2e22206f4f0ae1 (4 files incl. build script), remote head verified = 4720b8a before pushing; sync record appended.
+- LIVE VERIFIED: all 3 URLs HTTP 200, byte sizes match local exactly (19941/14100/13894), new sections present.
+- IndexNow: 4 URLs (3 pages + sitemap) → HTTP 200. Google Indexing API: 3 URLs → all HTTP 200 accepted.
+- NEXT RUN: deepen next variant cluster (password variants / QR variants / text-cleanup variants) or one deep guide (twice-weekly guide slot — none yet this week); AdSense reapply gated on ~3–4 weeks + ~80 indexed + daily organic clicks + Adeel's explicit yes. No traffic numbers invented (GSC not checked this run).
